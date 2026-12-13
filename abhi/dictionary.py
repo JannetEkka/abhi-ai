@@ -118,11 +118,11 @@ class Dictionary:
         return None
 
     def __contains__(self, word: object) -> bool:
-        """True when the word or phrase has a sign."""
+        """Return True when the word or phrase has a sign."""
         return isinstance(word, str) and self.lookup(word) is not None
 
     def __len__(self) -> int:
-        """Number of distinct headwords."""
+        """Return the number of distinct headwords."""
         return len(self.headwords)
 
 

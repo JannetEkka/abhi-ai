@@ -46,7 +46,8 @@ def walk(root_id: str) -> list[tuple[str, str, str]]:
     while queue:
         folder_id, path = queue.popleft()
         for match in ENTRY_RE.finditer(fetch_folder_page(folder_id)):
-            entry_id, href, name = match.group(1), html.unescape(match.group(2)), html.unescape(match.group(3))
+            entry_id = match.group(1)
+            href, name = html.unescape(match.group(2)), html.unescape(match.group(3))
             if "/folders/" in href:
                 queue.append((entry_id, f"{path}/{name.strip()}".strip("/")))
             else:
