@@ -1,0 +1,146 @@
+id,setting,sentence
+s001,hospital,Your appointment is tomorrow at 10 in the morning.
+s002,hospital,Take this medicine twice a day after food.
+s003,hospital,Come back on Monday.
+s004,hospital,Do you have a fever?
+s005,hospital,Where does it hurt?
+s006,hospital,The doctor will see you now.
+s007,hospital,Please sit and wait here.
+s008,hospital,Your blood test report is ready.
+s009,hospital,Do not eat anything before the test.
+s010,hospital,Drink a lot of water.
+s011,hospital,Are you allergic to any medicine?
+s012,hospital,How many days have you been sick?
+s013,hospital,"Your name, please."
+s014,hospital,What is your age?
+s015,hospital,The pharmacy is on the left.
+s016,hospital,You need an injection today.
+s017,hospital,Did you take your medicine this morning?
+s018,hospital,The baby is healthy.
+s019,hospital,Show me your old prescription.
+s020,hospital,You must rest for one week.
+s021,hospital,Is the pain worse at night?
+s022,hospital,Fill this form and give it to the nurse.
+s023,hospital,The doctor is not here today.
+s024,hospital,Your operation is next week.
+s025,hospital,Wash your hands before eating.
+s026,hospital,Who came with you?
+s027,hospital,Breathe slowly.
+s028,hospital,Do you feel dizzy?
+s029,hospital,Your sugar is high.
+s030,hospital,Stop smoking.
+s031,school,Open your books.
+s032,school,Today we will learn about plants.
+s033,school,Where is your homework?
+s034,school,The exam is on Friday.
+s035,school,Sit down please.
+s036,school,Do you understand?
+s037,school,Write your name on the paper.
+s038,school,School is closed tomorrow.
+s039,school,Your mother called the school.
+s040,school,Bring your water bottle every day.
+s041,school,The library opens at nine.
+s042,school,Why are you late?
+s043,school,"Good morning, children."
+s044,school,Lunch break is at one.
+s045,school,Read the first page.
+s046,school,Your result is good.
+s047,school,Raise your hand if you know the answer.
+s048,school,Do not run in the corridor.
+s049,school,The bus leaves at four.
+s050,school,Which class are you in?
+s051,bank,Your account is open now.
+s052,bank,Sign here please.
+s053,bank,How much money do you want to withdraw?
+s054,bank,Bring your Aadhaar card.
+s055,bank,The bank closes at four.
+s056,bank,Your loan is approved.
+s057,bank,Please wait for your token number.
+s058,bank,Your card will come by post.
+s059,bank,What is your account number?
+s060,bank,Do not share your PIN with anyone.
+s061,bank,The ATM is outside.
+s062,bank,Your passbook is updated.
+s063,bank,Deposit the cash at counter two.
+s064,bank,The interest rate is seven percent.
+s065,bank,Come back tomorrow morning.
+s066,transport,This bus goes to Howrah.
+s067,transport,The train is late by one hour.
+s068,transport,Where do you want to go?
+s069,transport,The ticket costs twenty rupees.
+s070,transport,Get off at the next stop.
+s071,transport,The metro station is near.
+s072,transport,Your seat number is twelve.
+s073,transport,The last bus is at ten at night.
+s074,transport,Change trains at Sealdah.
+s075,transport,Wait at platform three.
+s076,transport,Is this seat free?
+s077,transport,The auto will take fifteen minutes.
+s078,transport,Show your ticket please.
+s079,transport,The road is closed today.
+s080,transport,Take the second turn on the right.
+s081,police,What happened?
+s082,police,Where did it happen?
+s083,police,When did you lose your phone?
+s084,police,Write your complaint here.
+s085,police,Do you know this man?
+s086,police,Your complaint number is forty five.
+s087,police,Please come to the police station tomorrow.
+s088,police,Do not be afraid.
+s089,police,We will call you.
+s090,police,Show me your identity card.
+s091,police,Was anyone hurt?
+s092,police,The police will help you.
+s093,police,Did you see his face?
+s094,police,Your bag is found.
+s095,police,Sign the statement here.
+s096,shop,How much is this?
+s097,shop,This costs fifty rupees.
+s098,shop,Do you want a bag?
+s099,shop,We do not have it today.
+s100,shop,Come back next week.
+s101,shop,Pay at the counter.
+s102,shop,Which colour do you want?
+s103,shop,This is cheaper.
+s104,shop,The shop opens at nine.
+s105,shop,Do you want anything else?
+s106,shop,"Thank you, come again."
+s107,shop,Cash or card?
+s108,shop,The size is small.
+s109,shop,We close on Sunday.
+s110,shop,Your change is ten rupees.
+s111,office,Your form is incomplete.
+s112,office,Bring two photos.
+s113,office,The officer is in a meeting.
+s114,office,Your certificate will be ready on Thursday.
+s115,office,Pay the fee at window five.
+s116,office,Your application is accepted.
+s117,office,Wait outside please.
+s118,office,What is your phone number?
+s119,office,Your interview is at eleven.
+s120,office,You need a signature from your father.
+s121,office,The office is closed on Saturday.
+s122,office,Your file is lost.
+s123,office,Please come on time.
+s124,office,Who sent you here?
+s125,office,Your pension starts next month.
+s126,daily,I am hungry.
+s127,daily,My name is Rumpa.
+s128,daily,I live in Kolkata.
+s129,daily,Where is the toilet?
+s130,daily,I do not understand.
+s131,daily,Please write it down.
+s132,daily,Please speak slowly.
+s133,daily,I am deaf.
+s134,daily,Can you help me?
+s135,daily,My mother is sick.
+s136,daily,It is raining today.
+s137,daily,I will come tomorrow.
+s138,daily,Thank you very much.
+s139,daily,"Sorry, I am late."
+s140,daily,What time is it?
+s141,daily,I want water.
+s142,daily,My brother works in Delhi.
+s143,daily,We are going home.
+s144,daily,I like tea.
+s145,daily,Call me tomorrow evening.
