@@ -1,0 +1,20 @@
+{
+  "kept": 542,
+  "dropped": 805,
+  "dropped_by_reason": {
+    "word-without-sign": 618,
+    "not-a-sentence": 96,
+    "time-first": 39,
+    "question-last": 32,
+    "format": 10,
+    "negation-after-verb": 5,
+    "fingerspelled-a-sign": 3,
+    "no-copula-or-article": 1,
+    "duplicate": 1
+  },
+  "kept_by_language": {
+    "original": 375,
+    "hi": 84,
+    "bn": 83
+  }
+}

@@ -1,0 +1,3176 @@
+sentence,enhanced_prompt,enhanced_completion,target_language,target_language_code,expand_row_source,id,original_context,setting
+"Capture authentic frustrated tones for e-commerce datasets.
+
+shop",,SHOP ONLINE DATA REAL FRUSTRATED VOICE RECORD,original,original,similar,,,
+"Craft a semantically rich yet natural sentence.
+
+study",,EVERY-DAY I BOOK MANY STUDY HARD,original,original,similar,,,
+"What is the current overdraft limit?
+
+bank",,CURRENT OVERDRAFT-LIMIT WHAT,original,original,similar,,,
+"Please state your date of birth.
+
+hospital",,YOUR BIRTH-DATE WHAT,original,original,similar,,,
+"I need those reports by Friday.
+
+office",,FRIDAY I REPORT THOSE NEED,original,original,similar,,,
+"Please look at my hands now
+
+signing",,NOW MY HAND LOOK,original,original,similar,,,
+"Categorize the mythological entities in this text.
+
+library",,MYTHOLOGICAL ENTITY CATEGORIZE LIBRARY,original,original,similar,,,
+"Produce linguistically sound Bulgarian sentence variations.
+
+studio",,STUDIO B-U-L-G-A-R-I-A-N SENTENCE VARIATION MAKE,original,original,similar,,,
+"Could you CC the manager?
+
+office",,MANAGER CC YOU,original,original,similar,,,
+"Infer the speaker intentionality from this utterance.
+
+office",,OFFICE WHAT,original,original,similar,,,
+"Check the vowel representation in this syllable.
+
+classroom",,SYLLABLE THIS VOWEL REPRESENTATION CHECK,original,original,similar,,,
+"Does CAD mean something different in Toronto
+
+canadian",,TORONTO CAD MEAN DIFFERENT WHAT,original,original,similar,,,
+"Interpret the emotional tone of this acronym.
+
+chat",,EMOTION TONE ACRONYM CHAT INTERPRET HOW,original,original,similar,,,
+"Your new checkbook will arrive by mail.
+
+bank",,NEW CHECKBOOK MAIL COME,original,original,similar,,,
+"The principal wants to see you.
+
+school",,PRINCIPAL SEE YOU WANT,original,original,similar,,,
+"Who is implied by the WRU query
+
+messaging",,WRU QUERY WHO IMPLIED,original,original,similar,,,
+आपका बैग मिल गया है।,,BAG YOUR POLICE FIND,Hindi,hi,,s094,पुलिस,police
+"Is there an ATM nearby?
+
+bank",,NEARBY ATM EXIST QUESTION,original,original,similar,,,
+"Check the current exchange rate.
+
+bank",,BANK EXCHANGE-RATE CURRENT CHECK,original,original,similar,,,
+"Determine if these technical sentences paraphrase.
+
+port",,TECHNICAL SENTENCE THESE SAME-MEANING IF CHECK,original,original,similar,,,
+"Summarize the cross-linguistic text core.
+
+office",,OFFICE CROSS-LANGUAGE TEXT CORE SUMMARY WHAT,original,original,similar,,,
+"Identify the epenthesis errors in this speech.
+
+classroom",,CLASSROOM SPEECH THIS EPENTHESIS ERROR IDENTIFY,original,original,similar,,,
+Your loan is approved.,,BANK LOAN YOUR APPROVE,original,original,,s056,bank,bank
+"Does this check clear today?
+
+bank",,TODAY CHECK CLEAR WHERE,original,original,similar,,,
+"The printer is jammed.
+
+office",,OFFICE PRINTER JAM,original,original,similar,,,
+"The wire transfer is complete.
+
+bank",,WIRE-TRANSFER COMPLETE,original,original,similar,,,
+"Your boarding pass, please.
+
+airport",,BOARDING-PASS YOUR PLEASE,original,original,similar,,,
+यह कितने का है?,,THIS PRICE HOW-MUCH,Hindi,hi,,s096,दुकान,shop
+"What does ILBL8 imply about timing
+
+texting",,TIMING WHAT,original,original,similar,,,
+"Your loan application is pending.
+
+bank",,LOAN APPLICATION YOUR PENDING,original,original,similar,,,
+"Submit your assignment by Friday.
+
+school",,FRIDAY ASSIGNMENT YOUR SUBMIT,original,original,similar,,,
+"Let's schedule a sync meeting.
+
+office",,OFFICE MEETING WE FIX,original,original,similar,,,
+"CC the manager on this.
+
+office",,MANAGER CC THIS,original,original,similar,,,
+"Where is the triage nurse?
+
+hospital",,HOSPITAL TRIAGE NURSE WHERE,original,original,similar,,,
+ধীরে ধীরে শ্বাস নিন।,,BREATH SLOW TAKE,Bangla,bn,,s027,হাসপাতাল,hospital
+"Your flight is delayed slightly.
+
+airport",,FLIGHT YOUR DELAY SLIGHT,original,original,similar,,,
+"Please enter your PIN.
+
+bank",,BANK PIN YOUR ENTER,original,original,similar,,,
+"Your insurance is not valid.
+
+hospital",,INSURANCE YOUR VALID NOT,original,original,similar,,,
+"Trace the espresso lexical evolution.
+
+daily",,COFFEE WORD CHANGE FOLLOW SHOW,original,original,similar,,,
+আপনি কি বুঝতে পেরেছেন?,,YOU UNDERSTAND WHAT,Bangla,bn,,s036,বিদ্যালয়,school
+"Please sign the wire transfer.
+
+bank",,WIRE-TRANSFER SIGN PLEASE,original,original,similar,,,
+"Please sign the disclosure form.
+
+bank",,DISCLOSURE FORM THIS SIGN,original,original,similar,,,
+"Please wait for the beep.
+
+phone",,BEEP UNTIL WAIT,original,original,similar,,,
+"Withdrawal limit reached today.
+
+bank",,TODAY BANK WITHDRAW-LIMIT REACH,original,original,similar,,,
+"Please repeat the ancestral naming convention.
+
+community",,ANCESTOR NAMING CONVENTION REPEAT,original,original,similar,,,
+"Can you hold while I transfer you?
+
+office",,YOU HOLD I TRANSFER YOU,original,original,similar,,,
+"Do you have a pass?
+
+school",,SCHOOL PASS YOU HAVE,original,original,similar,,,
+"Please submit the expense report.
+
+office",,EXPENSE-REPORT SUBMIT,original,original,similar,,,
+"I need to open account.
+
+bank",,BANK ACCOUNT OPEN I NEED,original,original,similar,,,
+कृपया कल पुलिस स्टेशन आएं।,,TOMORROW POLICE-STATION COME,Hindi,hi,,s087,पुलिस,police
+कृपया इसे लिख लें।,,PLEASE WRITE THIS DAILY,Hindi,hi,,s131,दैनिक,daily
+এটিএমটি বাইরে অবস্থিত।,,ATM OUTSIDE BANK,Bangla,bn,,s061,ব্যাংক,bank
+"Take two pills every hour.
+
+pharmacy",,EVERY-HOUR PILL 2 TAKE,original,original,similar,,,
+আমরা রবিবার বন্ধ থাকি।,,SUNDAY SHOP WE CLOSE,Bangla,bn,,s109,দোকান,shop
+"The audit starts on Monday.
+
+office",,MONDAY AUDIT START,original,original,similar,,,
+आज हम पौधों के बारे में सीखेंगे।,,TODAY WE PLANT ABOUT LEARN,Hindi,hi,,s032,school,school
+আপনার আজ একটি ইনজেকশন নেওয়া প্রয়োজন।,,TODAY HOSPITAL INJECTION YOU NEED,Bangla,bn,,s016,হাসপাতাল,hospital
+मुझे भूख लगी है।,,I HUNGRY,Hindi,hi,,s126,दैनिक,daily
+"What are the overdraft fees?
+
+bank",,BANK OVERDRAFT FEE HOW-MUCH,original,original,similar,,,
+"Schedule a one-on-one meeting.
+
+office",,OFFICE ONE-ON-ONE MEETING SCHEDULE,original,original,similar,,,
+"Let's schedule a follow-up meeting.
+
+office",,OFFICE FOLLOW-UP MEETING WE SCHEDULE,original,original,similar,,,
+"The conference room is booked until noon.
+
+office",,NOON UNTIL CONFERENCE-ROOM BOOK,original,original,similar,,,
+मेरा भाई दिल्ली में काम करता है।,,DELHI MY BROTHER WORK DAILY,Hindi,hi,,s142,दैनिक,daily
+"Your balance is insufficient here.
+
+bank",,HERE BALANCE YOUR INSUFFICIENT,original,original,similar,,,
+"Is SLAP used ironically in this thread
+
+social",,THIS THREAD SLAP IRONIC USE WHAT,original,original,similar,,,
+"Where is your triage card?
+
+hospital",,TRIAGE-CARD YOUR WHERE,original,original,similar,,,
+We close on Sunday.,,SUNDAY SHOP CLOSE,original,original,,s109,shop,shop
+"Should we use Bokmål or Nynorsk
+
+policy",,B-O-K-M-A-L N-Y-N-O-R-S-K WE USE WHICH,original,original,similar,,,
+Your file is lost.,,OFFICE FILE YOUR LOST,original,original,,s122,office,office
+"I'd like to open account.
+
+bank",,BANK ACCOUNT OPEN I,original,original,similar,,,
+"Flag this term as culturally sensitive immediately.
+
+government",,GOVERNMENT CULTURE-SENSITIVE FLAG NOW,original,original,similar,,,
+"Compare the Italic and Germanic divergence points.
+
+classroom",,ITALIC GERMANIC DIFFERENCE POINT COMPARE,original,original,similar,,,
+আজ আমরা উদ্ভিদ সম্পর্কে শিখব।,,TODAY SCHOOL WE PLANT ABOUT LEARN,Bangla,bn,,s032,স্কুল,school
+অনেক ধন্যবাদ।,,THANK-YOU VERY-MUCH DAILY,Bangla,bn,,s138,দৈনিক,daily
+"The library is now closed.
+
+school",,NOW LIBRARY CLOSE,original,original,similar,,,
+"How does Maate dialect vary lexically
+
+regional",,M-A-A-T-E LANGUAGE REGION WORD DIFFERENT HOW,original,original,similar,,,
+"Welcome to our new home
+
+refugee",,REFUGEE OUR NEW HOME WELCOME,original,original,similar,,,
+"Flag this transaction for fraud review.
+
+bank",,TRANSACTION THIS FRAUD REVIEW FLAG,original,original,similar,,,
+"Analyze the diplomatic usage of stand here.
+
+office",,OFFICE STAND-HERE DIPLOMACY USE STUDY,original,original,similar,,,
+"The nurse is coming soon.
+
+hospital",,SOON NURSE COME,original,original,similar,,,
+The metro station is near.,,METRO-STATION NEAR,original,original,,s071,transport,transport
+"Encode the power dynamics in this dialogue.
+
+station",,STATION,original,original,similar,,,
+"Preserve the Vedic text byte integrity.
+
+school",,SCHOOL,original,original,similar,,,
+"The heart rate is dropping.
+
+hospital",,HEART-RATE DROP,original,original,similar,,,
+"Open your textbooks to page ten.
+
+school",,PAGE 10 TEXTBOOK YOUR OPEN,original,original,similar,,,
+"Please wait in the waiting area quietly.
+
+hospital",,WAITING-AREA QUIET WAIT,original,original,similar,,,
+আমার ক্ষিদে পেয়েছে।,,I HUNGRY,Bangla,bn,,s126,দৈনিক,daily
+"What is the taboo replacement?
+
+daily",,TABOO REPLACEMENT WHAT,original,original,similar,,,
+"Raise your hand for questions.
+
+school",,QUESTION HAND RAISE,original,original,similar,,,
+"Decompose the activity predicate semantics clearly.
+
+office",,OFFICE,original,original,similar,,,
+"Administer ten milligrams of morphine.
+
+hospital",,MORPHINE 10 MG GIVE,original,original,similar,,,
+"Annotate the noun phrase boundaries here.
+
+school",,"You must translate sentences into ISL gloss, not annotate noun phrases. Please provide a full sentence to translate.",original,original,similar,,,
+"Transcribe the tonal accentuation accurately.
+
+bantu",,B-A-N-T-U TONE ACCENT WRITE CORRECT,original,original,similar,,,
+"Categorize the financial acronym expansion.
+
+office",,OFFICE,original,original,similar,,,
+"Analyze the orthographic error propagation in subtitles.
+
+cinema",,SUBTITLE ORTHOGRAPHIC ERROR ANALYSIS CINEMA DO,original,original,similar,,,
+"Who is the project lead?
+
+office",,PROJECT LEAD WHO,original,original,similar,,,
+"Construct a precise Portuguese sentence with correct aspect.
+
+university",,UNIVERSITY,original,original,similar,,,
+আমার মা অসুস্থ।,,আমার মা অসুস্থ।,Bangla,bn,,s135,দৈনিক,daily
+"Schedule a meeting for Monday.
+
+office",,MONDAY OFFICE MEETING SCHEDULE,original,original,similar,,,
+"TYAFY for the hilarious roast
+
+irony",,ROAST VERY FUNNY YOUR THANK-YOU,original,original,similar,,,
+"I need a cashier's check.
+
+bank",,I CASHIER-CHECK NEED,original,original,similar,,,
+"The ATM is out of service.
+
+bank",,ATM WORK NOT,original,original,similar,,,
+"Your performance review is ready.
+
+office",,PERFORMANCE-REVIEW YOUR READY,original,original,similar,,,
+आपका प्रमाणपत्र गुरुवार को तैयार हो जाएगा।,,THURSDAY CERTIFICATE YOUR READY,Hindi,hi,,s114,कार्यालय,office
+আপনার পেনশন আগামী মাস থেকে শুরু হবে।,,NEXT-MONTH PENSION YOUR START,Bangla,bn,,s125,অফিস,office
+"Submit your essays by Friday.
+
+school",,FRIDAY ESSAY YOUR SUBMIT,original,original,similar,,,
+क्या आप समझ गए?,,YOU UNDERSTAND SCHOOL WHAT,Hindi,hi,,s036,स्कूल,school
+Why are you late?,,YOU LATE WHY,original,original,,s042,school,school
+आपका फ़ोन नंबर क्या है?,,OFFICE PHONE NUMBER YOUR WHAT,Hindi,hi,,s118,कार्यालय,office
+"Reconstruct the diplomatic quotation syntax.
+
+office",,OFFICE,original,original,similar,,,
+"Please sharpen your pencil.
+
+school",,PENCIL YOUR SHARPEN,original,original,similar,,,
+"Why are they so big mad
+
+social",,THEY BIG MAD WHY,original,original,similar,,,
+"Does your insurance cover this?
+
+hospital",,YOUR INSURANCE HOSPITAL THIS COVER,original,original,similar,,,
+"Deconstruct the collocational restrictions in this phrase.
+
+seminar",,PHRASE THIS SEMINAR WORDS TOGETHER LIMITS BREAK-DOWN,original,original,similar,,,
+"Dissect the etymology of this proverbial metaphor.
+
+library",,METAPHOR WORD ORIGIN ANALYZE,original,original,similar,,,
+"Hand in your essays here.
+
+school",,ESSAY YOUR HERE HAND-IN,original,original,similar,,,
+"N2M just catching up on life
+
+casual",,LIFE CATCH-UP NOW,original,original,similar,,,
+লাঞ্চ বিরতি একটায়।,,1 LAUNCH-BREAK SCHOOL,Bangla,bn,,s044,স্কুল,school
+"The fire drill starts in two minutes.
+
+school",,TWO MINUTE FIRE-DRILL START,original,original,similar,,,
+"Verify this lexical semantic constraint.
+
+office",,OFFICE,original,original,similar,,,
+"Identify the initial consonant repetition now.
+
+classroom",,NOW INITIAL-CONSONANT REPETITION CLASSROOM IDENTIFY,original,original,similar,,,
+"The quarterly goals are set.
+
+office",,OFFICE GOALS QUARTERLY SET,original,original,similar,,,
+आपको अपने पिता से हस्ताक्षर की आवश्यकता है।,,FATHER SIGN YOUR NEED,Hindi,hi,,s120,कार्यालय,office
+आपका परिणाम अच्छा है।,,RESULT YOUR GOOD,Hindi,hi,,s046,school,school
+"What is the logical opposite?
+
+daily",,DAILY OPPOSITE WHAT,original,original,similar,,,
+আমি বধির।,,I DEAF DAILY,Bangla,bn,,s133,দৈনিক,daily
+"Decode the social meaning of this shorthand
+
+internet",,I UNDERSTAND NOT,original,original,similar,,,
+पुस्तकालय नौ बजे खुलता है।,,NINE LIBRARY OPEN,Hindi,hi,,s041,स्कूल,school
+"Please repeat that verb form.
+
+school",,VERB THAT REPEAT,original,original,similar,,,
+अपना आधार कार्ड लाएं।,,AADHAAR-CARD YOUR BRING,Hindi,hi,,s054,bank,bank
+"Apply the gauze to this.
+
+hospital",,GAUZE THIS APPLY,original,original,similar,,,
+"The cafeteria is now open.
+
+school",,NOW CAFETERIA OPEN,original,original,similar,,,
+"Homework is due at the start of class.
+
+school",,CLASS START HOMEWORK DUE,original,original,similar,,,
+तुम्हारा गृहकार्य कहाँ है?,,HOMEWORK YOUR SCHOOL WHERE,Hindi,hi,,s033,स्कूल,school
+Your mother called the school.,,SCHOOL YOUR MOTHER CALL,original,original,,s039,school,school
+"Please stop talking.
+
+school",,SCHOOL TALK STOP,original,original,similar,,,
+यह फॉर्म भरें और इसे नर्स को दें।,,FORM THIS FILL NURSE GIVE,Hindi,hi,,s022,अस्पताल,hospital
+ব্যথা কি রাতে বেশি হয়?,,NIGHT PAIN MORE HOSPITAL,Bangla,bn,,s021,হাসপাতাল,hospital
+"What oral tradition frames this greeting
+
+cultural",,GREETING THIS ORAL-TRADITION CULTURAL WHAT,original,original,similar,,,
+"Open your books to page ten.
+
+school",,PAGE 10 OPEN,original,original,similar,,,
+"Suture the wound carefully now.
+
+hospital",,NOW WOUND SUTURE CAREFUL,original,original,similar,,,
+"Your balance is insufficient today.
+
+bank",,TODAY BANK YOUR BALANCE INSUFFICIENT,original,original,similar,,,
+Your form is incomplete.,,FORM YOUR INCOMPLETE NOT,original,original,,s111,office,office
+"Contextualize this dialect variation within the region.
+
+village",,VILLAGE REGION LANGUAGE DIFFERENT EXPLAIN,original,original,similar,,,
+"Your credit limit is reached.
+
+bank",,CREDIT-LIMIT YOUR REACH,original,original,similar,,,
+"Please sign the deposit slip.
+
+bank",,DEPOSIT-SLIP THIS SIGN,original,original,similar,,,
+What is your phone number?,,YOUR PHONE NUMBER OFFICE WHAT,original,original,,s118,office,office
+"Construct the sentence using Eastern Armenian syntax.
+
+academy",,ACADEMY,original,original,similar,,,
+"Please open your textbooks now.
+
+school",,NOW TEXTBOOK YOUR OPEN,original,original,similar,,,
+"Note the oral tradition context.
+
+school",,SCHOOL,original,original,similar,,,
+"Please mark the sandhi split here
+
+school",,SCHOOL,original,original,similar,,,
+"Analyze the grammatical differences shaping thought patterns.
+
+center",,GRAMMAR DIFFERENT THINK PATTERN CHANGE STUDY,original,original,similar,,,
+"Distinguish these historical semantic entities.
+
+office",,OFFICE,original,original,similar,,,
+परीक्षा से पहले कुछ भी न खाएं।,,EXAM BEFORE FOOD ANY EAT NOT,Hindi,hi,,s009,अस्पताल,hospital
+আমাদের কাছে আজ এটি নেই।,,TODAY WE SHOP THIS HAVE NOT,Bangla,bn,,s099,দোকান,shop
+"Please remain seated until the doctor calls.
+
+hospital",,DOCTOR CALL UNTIL YOU SIT,original,original,similar,,,
+"দুঃখিত, আমি দেরি করেছি।",,SORRY I LATE,Bangla,bn,,s139,দৈনিক,daily
+"Schedule a follow-up for Tuesday.
+
+office",,TUESDAY FOLLOW-UP APPOINTMENT FIX,original,original,similar,,,
+"Resolve the espresso orthographic debate.
+
+daily",,ESPRESSO SPELLING DEBATE SOLVE,original,original,similar,,,
+"Her surname tells a deep story
+
+heritage",,HER SURNAME STORY DEEP TELL,original,original,similar,,,
+"Open your textbooks now.
+
+school",,NOW TEXTBOOK YOUR OPEN,original,original,similar,,,
+"Select the correct cinematic verb aspect.
+
+daily",,EVERYDAY,original,original,similar,,,
+"The X-ray looks clear.
+
+hospital",,X-RAY CLEAR LOOK,original,original,similar,,,
+আপনার ফর্মটি অসম্পূর্ণ।,,FORM YOUR INCOMPLETE,Bangla,bn,,s111,অফিস,office
+"Can we reschedule the meeting?
+
+office",,MEETING WE RESCHEDULE CAN,original,original,similar,,,
+"Measure the vowel length in this geminate.
+
+booth",,GEMINATE THIS VOWEL LENGTH MEASURE,original,original,similar,,,
+"Analyze the pragmatic force of this utterance.
+
+digital",,SENTENCE MEANING CHECK,original,original,similar,,,
+आपका ऑपरेशन अगले सप्ताह हो रहा है।,,NEXT-WEEK HOSPITAL OPERATION YOUR,Hindi,hi,,s024,अस्पताल,hospital
+"Submit your assignment by Friday morning.
+
+school",,FRIDAY MORNING ASSIGNMENT YOUR SUBMIT,original,original,similar,,,
+"The nurse will be with you shortly.
+
+hospital",,SHORTLY NURSE YOU WITH,original,original,similar,,,
+"Segment the breath group after pause.
+
+studio",,PAUSE AFTER BREATH-GROUP SEGMENT,original,original,similar,,,
+कार्यालय शनिवार को बंद रहता है।,,SATURDAY OFFICE CLOSE,Hindi,hi,,s121,कार्यालय,office
+आपका कार्ड डाक द्वारा आएगा।,,BANK CARD POST BY COME,Hindi,hi,,s058,बैंक,bank
+मुझे समझ नहीं आ रहा है।,,I UNDERSTAND NOT,Hindi,hi,,s130,दैनिक,daily
+आप कौन सा रंग चाहते हैं?,,RANG WHICH YOU WANT,Hindi,hi,,s102,खरीदारी,shop
+"This Edo dialect term is archaic
+
+historical",,EDO DIALECT TERM THIS ARCHAIC HISTORICAL,original,original,similar,,,
+আপনার বাবার কাছ থেকে একটি স্বাক্ষর প্রয়োজন।,,OFFICE YOUR FATHER FROM SIGNATURE ONE NEED,Bangla,bn,,s120,অফিস,office
+नकदी जमा काउंटर दो पर करें।,,COUNTER-2 CASH DEPOSIT DO,Hindi,hi,,s063,बैंक,bank
+"The vault is closed for the weekend.
+
+bank",,WEEKEND BANK VAULT CLOSE,original,original,similar,,,
+"Clear the operating room now.
+
+hospital",,NOW OPERATING-ROOM CLEAR,original,original,similar,,,
+প্রতিদিন আপনার পানির বোতল সাথে আনুন।,,EVERY-DAY WATER-BOTTLE YOUR BRING SCHOOL,Bangla,bn,,s040,স্কুল,school
+"Parse the syntactic ambiguity carefully.
+
+sports",,SPORTS,original,original,similar,,,
+"Classify the geopolitical entity reference.
+
+office",,OFFICE,original,original,similar,,,
+"Sorry, I am late.",,SORRY I LATE,original,original,,s139,daily,daily
+"Prepare the patient for discharge now.
+
+hospital",,NOW PATIENT DISCHARGE PREPARE,original,original,similar,,,
+আপনার সাক্ষাতকার এগারোটায়।,,11 APPOINTMENT YOUR,Bangla,bn,,s119,অফিস,office
+"The IV drip is slowing.
+
+hospital",,HOSPITAL IV DRIP SLOW,original,original,similar,,,
+गलियारे में न दौड़ें।,,SCHOOL CORRIDOR RUN NOT,Hindi,hi,,s048,स्कूल,school
+कृपया अपना टिकट दिखाएं।,,PLEASE TICKET YOUR SHOW,Hindi,hi,,s078,परिवहन,transport
+"Does this require a witness?
+
+bank",,WITNESS NEED NOT,original,original,similar,,,
+আমার ভাই দিল্লিতে কাজ করেন।,,DAILY BROTHER MY DELHI WORK DO,Bangla,bn,,s142,দৈনিক,daily
+"I need to open an account.
+
+bank",,I BANK ACCOUNT OPEN NEED,original,original,similar,,,
+The doctor will see you now.,,NOW DOCTOR SEE YOU,original,original,,s006,hospital,hospital
+"Categorize this ethnolinguistic heritage data.
+
+office",,LANGUAGE CULTURE INFORMATION OFFICE GROUP,original,original,similar,,,
+"Is this on the exam?
+
+school",,EXAM THIS ON WHAT,original,original,similar,,,
+Your bag is found.,,YOUR BAG FIND POLICE,original,original,,s094,police,police
+The library opens at nine.,,NINE LIBRARY OPEN,original,original,,s041,school,school
+How much money do you want to withdraw?,,YOU MONEY HOW-MUCH WITHDRAW WANT,original,original,,s053,bank,bank
+"Your appointment is now ready.
+
+office",,NOW APPOINTMENT YOUR READY,original,original,similar,,,
+তিন নম্বর প্ল্যাটফর্মে অপেক্ষা করুন।,,3 PLATFORM WAIT,Bangla,bn,,s075,পরিবহন,transport
+Is this seat free?,,SEAT THIS FREE QUESTION,original,original,,s076,transport,transport
+"Identify the semantic incompatibility here.
+
+office",,OFFICE HERE MEANING WRONG FIND,original,original,similar,,,
+দয়া করে সময়মতো আসুন।,,TIME PLEASE COME,Bangla,bn,,s123,অফিস,office
+শিয়ালদায় ট্রেন পরিবর্তন করুন।,,SHIALDAH TRAIN CHANGE,Bangla,bn,,s074,পরিবহন,transport
+खूब पानी पिएं।,,WATER MUCH DRINK,Hindi,hi,,s010,अस्पताल,hospital
+आपकी फ़ाइल खो गई है।,,OFFICE FILE YOUR LOST,Hindi,hi,,s122,कार्यालय,office
+"I need a new toner.
+
+office",,I TONER NEW NEED,original,original,similar,,,
+"Categorize organizations and locations within this complex structure.
+
+office",,THIS COMPLEX STRUCTURE INSIDE ORGANIZATION PLACE GROUP,original,original,similar,,,
+My name is Rumpa.,,MY NAME R-U-M-P-A,original,original,,s127,daily,daily
+"Please sign the discharge papers.
+
+hospital",,DISCHARGE PAPERS THESE SIGN PLEASE,original,original,similar,,,
+"Please sign the orthography reform document.
+
+office",,DOCUMENT SIGN,original,original,similar,,,
+"The slang reflects local power dynamics
+
+societal",,SLANG LOCAL POWER-DYNAMICS SOCIETAL REFLECT,original,original,similar,,,
+आपकी नियुक्ति कल सुबह 10 बजे है।,,KAL SUBAH 10 APPOINTMENT YOUR HOSPITAL,Hindi,hi,,s001,अस्पताल,hospital
+This is cheaper.,,SHOP THIS CHEAPER,original,original,,s103,shop,shop
+Pay at the counter.,,COUNTER PAY,original,original,,s101,shop,shop
+"Analyze this intricate tense formation.
+
+school",,SCHOOL,original,original,similar,,,
+"That derogatory term carries heavy history
+
+taboo",,THAT TERM HISTORY HEAVY TABOO,original,original,similar,,,
+आप कितने दिनों से बीमार हैं?,,YOU SICK HOW-MANY DAY,Hindi,hi,,s012,अस्पताल,hospital
+"Do you have a hall pass?
+
+school",,SCHOOL HALL-PASS YOU HAVE,original,original,similar,,,
+মেট্রো স্টেশনটি কাছেই আছে।,,METRO STATION NEAR,Bangla,bn,,s071,পরিবহন,transport
+অফিসটি শনিবার বন্ধ থাকে।,,SATURDAY OFFICE CLOSE,Bangla,bn,,s121,অফিস,office
+टिकट की कीस बीस रुपये है।,,TRANSPORT TICKET PRICE 20 RUPEE,Hindi,hi,,s069,परिवहन,transport
+আপনি কি তার মুখ দেখেছেন?,,আপনি কি পুলিশের মুখ দেখেছেন? → YOU POLICE FACE SEE WHAT,Bangla,bn,,s093,পুলিশ,police
+आवेदन स्वीकार कर लिया गया है।,,APPLICATION ACCEPT,Hindi,hi,,s116,कार्यालय,office
+"Please sign the deposit slip clearly.
+
+bank",,DEPOSIT-SLIP CLEAR SIGN,original,original,similar,,,
+The shop opens at nine.,,9 SHOP OPEN,original,original,,s104,shop,shop
+"How to simplify this regulatory jargon
+
+pharma",,MEDICINE RULES WORDS SIMPLE MAKE HOW,original,original,similar,,,
+It is raining today.,,TODAY RAIN,original,original,,s136,daily,daily
+"Is this vowel shift recorded?
+
+daily",,VOWEL-SHIFT THIS RECORD YES-NO,original,original,similar,,,
+Who sent you here?,,OFFICE SEND YOU WHO,original,original,,s124,office,office
+"Notarize this document before leaving.
+
+bank",,DOCUMENT THIS LEAVE BEFORE NOTARIZE,original,original,similar,,,
+"Your loan application is currently under review.
+
+bank",,LOAN APPLICATION YOUR REVIEW UNDER,original,original,similar,,,
+"Where is the science laboratory?
+
+school",,SCIENCE LABORATORY WHERE,original,original,similar,,,
+"Normalize the temporal expressions to canonical forms.
+
+server",,SERVER TIME NORMALIZE,original,original,similar,,,
+আপনার সার্টিফিকেট বৃহস্পতিবার প্রস্তুত হবে।,,THURSDAY CERTIFICATE YOUR OFFICE PREPARE,Bangla,bn,,s114,অফিস,office
+"Hand in your essays tomorrow.
+
+school",,TOMORROW ESSAY YOUR HAND-IN,original,original,similar,,,
+"Caption this strict syntactic constraint.
+
+hospital",,HOSPITAL,original,original,similar,,,
+"Please fill out this form.
+
+hospital",,FORM THIS FILL,original,original,similar,,,
+You need an injection today.,,TODAY INJECTION YOU NEED,original,original,,s016,hospital,hospital
+"Evaluate these truth conditions strictly.
+
+office",,OFFICE,original,original,similar,,,
+"Observe the diglossic shift in register.
+
+market",,MARKET,original,original,similar,,,
+The road is closed today.,,TODAY ROAD CLOSED,original,original,,s079,transport,transport
+Raise your hand if you know the answer.,,ANSWER KNOW HAND RAISE,original,original,,s047,school,school
+"Please fill out this consent form completely.
+
+hospital",,CONSENT-FORM THIS FULL FILL,original,original,similar,,,
+आखिरी बस रात दस बजे है।,,NIGHT 10 BUS LAST,Hindi,hi,,s073,परिवहन,transport
+"Tag the part of speech for this token.
+
+office",,OFFICE,original,original,similar,,,
+"This subreddit creates its own language
+
+online",,ONLINE SUBREDDIT THIS LANGUAGE OWN CREATE,original,original,similar,,,
+আমরা বাড়ি যাচ্ছি।,,EVERYDAY WE HOME GO,Bangla,bn,,s143,দৈনিক,daily
+"Break down the word into component sounds.
+
+nursery",,WORD NURSERY SOUND COMPONENT BREAK-DOWN HOW,original,original,similar,,,
+দয়া করে আপনার টিকিটটি দেখান।,,TICKET YOUR SHOW PLEASE,Bangla,bn,,s078,পরিবহন,transport
+"Contextualize the hunting terminology within oral tradition.
+
+village",,VILLAGE STORY HUNT WORDS EXPLAIN,original,original,similar,,,
+"Apply for a mortgage here.
+
+bank",,BANK HERE MORTGAGE APPLY,original,original,similar,,,
+"Please sign the consent form here.
+
+hospital",,HERE CONSENT FORM SIGN,original,original,similar,,,
+"Transliterate the dialectal slang into standard script.
+
+market",,market,original,original,similar,,,
+"Explain the pragmatic negation in this kinship term.
+
+home",,KINSHIP TERM HOME THIS PRAGMATIC NEGATION EXPLAIN,original,original,similar,,,
+सड़क आज बंद है।,,TODAY ROAD CLOSE,Hindi,hi,,s079,परिवहन,transport
+আপনার পাসবুক আপডেট করা হয়েছে।,,PASSBOOK YOUR UPDATE DONE,Bangla,bn,,s062,ব্যাংক,bank
+"Note the Prairie dialect variation here.
+
+archive",,NOTE DIALECT PRAIRIE HERE VARIATION,original,original,similar,,,
+"Is this register formally appropriate?
+
+office",,OFFICE LANGUAGE FORMAL CORRECT YES-NO,original,original,similar,,,
+The ticket costs twenty rupees.,,TICKET COST 20 RUPEE,original,original,,s069,transport,transport
+"How does this accent evolve?
+
+daily",,THIS ACCENT EVOLVE HOW,original,original,similar,,,
+"The constitutional text lacks linguistic precision
+
+legal",,CONSTITUTION TEXT LANGUAGE CLEAR NOT,original,original,similar,,,
+"Tuck in your shirt, please.
+
+school",,SHIRT TUCK-IN PLEASE,original,original,similar,,,
+"Diagnose the Gen-Z typing error.
+
+daily",,TODAY TYPE ERROR GEN-Z WHAT,original,original,similar,,,
+"Assess the historical phrasing accuracy strictly.
+
+archive",,PAST WORDS CORRECT CHECK STRICT,original,original,similar,,,
+পরীক্ষার আগে কিছুই খাবেন না।,,EXAM BEFORE FOOD EAT NOT,Bangla,bn,,s009,হাসপাতাল,hospital
+"Preserve meaning in this transformation.
+
+school",,SCHOOL,original,original,similar,,,
+Show me your old prescription.,,PRESCRIPTION OLD YOUR SHOW,original,original,,s019,hospital,hospital
+Take the second turn on the right.,,TURN RIGHT SECOND TAKE,original,original,,s080,transport,transport
+"Is this account interest bearing?
+
+bank",,ACCOUNT INTEREST HAVE YES-NO,original,original,similar,,,
+I am deaf.,,I DEAF,original,original,,s133,daily,daily
+"I need a blood test.
+
+clinic",,CLINIC BLOOD-TEST I NEED,original,original,similar,,,
+"Apply for a personal loan.
+
+bank",,LOAN PERSONAL APPLY,original,original,similar,,,
+"Please read the first paragraph.
+
+school",,SCHOOL FIRST PARAGRAPH READ,original,original,similar,,,
+আপনার অ্যাকাউন্ট নম্বরটি কী?,,YOUR ACCOUNT NUMBER WHAT,Bangla,bn,,s059,ব্যাংক,bank
+"Annotate sentiment in this morphologically complex language sample.
+
+lab",,THIS LANGUAGE EXAMPLE HARD FEELING MARK L-A-B,original,original,similar,,,
+"Correct the Devanagari orthographic error.
+
+daily",,EVERYDAY,original,original,similar,,,
+"Translate the Lugbara indigenous phrase.
+
+daily",,EVERY-DAY,original,original,similar,,,
+"Count using numerical concord rules.
+
+school",,SCHOOL,original,original,similar,,,
+"That accent sounds proper northern
+
+dialect",,ACCENT THAT NORTHERN PROPER,original,original,similar,,,
+"I need a hard copy.
+
+office",,HARD-COPY I NEED,original,original,similar,,,
+बैंक चार बजे बंद हो जाता है।,,FOUR O'CLOCK BANK CLOSE,Hindi,hi,,s055,bank,bank
+"Did you feed the dog?
+
+daily",,DOG FEED YOU DAILY,original,original,similar,,,
+My mother is sick.,,MOTHER MY SICK DAILY,original,original,,s135,daily,daily
+कहाँ दर्द हो रहा है?,,PAIN WHERE HOSPITAL,Hindi,hi,,s005,अस्पताल,hospital
+"How many languages exist worldwide today
+
+typology",,TODAY WORLD LANGUAGE HOW-MANY,original,original,similar,,,
+आपका साक्षात्कार ग्यारह बजे है।,,11 INTERVIEW YOUR,Hindi,hi,,s119,office,office
+"Please remove your jewelry before the scan.
+
+hospital",,SCAN BEFORE JEWELRY YOUR REMOVE,original,original,similar,,,
+"I need access to the shared drive.
+
+office",,I OFFICE SHARED-DRIVE ACCESS NEED,original,original,similar,,,
+আমি আগামীকাল আসব।,,TOMORROW I COME,Bangla,bn,,s137,দৈনিক,daily
+"Your check has been cleared.
+
+bank",,YOUR CHECK CLEAR,original,original,similar,,,
+Please wait for your token number.,,TOKEN NUMBER YOUR WAIT,original,original,,s057,bank,bank
+"I need a new towel.
+
+daily",,TOWEL NEW NEED,original,original,similar,,,
+"Is this seat currently occupied?
+
+office",,SEAT OCCUPIED NOW,original,original,similar,,,
+"Please submit your essays tomorrow.
+
+school",,TOMORROW ESSAY YOUR SUBMIT,original,original,similar,,,
+"Could you forward that email to me?
+
+office",,EMAIL THAT ME FORWARD COULD,original,original,similar,,,
+Wait outside please.,,OUTSIDE WAIT PLEASE,original,original,,s117,office,office
+"GN everyone talk to you tomorrow
+
+chat",,TOMORROW EVERYONE YOU TALK GOOD-NIGHT,original,original,similar,,,
+"Which language has the most speakers
+
+global",,LANGUAGE WHICH SPEAKER MOST,original,original,similar,,,
+"How to phrase this request politely
+
+etiquette",,REQUEST THIS POLITE ASK HOW,original,original,similar,,,
+The officer is in a meeting.,,OFFICER MEETING,original,original,,s113,office,office
+"Withdraw five hundred in cash.
+
+bank",,CASH 500 WITHDRAW,original,original,similar,,,
+"Communication drives cognitive development fundamentally.
+
+lecture",,COMMUNICATION MIND DEVELOP MAIN,original,original,similar,,,
+"Note the behavioral pause duration
+
+clinic",,CLINIC BEHAVIORAL PAUSE DURATION NOTE,original,original,similar,,,
+"Cc the manager on this.
+
+office",,MANAGER CC THIS,original,original,similar,,,
+"Please sharpen your pencils first.
+
+school",,FIRST PENCIL YOUR SHARPEN,original,original,similar,,,
+"Is the nurse available now?
+
+hospital",,NOW NURSE AVAILABLE QUESTION,original,original,similar,,,
+परीक्षा शुक्रवार को है।,,FRIDAY EXAM,Hindi,hi,,s034,school,school
+আপনি কখন আপনার ফোনটি হারিয়েছিলেন?,,WHEN PHONE YOUR LOSE YOU,Bangla,bn,,s083,পুলিশ,police
+"Can I get a loan officer?
+
+bank",,LOAN-OFFICER I GET CAN,original,original,similar,,,
+"The meaning of woke has shifted
+
+activism",,WOKE MEANING SHIFT ACTIVISM,original,original,similar,,,
+"The next train leaves in five.
+
+daily",,FIVE TRAIN LEAVE,original,original,similar,,,
+"How did this abbreviation cross generations
+
+youth",,YOUTH ABBREVIATION THIS GENERATION CROSS HOW,original,original,similar,,,
+"Silence all mobile phones immediately.
+
+school",,NOW MOBILE-PHONE ALL SILENT,original,original,similar,,,
+Is the pain worse at night?,,NIGHT PAIN WORSE QUESTION,original,original,,s021,hospital,hospital
+"Generate structured datasets using tonal pattern rules.
+
+institute",,INSTITUTE TONAL PATTERN RULE USE DATA STRUCTURE CREATE,original,original,similar,,,
+Which class are you in?,,YOU SCHOOL WHICH CLASS,original,original,,s050,school,school
+শিশুটি সুস্থ।,,HOSPITAL CHILD HEALTHY,Bangla,bn,,s018,হাসপাতাল,hospital
+"Generate the neologism interjection form.
+
+daily",,EVERY-DAY,original,original,similar,,,
+Your account is open now.,,NOW ACCOUNT YOUR OPEN,original,original,,s051,bank,bank
+"Please wait in the lobby.
+
+bank",,LOBBY WAIT,original,original,similar,,,
+"Resolve the syntactic ambiguity in this testimony.
+
+court",,THIS TESTIMONY WORDS CONFUSE FIX,original,original,similar,,,
+Thank you very much.,,THANK-YOU VERY-MUCH,original,original,,s138,daily,daily
+Where do you want to go?,,YOU TRANSPORT GO WHERE,original,original,,s068,transport,transport
+The interest rate is seven percent.,,BANK INTEREST-RATE 7 PERCENT,original,original,,s064,bank,bank
+"Why did L8R fade from usage
+
+digital",,L8R FADE WHY,original,original,similar,,,
+"Please quiet down in here.
+
+school",,SCHOOL QUIET,original,original,similar,,,
+कागज़ पर अपना नाम लिखें।,,PAPER NAME WRITE,Hindi,hi,,s037,स्कूल,school
+Where did it happen?,,HAPPEN WHERE,original,original,,s082,police,police
+"Your tone sounds overly aggressive today
+
+conflict",,TODAY YOUR TONE VERY AGGRESSIVE,original,original,similar,,,
+"Deconstruct the implied meaning in this scenario.
+
+office",,OFFICE MEANING EXPLAIN,original,original,similar,,,
+"Sign the back of this.
+
+bank",,THIS BACK SIGN,original,original,similar,,,
+"Is this for extra credit?
+
+school",,SCHOOL EXTRA-CREDIT THIS,original,original,similar,,,
+অটোতে পনেরো মিনিট সময় লাগবে।,,AUTO 15 MINUTE TIME TAKE,Bangla,bn,,s077,পরিবহন,transport
+"The metaphorical mapping seems unclear.
+
+office",,METAPHORICAL MAPPING CLEAR NOT,original,original,similar,,,
+"How does language shape belonging here
+
+identity",,HERE LANGUAGE IDENTITY BELONG SHAPE HOW,original,original,similar,,,
+"Is this seat taken, please?
+
+cinema",,CINEMA SEAT THIS TAKEN PLEASE,original,original,similar,,,
+"Please cite your primary sources.
+
+school",,SCHOOL PRIMARY SOURCES CITE PLEASE,original,original,similar,,,
+"Describe this spatial relationship clearly.
+
+daily",,DAILY,original,original,similar,,,
+"Silence is required in the examination hall.
+
+school",,EXAMINATION-HALL SILENCE NEED,original,original,similar,,,
+"Translate the religious syncretism in this greeting.
+
+market",,MARKET,original,original,similar,,,
+দয়া করে বসুন।,,PLEASE SIT,Bangla,bn,,s035,বিদ্যালয়,school
+"Do you have any known drug allergies?
+
+hospital",,YOU DRUG ALLERGY HAVE ANY,original,original,similar,,,
+"I need a new debit card.
+
+bank",,I DEBIT-CARD NEW NEED,original,original,similar,,,
+"Construct a narrative using locative structures.
+
+classroom",,CLASSROOM LOCATION USE STORY TELL,original,original,similar,,,
+"Detect the semantic anomaly instantly.
+
+semantics",,NOW MEANING WRONG FIND,original,original,similar,,,
+রাস্তাটি আজ বন্ধ আছে।,,TODAY ROAD CLOSE,Bangla,bn,,s079,পরিবহন,transport
+আপনার সুগার লেভেল বেশি।,,SUGAR-LEVEL YOUR HIGH HOSPITAL,Bangla,bn,,s029,হাসপাতাল,hospital
+এটি সস্তা।,,দোকান এটি সস্তা,Bangla,bn,,s103,দোকান,shop
+आपको आज इंजेक्शन लगवाना है।,,TODAY HOSPITAL INJECTION YOU MUST,Hindi,hi,,s016,अस्पताल,hospital
+আপনার আসন নম্বর বারো।,,SEAT-NUMBER YOUR 12,Bangla,bn,,s072,পরিবহন,transport
+আপনার ব্যাগটি পাওয়া গেছে।,,YOUR BAG FOUND POLICE,Bangla,bn,,s094,পুলিশ,police
+"What time is dinner ready?
+
+daily",,DAILY DINNER READY WHAT-TIME,original,original,similar,,,
+আপনি কোন শ্রেণিতে আছেন?,,SCHOOL WHICH,Bangla,bn,,s050,স্কুল,school
+डरो मत।,,YOU FEAR NOT,Hindi,hi,,s088,पुलिस,police
+"Can I get a refill?
+
+pharmacy",,REFILL GET CAN,original,original,similar,,,
+"Decompose the historical semantics of this root.
+
+repository",,repository,original,original,similar,,,
+The doctor is not here today.,,TODAY DOCTOR HERE NOT,original,original,,s023,hospital,hospital
+Your blood test report is ready.,,BLOOD-TEST REPORT READY,original,original,,s008,hospital,hospital
+"The principal will speak in the auditorium.
+
+school",,AUDITORIUM PRINCIPAL SPEAK,original,original,similar,,,
+"Collate the critical editions for digital preservation.
+
+institute",,CRITICAL EDITION DIGITAL SAVE COLLECT,original,original,similar,,,
+আপনার আধার কার্ড নিয়ে আসুন।,,A-A-D-H-A-R CARD BRING,Bangla,bn,,s054,ব্যাংক,bank
+"Your email was not delivered.
+
+office",,EMAIL YOUR DELIVER NOT,original,original,similar,,,
+आपका ऋण स्वीकृत हो गया है।,,LOAN YOUR APPROVE,Hindi,hi,,s056,bank,bank
+এই বাসটি হাওড়ায় যাচ্ছে।,,H-O-W-R-A-H BUS THIS GO,Bangla,bn,,s066,পরিবহন,transport
+"Check the patient's vital signs.
+
+hospital",,HOSPITAL PATIENT VITAL-SIGNS CHECK,original,original,similar,,,
+"Explain how this word imitates natural sound.
+
+theater",,WORD THIS NATURAL SOUND IMITATE HOW EXPLAIN,original,original,similar,,,
+Where is your homework?,,YOUR HOMEWORK SCHOOL WHERE,original,original,,s033,school,school
+"I need a stapler.
+
+office",,OFFICE STAPLER I NEED,original,original,similar,,,
+"Clarify the spatial preposition used here.
+
+park",,PARK WHERE,original,original,similar,,,
+"Does this require a notary?
+
+bank",,BANK THIS NOTARY NEED,original,original,similar,,,
+"Extract the named entity clearly
+
+library",,LIBRARY,original,original,similar,,,
+We will call you.,,WE CALL YOU,original,original,,s089,police,police
+"Turn off your mobile phones.
+
+school",,MOBILE PHONE YOUR TURN-OFF,original,original,similar,,,
+"The quarterly reports are due.
+
+office",,QUARTERLY REPORT DUE,original,original,similar,,,
+"Your account requires additional verification steps.
+
+bank",,ACCOUNT YOUR VERIFICATION ADDITIONAL STEP REQUIRE,original,original,similar,,,
+"Generate authentic phrases reflecting Northern Italian vernacular.
+
+street",,STREET,original,original,similar,,,
+"The quarterly projections look good.
+
+office",,QUARTERLY PROJECTION LOOK GOOD,original,original,similar,,,
+আপনার অভিযোগ নম্বর পঁয়তাল্লিশ।,,POLICE COMPLAINT NUMBER 45 YOUR,Bangla,bn,,s086,পুলিশ,police
+"Hand in your essays now.
+
+school",,NOW ESSAY YOUR HAND-IN,original,original,similar,,,
+ट्रेन एक घंटे लेट है।,,TRAIN ONE-HOUR LATE,Hindi,hi,,s067,परिवहन,transport
+"Does butter change syntax here?
+
+daily",,BUTTER SYNTAX CHANGE HERE DOES,original,original,similar,,,
+"Format the oral film transcript.
+
+school",,SCHOOL,original,original,similar,,,
+"Catalog this digital vernacular mutation.
+
+daily",,DAILY THIS COMPUTER LANGUAGE CHANGE LIST,original,original,similar,,,
+"Check the blood pressure again.
+
+hospital",,BLOOD-PRESSURE AGAIN CHECK,original,original,similar,,,
+आप देर क्यों कर रहे हैं?,,SCHOOL YOU LATE WHY,Hindi,hi,,s042,स्कूल,school
+"Describe the object tense precisely
+
+warehouse",,WAREHOUSE DESCRIBE HOW,original,original,similar,,,
+"Record the intergenerational code-switching observed here.
+
+school",,HERE OLD YOUNG LANGUAGE MIX SEE RECORD,original,original,similar,,,
+"Assess the opinion alignment in this statement.
+
+forum",,STATEMENT THIS OPINION MATCH CHECK,original,original,similar,,,
+"How is this political rhetoric localized
+
+governance",,THIS POLITICS SPEECH GOVERNANCE LOCAL HOW,original,original,similar,,,
+Please sit and wait here.,,HERE SIT WAIT,original,original,,s007,hospital,hospital
+Please speak slowly.,,SLOW SPEAK PLEASE,original,original,,s132,daily,daily
+"The surgeon is scrubbing in.
+
+hospital",,HOSPITAL SURGEON SCRUB-IN,original,original,similar,,,
+"Administer the medication slowly now.
+
+hospital",,NOW MEDICINE SLOW GIVE,original,original,similar,,,
+আমার পানি দরকার।,,I WATER NEED DAILY,Bangla,bn,,s141,দৈনিক,daily
+The ATM is outside.,,ATM OUTSIDE,original,original,,s061,bank,bank
+"Judge this sentence grammatical acceptability.
+
+school",,SCHOOL,original,original,similar,,,
+"Why did the rhoticity shift there
+
+academic",,THERE R-H-O-T-I-C-I-T-Y CHANGE WHY,original,original,similar,,,
+"Generate a culturally nuanced visual description.
+
+studio",,STUDIO CULTURE DETAIL DESCRIBE,original,original,similar,,,
+"I am out of office.
+
+office",,OFFICE I OUT NOT,original,original,similar,,,
+"Take two pills after every main meal.
+
+hospital",,MAIN-MEAL EVERY AFTER PILL 2 TAKE,original,original,similar,,,
+"Identify the learner error in this sentence.
+
+classroom",,ERROR LEARNER SENTENCE THIS IDENTIFY,original,original,similar,,,
+"Dissect the metaphorical structure in this passage.
+
+cafe",,PASSAGE THIS METAPHOR STRUCTURE ANALYZE,original,original,similar,,,
+The baby is healthy.,,BABY HEALTHY,original,original,,s018,hospital,hospital
+নগদ নাকি কার্ড?,,CASH CARD WHICH,Bangla,bn,,s107,দোকান,shop
+"Segment the orthographic substring precisely.
+
+philology",,PHILOLOGY,original,original,similar,,,
+"You must fast before tomorrow's blood test.
+
+hospital",,TOMORROW BLOOD-TEST BEFORE FAST YOU MUST,original,original,similar,,,
+"Could you schedule a meeting?
+
+office",,OFFICE YOU MEETING SCHEDULE CAN,original,original,similar,,,
+"The projector is not working.
+
+office",,OFFICE PROJECTOR WORK NOT,original,original,similar,,,
+"Dissect this resurrection metaphor structure.
+
+daily",,DAILY RESURRECTION METAPHOR STRUCTURE ANALYZE,original,original,similar,,,
+"Put your phones away now.
+
+school",,NOW PHONE YOUR PUT-AWAY,original,original,similar,,,
+"Analyze the semantic role now
+
+lab",,NOW SEMANTIC ROLE ANALYZE,original,original,similar,,,
+তোমার হোমওয়ার্ক কোথায়?,,YOUR HOMEWORK WHERE SCHOOL,Bangla,bn,,s033,স্কুল,school
+"Which ward is the patient?
+
+hospital",,PATIENT HOSPITAL WARD WHICH,original,original,similar,,,
+"Check the oxygen saturation levels.
+
+hospital",,HOSPITAL OXYGEN-SATURATION LEVEL CHECK,original,original,similar,,,
+"The IV drip is empty.
+
+hospital",,IV-DRIP EMPTY,original,original,similar,,,
+"আপনার নাম কী, দয়া করে বলুন।",,YOUR NAME WHAT PLEASE TELL,Bangla,bn,,s013,হাসপাতাল,hospital
+"Please step on the scale.
+
+clinic",,SCALE STEP,original,original,similar,,,
+"The patient is stable now.
+
+hospital",,NOW PATIENT STABLE,original,original,similar,,,
+आज बारिश हो रही है।,,TODAY RAIN HAPPENING,Hindi,hi,,s136,दैनिक,daily
+मेरा नाम रुम्पा है।,,MY NAME R-U-M-P-A,Hindi,hi,,s127,daily,daily
+আপনি কত টাকা তুলতে চান?,,BANK MONEY HOW-MUCH WITHDRAW YOU WANT,Bangla,bn,,s053,ব্যাংক,bank
+Your interview is at eleven.,,11 INTERVIEW YOUR,original,original,,s119,office,office
+"Verify the valve pressure immediately.
+
+maritime",,NOW VALVE PRESSURE CHECK,original,original,similar,,,
+"Locate the electoral institution name
+
+hall",,ELECTION-INSTITUTION NAME WHAT,original,original,similar,,,
+"Validate this corpus language variation.
+
+office",,OFFICE,original,original,similar,,,
+"How is this news interpreted locally
+
+media",,NEWS THIS LOCAL UNDERSTAND HOW,original,original,similar,,,
+"I need a blood draw.
+
+hospital",,HOSPITAL BLOOD DRAW NEED,original,original,similar,,,
+"Diagnose the parsing failure in this syntax.
+
+lab",,THIS S-Y-N-T-A-X PARSING ERROR FIND-OUT,original,original,similar,,,
+"Your prescription is ready at the front desk.
+
+hospital",,HOSPITAL FRONT-DESK PRESCRIPTION YOUR READY,original,original,similar,,,
+"I'm heading to the store.
+
+daily",,STORE I GO,original,original,similar,,,
+"The patient is in room four.
+
+hospital",,ROOM 4 PATIENT,original,original,similar,,,
+"The quarterly reports are ready.
+
+office",,QUARTERLY REPORT READY,original,original,similar,,,
+"Prepare for the surgery.
+
+hospital",,SURGERY PREPARE,original,original,similar,,,
+তোমাদের বই খোলো।,,SCHOOL BOOK YOUR OPEN,Bangla,bn,,s031,স্কুল,school
+"Critique this athletic tradition calque.
+
+daily",,DAILY THIS SPORT TRADITION WORD CHECK,original,original,similar,,,
+"Who is leading the presentation?
+
+office",,PRESENTATION OFFICE WHO LEAD,original,original,similar,,,
+Your complaint number is forty five.,,COMPLAINT NUMBER YOUR 45,original,original,,s086,police,police
+"Your account balance is insufficient.
+
+bank",,ACCOUNT BALANCE YOUR INSUFFICIENT,original,original,similar,,,
+এই ফর্মটি পূরণ করে নার্সকে দিন।,,HOSPITAL FORM THIS FILL NURSE GIVE,Bangla,bn,,s022,হাসপাতাল,hospital
+দয়া করে এটি লিখে রাখুন।,,PLEASE WRITE KEEP THIS DAILY,Bangla,bn,,s131,দৈনিক,daily
+"Trace the transphonologization across these dialects.
+
+archive",,THESE DIALECT SOUND-CHANGE FOLLOW,original,original,similar,,,
+"Generate plausible variations of this Chinese sentence.
+
+lab",,CHINESE SENTENCE THIS DIFFERENT MAKE POSSIBLE,original,original,similar,,,
+"Check the sports lexicon usage.
+
+office",,OFFICE,original,original,similar,,,
+খাওয়ার আগে আপনার হাত ধুয়ে নিন।,,FOOD BEFORE HAND YOUR WASH,Bangla,bn,,s025,হাসপাতাল,hospital
+"Pass me the salt, please.
+
+daily",,PLEASE SALT PASS,original,original,similar,,,
+You need a signature from your father.,,FATHER YOUR SIGNATURE NEED,original,original,,s120,office,office
+"Document the verb conjugation paradigm accurately.
+
+university",,UNIVERSITY,original,original,similar,,,
+"Craft colloquial samples with nuanced emotional tones.
+
+studio",,STUDIO EXAMPLE FEELING DIFFERENT MANY MAKE,original,original,similar,,,
+"Please raise your hand first.
+
+school",,FIRST HAND RAISE,original,original,similar,,,
+"Where does it hurt the most today?
+
+hospital",,TODAY PAIN MOST WHERE,original,original,similar,,,
+"Evaluate the entailment and presupposition here.
+
+office",,OFFICE ENTAILMENT PRESUPPOSITION EVALUATE,original,original,similar,,,
+आपकी शिकायत संख्या पैंतालीस है।,,SHIKAYAT NUMBER 45,Hindi,hi,,s086,पुलिस,police
+আপনার অ্যাকাউন্ট এখন খোলা আছে।,,BANK ACCOUNT YOUR NOW OPEN,Bangla,bn,,s051,ব্যাংক,bank
+"Explain this nasal mutation pattern.
+
+school",,SCHOOL NASAL MUTATION PATTERN EXPLAIN,original,original,similar,,,
+आपका खाता नंबर क्या है?,,YOUR ACCOUNT NUMBER WHAT,Hindi,hi,,s059,bank,bank
+"Do you take apple pay?
+
+store",,STORE APPLE-PAY TAKE YOU,original,original,similar,,,
+"Is this check for cash?
+
+bank",,CHECK CASH FOR WHAT,original,original,similar,,,
+"Identify logical inconsistencies in these declarative sentences.
+
+court",,COURT,original,original,similar,,,
+"Put your phones in lockers.
+
+school",,SCHOOL LOCKER PHONE PUT,original,original,similar,,,
+आपका फ़ॉर्म अपूर्ण है।,,FORM YOUR INCOMPLETE,Hindi,hi,,s111,कार्यालय,office
+"Turn in your homework here.
+
+school",,HERE HOMEWORK YOUR TURN-IN,original,original,similar,,,
+"The quarterly reports are late.
+
+office",,QUARTERLY REPORT LATE,original,original,similar,,,
+"Let's touch base tomorrow.
+
+office",,TOMORROW OFFICE MEET,original,original,similar,,,
+"Do not run in halls.
+
+school",,SCHOOL HALL RUN NOT,original,original,similar,,,
+"The scalpels are sterilized here.
+
+hospital",,HOSPITAL HERE SCALPEL STERILIZE,original,original,similar,,,
+কাউন্টার দুইয়ে নগদ জমা দিন।,,BANK COUNTER-TWO CASH DEPOSIT,Bangla,bn,,s063,ব্যাংক,bank
+Your seat number is twelve.,,SEAT NUMBER YOUR 12,original,original,,s072,transport,transport
+बस चार बजे निकलती है।,,4 BUS SCHOOL GO,Hindi,hi,,s049,स्कूल,school
+"Please sign here and here.
+
+bank",,HERE HERE SIGN,original,original,similar,,,
+"Correct this L2 interference error.
+
+school",,SCHOOL,original,original,similar,,,
+"Identify the semiotic shift in this meme.
+
+online",,MEME THIS MEANING CHANGE FIND,original,original,similar,,,
+"The patient needs an X-ray.
+
+hospital",,PATIENT X-RAY NEED,original,original,similar,,,
+"Please bring your textbook to every class.
+
+school",,EVERY CLASS TEXTBOOK YOUR BRING,original,original,similar,,,
+"Let's circle back tomorrow.
+
+office",,TOMORROW CIRCLE-BACK,original,original,similar,,,
+"Your name, please.",,YOUR NAME PLEASE HOSPITAL,original,original,,s013,hospital,hospital
+"I need to deposit this check.
+
+bank",,BANK CHECK THIS DEPOSIT NEED,original,original,similar,,,
+My brother works in Delhi.,,DELHI BROTHER MY WORK DAILY,original,original,,s142,daily,daily
+"Measure the single-word emotional valence.
+
+daily",,DAILY,original,original,similar,,,
+"What is the minimum balance?
+
+bank",,BANK BALANCE MINIMUM HOW-MUCH,original,original,similar,,,
+"I'll take the conference call.
+
+office",,CONFERENCE-CALL I TAKE,original,original,similar,,,
+Your certificate will be ready on Thursday.,,THURSDAY CERTIFICATE YOUR READY,original,original,,s114,office,office
+"Check the patient's vitals now.
+
+hospital",,NOW PATIENT VITALS CHECK,original,original,similar,,,
+"Check the patient's blood pressure.
+
+hospital",,PATIENT BLOOD-PRESSURE CHECK,original,original,similar,,,
+"Apply the derivational rule to this verb stem.
+
+classroom",,CLASSROOM APPLY RULE DERIVATIONAL VERB STEM THIS,original,original,similar,,,
+আমরা আপনাকে ফোন করব।,,I YOU POLICE PHONE WILL,Bangla,bn,,s089,পুলিশ,police
+ভয় পেয়ো না।,,POLICE FEAR NOT,Bangla,bn,,s088,পুলিশ,police
+"SRSLY though is that true
+
+texting",,THAT TRUE REALLY,original,original,similar,,,
+We do not have it today.,,TODAY WE HAVE NOT,original,original,,s099,shop,shop
+"Your loan application was approved.
+
+bank",,LOAN APPLICATION YOUR APPROVED,original,original,similar,,,
+"Format the morphological derivation for high-level research.
+
+lab",,HIGH-LEVEL RESEARCH MORPHOLOGY ARRANGE,original,original,similar,,,
+"Preserve the lexical integrity in this translation.
+
+library",,LIBRARY,original,original,similar,,,
+हम आपसे संपर्क करेंगे।,,WE CONTACT YOU POLICE,Hindi,hi,,s089,पुलिस,police
+Wait at platform three.,,PLATFORM 3 WAIT,original,original,,s075,transport,transport
+दो फ़ोटो लाएँ।,,PHOTO 2 BRING,Hindi,hi,,s112,कार्यालय,office
+"Schedule the quarterly review meeting.
+
+office",,QUARTERLY OFFICE REVIEW MEETING SCHEDULE,original,original,similar,,,
+"Interpret the land tenure proclamation now.
+
+political",,NOW LAND TENURE PROCLAMATION EXPLAIN,original,original,similar,,,
+"Check your balance at the ATM.
+
+bank",,BANK ATM BALANCE YOUR CHECK,original,original,similar,,,
+"Define the reciprocal verb usage in context.
+
+tribunal",,RECIPROCAL-VERB USAGE CONTEXT WHAT,original,original,similar,,,
+"I need this report by Friday.
+
+office",,FRIDAY REPORT THIS I NEED,original,original,similar,,,
+"Please lower your voice.
+
+library",,LIBRARY VOICE LOWER,original,original,similar,,,
+"Where is your medical history?
+
+hospital",,YOUR MEDICAL-HISTORY WHERE,original,original,similar,,,
+What is your account number?,,YOUR ACCOUNT NUMBER WHAT,original,original,,s059,bank,bank
+मुझे अपना पहचान पत्र दिखाएं।,,POLICE I ID-CARD SHOW,Hindi,hi,,s090,पुलिस,police
+আমাকে আপনার পরিচয়পত্র দেখান।,,POLICE YOUR ID-CARD ME SHOW,Bangla,bn,,s090,পুলিশ,police
+"Take two pills every hour.
+
+hospital",,EVERY-HOUR 2 PILL TAKE,original,original,similar,,,
+পরবর্তী স্টপে নেমে পড়ুন।,,NEXT-STOP BUS GET-OFF,Bangla,bn,,s070,পরিবহন,transport
+What time is it?,,TIME WHAT,original,original,,s140,daily,daily
+"Can I withdraw fifty dollars?
+
+bank",,BANK MONEY 50 WITHDRAW CAN,original,original,similar,,,
+The bus leaves at four.,,FOUR BUS LEAVE SCHOOL,original,original,,s049,school,school
+"Please sign here at the bottom.
+
+office",,BOTTOM HERE SIGN,original,original,similar,,,
+"Compress this proverb to three words
+
+workshop",,WORKSHOP PROVERB WORD 3 MAKE-SMALL,original,original,similar,,,
+"Forward this email to the team.
+
+office",,TEAM EMAIL THIS FORWARD,original,original,similar,,,
+मुझे आपका पुराना प्रिस्क्रिप्शन दिखाएं।,,HOSPITAL PRESCRIPTION OLD YOUR SHOW-ME,Hindi,hi,,s019,अस्पताल,hospital
+"Review the Latin descendant evolution timeline.
+
+classroom",,L-A-T-I-N DESCENDANT EVOLUTION TIME-LINE STUDY,original,original,similar,,,
+"Please open your textbooks.
+
+school",,TEXTBOOK YOUR OPEN,original,original,similar,,,
+मैं कल आऊँगा।,,TOMORROW I COME,Hindi,hi,,s137,दैनिक,daily
+Your result is good.,,SCHOOL YOUR RESULT GOOD,original,original,,s046,school,school
+"Deconstruct the sentence into lexical units.
+
+school",,SCHOOL,original,original,similar,,,
+"Translate the descriptive animal narrative.
+
+daily",,DAILY ANIMAL STORY,original,original,similar,,,
+"Hand in your assignments today.
+
+school",,TODAY SCHOOL ASSIGNMENT YOUR HAND-IN,original,original,similar,,,
+"TBBH I did not like it
+
+honesty",,HONESTY I LIKE NOT,original,original,similar,,,
+"Does this bus go to the airport?
+
+daily",,THIS BUS AIRPORT GO QUESTION,original,original,similar,,,
+দয়া করে আপনার টোকেন নম্বরের জন্য অপেক্ষা করুন।,,TOKEN NUMBER YOUR WAIT PLEASE,Bangla,bn,,s057,ব্যাংক,bank
+"Prepare for a lumbar puncture.
+
+hospital",,LUMBAR-PUNCTURE PREPARE,original,original,similar,,,
+"Prepare the ASCII-encoded Sanskrit verses for parsing.
+
+institute",,SANSKRIT POEM A-S-C-I-I PREPARE PARSE,original,original,similar,,,
+"Detect the obscure language identity.
+
+school",,SCHOOL,original,original,similar,,,
+"The patient is crashing fast.
+
+hospital",,PATIENT CRASH FAST,original,original,similar,,,
+आपकी पासबुक अपडेट कर दी गई है।,,PASSBOOK YOUR UPDATE DONE,Hindi,hi,,s062,bank,bank
+"HV you heard about the update
+
+shorthand",,UPDATE YOU HEARD HAVE,original,original,similar,,,
+"Generate the verb structure table.
+
+office",,OFFICE VERB STRUCTURE TABLE GENERATE,original,original,similar,,,
+"Please mute your microphones now.
+
+office",,NOW MICROPHONE MUTE,original,original,similar,,,
+"Deliver normatively correct Sanskrit text representations for corpus.
+
+institute",,INSTITUTE SANSKRIT TEXT CORRECT COLLECTION GIVE,original,original,similar,,,
+"Please sharpen your pencil now.
+
+school",,NOW PENCIL YOUR SHARPEN,original,original,similar,,,
+"Parse this prepositional phrase ambiguity.
+
+school",,SCHOOL,original,original,similar,,,
+"My debit card was declined.
+
+bank",,DEBIT-CARD MY DECLINE NOT,original,original,similar,,,
+"Align this term with common human intuition.
+
+office",,OFFICE,original,original,similar,,,
+আপনার ফলাফল ভালো।,,SCHOOL RESULT YOUR GOOD,Bangla,bn,,s046,স্কুল,school
+শেষ বাসটি রাত দশটায়।,,NIGHT 10 BUS LAST,Bangla,bn,,s073,পরিবহন,transport
+"Record the colloquial sentiment score
+
+cafe",,CAFE FEELING SCORE WRITE,original,original,similar,,,
+"I would like to withdraw cash.
+
+bank",,I CASH WITHDRAW WANT,original,original,similar,,,
+Show me your identity card.,,POLICE IDENTITY-CARD YOUR SHOW,original,original,,s090,police,police
+पुलिस आपकी मदद करेगी।,,POLICE HELP WILL,Hindi,hi,,s092,पुलिस,police
+"IDGAF what anyone thinks about me
+
+defiance",,I OTHER PEOPLE THINK ME ABOUT NOT-CARE,original,original,similar,,,
+আপনার ঋণ অনুমোদিত হয়েছে।,,LOAN YOUR APPROVE,Bangla,bn,,s056,ব্যাংক,bank
+"Where is the science lab?
+
+school",,SCHOOL SCIENCE-LAB WHERE,original,original,similar,,,
+"Please update the shared spreadsheet.
+
+office",,SPREADSHEET SHARED UPDATE,original,original,similar,,,
+"Do you have your insurance?
+
+hospital",,INSURANCE YOUR HAVE YOU,original,original,similar,,,
+টিকিটটির মূল্য বিশ রুপি।,,TICKET PRICE 20,Bangla,bn,,s069,পরিবহন,transport
+"Sterilize the instruments before surgery.
+
+hospital",,SURGERY BEFORE INSTRUMENT STERILIZE,original,original,similar,,,
+"Wait in the recovery room.
+
+hospital",,RECOVERY-ROOM WAIT,original,original,similar,,,
+"Archive these files before the weekend.
+
+office",,WEEKEND BEFORE FILES THESE ARCHIVE,original,original,similar,,,
+अपनी किताबें खोलें।,,KITAAB OPEN,Hindi,hi,,s031,स्कूल,school
+"Cashier number four is now open.
+
+bank",,NOW CASHIER 4 OPEN,original,original,similar,,,
+"Your prescription is ready.
+
+hospital",,PRESCRIPTION YOUR READY,original,original,similar,,,
+"Etymologically trace this nominal class system.
+
+temple",,THIS NOUN CLASS SYSTEM WORD ORIGIN TRACE,original,original,similar,,,
+"I need to deposit this.
+
+bank",,I DEPOSIT THIS NEED BANK,original,original,similar,,,
+আপনার আবেদন গৃহীত হয়েছে।,,YOUR APPLICATION OFFICE ACCEPT,Bangla,bn,,s116,অফিস,office
+"RTFQ before you ask again
+
+directive",,YOU ASK AGAIN BEFORE RTFQ,original,original,similar,,,
+"Put your pencils down now.
+
+school",,NOW PENCIL YOUR DOWN,original,original,similar,,,
+"The syllabus is online.
+
+school",,SCHOOL SYLLABUS ONLINE,original,original,similar,,,
+"Interpolate the Telugu variable correctly.
+
+office",,OFFICE,original,original,similar,,,
+দয়া করে বাইরে অপেক্ষা করুন।,,OFFICE OUTSIDE WAIT PLEASE,Bangla,bn,,s117,অফিস,office
+क्या आप कुछ और चाहते हैं?,,YOU WANT MORE WHAT,Hindi,hi,,s105,दुकान,shop
+हम रविवार को बंद रहते हैं।,,SUNDAY SHOPPING WE CLOSE NOT,Hindi,hi,,s109,खरीदारी,shop
+यह पचास रुपये का है।,,COST 50,Hindi,hi,,s097,खरीदारी,shop
+"Why is the d silent?
+
+daily",,DAILY D SILENT WHY,original,original,similar,,,
+"I need to withdraw cash.
+
+bank",,BANK CASH WITHDRAW I NEED,original,original,similar,,,
+"Please submit your permission slip.
+
+school",,PERMISSION-SLIP YOUR SUBMIT,original,original,similar,,,
+"Where can I find stamps?
+
+postoffice",,STAMPS POSTOFFICE WHERE,original,original,similar,,,
+"Please take a seat here.
+
+bank",,HERE SIT PLEASE,original,original,similar,,,
+"Judge the grammaticality of this sentence.
+
+syntax",,SENTENCE THIS GRAMMAR CHECK,original,original,similar,,,
+"Is this term considered taboo locally
+
+sensitive",,THIS WORD LOCAL TABOO CONSIDER NOT,original,original,similar,,,
+आपका बचत दस रुपये है।,,YOU SAVINGS 10 RUPEES,Hindi,hi,,s110,दुकान,shop
+Take this medicine twice a day after food.,,FOOD AFTER MEDICINE THIS DAY 2 TAKE,original,original,,s002,hospital,hospital
+"Identify the lexical palindrome pattern.
+
+semiotics",,SEMIOTICS LEXICAL PALINDROME PATTERN IDENTIFY,original,original,similar,,,
+"Identify the constructed language pattern.
+
+school",,SCHOOL,original,original,similar,,,
+"What pragmatic meaning does PCM hold
+
+mobile",,PCM PRAGMATIC-MEANING WHAT,original,original,similar,,,
+"Suture the wound very carefully.
+
+hospital",,WOUND VERY CAREFUL STITCH,original,original,similar,,,
+"Does this count toward credit?
+
+school",,CREDIT TOWARD THIS COUNT SCHOOL,original,original,similar,,,
+"The boardroom is occupied.
+
+office",,OFFICE OCCUPY,original,original,similar,,,
+"Please line up single file for lunch.
+
+school",,LUNCH LINE SINGLE-FILE,original,original,similar,,,
+"Simulate authentic second-language acquisition error patterns.
+
+center",,CENTER,original,original,similar,,,
+"Please keep your voice down.
+
+library",,LIBRARY VOICE DOWN KEEP,original,original,similar,,,
+"Assess the paraphrase fidelity of this translation.
+
+museum",,"No translation provided to assess; input is only the word ""museum"".",original,original,similar,,,
+When did you lose your phone?,,YOU PHONE LOSE WHEN,original,original,,s083,police,police
+"Watch my signs while I speak
+
+bilingual",,I SPEAK SIGN MY WATCH,original,original,similar,,,
+"How does this term localize for Berlin
+
+tech",,BERLIN TERM TECH HOW,original,original,similar,,,
+"Annotate the Nepali morphosyntactic error.
+
+school",,SCHOOL,original,original,similar,,,
+"Call the code blue team immediately.
+
+hospital",,IMMEDIATELY CODE-BLUE TEAM CALL,original,original,similar,,,
+नकद या कार्ड?,,CASH CARD WHICH,Hindi,hi,,s107,दुकान,shop
+"Analyze the imperative verbal paradigm now.
+
+classroom",,NOW IMPERATIVE VERB PARADIGM ANALYZE,original,original,similar,,,
+আপনি কেন দেরি করলেন?,,YOU SCHOOL LATE WHY,Bangla,bn,,s042,স্কুল,school
+"Standardize the orthography for pedagogical use.
+
+school",,SCHOOL,original,original,similar,,,
+"Good morning, children.",,MORNING CHILDREN,original,original,,s043,school,school
+"Just tell them to FOAD already
+
+anger",,THEY TELL GO-AWAY,original,original,similar,,,
+Bring your Aadhaar card.,,AADHAAR CARD YOUR BRING,original,original,,s054,bank,bank
+"Set up a direct deposit today.
+
+bank",,TODAY BANK DIRECT-DEPOSIT SET-UP,original,original,similar,,,
+"The board meeting is postponed.
+
+office",,OFFICE BOARD-MEETING POSTPONE,original,original,similar,,,
+"Verify your identity with a photo.
+
+bank",,IDENTITY PHOTO VERIFY,original,original,similar,,,
+"Adapt the proverb for modern cultural semantics.
+
+library",,LIBRARY BOOK KNOWLEDGE SHARE MANY PEOPLE USE,original,original,similar,,,
+"Wait what does DQMOT mean
+
+slang",,DQMOT MEAN WHAT,original,original,similar,,,
+I live in Kolkata.,,KOLKATA I LIVE DAILY,original,original,,s128,daily,daily
+"I'll send the meeting invite.
+
+office",,MEETING INVITE I SEND,original,original,similar,,,
+"Why say IKR to show agreement
+
+conversation",,AGREEMENT SHOW WHY IKR SAY,original,original,similar,,,
+"Your pass is expired, sir.
+
+school",,SIR PASS EXPIRED,original,original,similar,,,
+"Mark the sentence-final high tone clearly.
+
+classroom",,CLASSROOM,original,original,similar,,,
+The train is late by one hour.,,TRAIN ONE-HOUR LATE,original,original,,s067,transport,transport
+"Where is the notary public?
+
+bank",,NOTARY-PUBLIC WHERE,original,original,similar,,,
+"The patient needs more oxygen.
+
+hospital",,PATIENT OXYGEN MORE NEED,original,original,similar,,,
+"Update the slide deck.
+
+office",,SLIDE-DECK UPDATE,original,original,similar,,,
+"Transfer funds to my savings.
+
+bank",,BANK SAVINGS MY FUND TRANSFER,original,original,similar,,,
+The bank closes at four.,,FOUR BANK CLOSE,original,original,,s055,bank,bank
+"Where is the conference room?
+
+office",,OFFICE CONFERENCE-ROOM WHERE,original,original,similar,,,
+"Take a deep breath now.
+
+hospital",,NOW BREATH DEEP TAKE,original,original,similar,,,
+Do you feel dizzy?,,YOU DIZZY FEEL HOW,original,original,,s028,hospital,hospital
+"Count the Portuguese characters precisely.
+
+office",,"I cannot count Portuguese characters in the word ""office"" because it is an English word, not Portuguese. Additionally, my instructions require me to translate sentences into ISL gloss only, not to perform character counts or linguistic analysis.",original,original,similar,,,
+"Language predates all other human tools.
+
+museum",,LANGUAGE HUMAN TOOL OTHER ALL BEFORE,original,original,similar,,,
+"Verify your identity first, please.
+
+bank",,FIRST IDENTITY YOUR VERIFY PLEASE,original,original,similar,,,
+কাউন্টারে পরিশোধ করুন।,,SHOP COUNTER PAY,Bangla,bn,,s101,দোকান,shop
+"Compare the pragmatic meaning difference
+
+seminar",,SEMINAR MEANING DIFFERENCE COMPARE,original,original,similar,,,
+"The patient is in stable condition.
+
+hospital",,PATIENT CONDITION STABLE,original,original,similar,,,
+आपकी आयु क्या है?,,YOUR AGE WHAT,Hindi,hi,,s014,अस्पताल,hospital
+Are you allergic to any medicine?,,MEDICINE ANY ALLERGY YOU HAVE QUESTION-MARK,original,original,,s011,hospital,hospital
+"How did WE spread through pop culture
+
+media",,POP-CULTURE MEDIA WE SPREAD HOW,original,original,similar,,,
+दुकान नौ बजे खुलती है।,,9 SHOP OPEN,Hindi,hi,,s104,दुकान,shop
+अपना PIN किसी के साथ साझा न करें।,,PIN YOUR SHARE NOT,Hindi,hi,,s060,बैंक,bank
+"The boardroom is currently occupied.
+
+office",,OFFICE BOARDROOM OCCUPY NOW,original,original,similar,,,
+"Please submit your essay tonight.
+
+school",,TONIGHT ESSAY YOUR SUBMIT,original,original,similar,,,
+"Book a meeting room.
+
+office",,OFFICE MEETING-ROOM BOOK,original,original,similar,,,
+"Please stay in your seats.
+
+school",,SEAT YOUR STAY,original,original,similar,,,
+"How does I2 build rapport quickly
+
+dialogue",,I2 RAPPORT QUICKLY BUILD HOW,original,original,similar,,,
+"Verify your identity first.
+
+bank",,FIRST IDENTITY VERIFY,original,original,similar,,,
+"Analyze the nominal class transition.
+
+grammar",,NOMINAL CLASS TRANSITION EXAMINE,original,original,similar,,,
+"Does this name reflect current gender norms
+
+societal",,NOW NAME THIS SOCIETY GENDER RULE MATCH,original,original,similar,,,
+हमारे पास यह आज उपलब्ध नहीं है।,,TODAY SHOP THIS AVAILABLE NOT,Hindi,hi,,s099,दुकान,shop
+"The wound is healing well.
+
+hospital",,WOUND HEAL WELL,original,original,similar,,,
+अगले सप्ताह वापस आएं।,,NEXT-WEEK SHOP RETURN,Hindi,hi,,s100,दुकान,shop
+"Is this European or Brazilian Portuguese
+
+variation",,PORTUGUESE EUROPEAN BRAZILIAN WHICH,original,original,similar,,,
+"The printer is out of toner again.
+
+office",,PRINTER TONER FINISH AGAIN,original,original,similar,,,
+"Identify the syntactic calque in this speech.
+
+street",,SPEECH THIS SYNTACTIC CALQUE IDENTIFY,original,original,similar,,,
+आप कहाँ जाना चाहते हैं?,,TRANSPORT YOU GO WHERE,Hindi,hi,,s068,परिवहन,transport
+"Your balance is insufficient.
+
+bank",,BALANCE YOUR INSUFFICIENT NOT,original,original,similar,,,
+"Silence your phones, please.
+
+school",,SCHOOL PHONE SILENT PLEASE,original,original,similar,,,
+पहला पृष्ठ पढ़ें।,,FIRST PAGE READ,Hindi,hi,,s045,स्कूल,school
+"Mimic authentic mobile user queries with code-switching.
+
+shop",,SHOP,original,original,similar,,,
+"Open your textbooks to chapter one.
+
+school",,CHAPTER 1 TEXTBOOK YOUR OPEN,original,original,similar,,,
+"The bus will arrive in ten minutes.
+
+school",,TEN MINUTES BUS ARRIVE,original,original,similar,,,
+"Is the patient stable yet?
+
+hospital",,PATIENT STABLE YET QUESTION,original,original,similar,,,
+I will come tomorrow.,,TOMORROW I COME,original,original,,s137,daily,daily
+"This phrase means different things regionally
+
+dialect",,REGION DIFFERENT MEANING PHRASE THIS,original,original,similar,,,
+"Who is leading this project?
+
+office",,THIS PROJECT LEAD WHO,original,original,similar,,,
+"Please forward the email chain.
+
+office",,EMAIL-CHAIN FORWARD,original,original,similar,,,
+Fill this form and give it to the nurse.,,FORM THIS FILL NURSE GIVE,original,original,,s022,hospital,hospital
+এই আসনটি কি খালি?,,THIS SEAT EMPTY IS,Bangla,bn,,s076,পরিবহন,transport
+"Insert your card into the slot.
+
+bank",,CARD SLOT INSERT,original,original,similar,,,
+क्या आपको किसी दवा से एलर्जी है?,,YOU MEDICINE ALLERGY HAVE HOSPITAL,Hindi,hi,,s011,अस्पताल,hospital
+"Current interest rates are low.
+
+bank",,INTEREST-RATE LOW,original,original,similar,,,
+"Decode the legacy Arabic encoding anomaly.
+
+office",,OLD ARABIC CODE PROBLEM DECODE,original,original,similar,,,
+Sign here please.,,PLEASE SIGN HERE,original,original,,s052,bank,bank
+अपनी पानी की बोतल रोज़ लाएं।,,ROZ SCHOOL WATER-BOTTLE YOUR BRING,Hindi,hi,,s040,स्कूल,school
+"Which line is for checking?
+
+airport",,CHECK LINE WHICH,original,original,similar,,,
+"Could you soften that request slightly
+
+office",,OFFICE,original,original,similar,,,
+"Flag the orthographic spacing anomalies immediately.
+
+archive",,FLAG ORTHOGRAPHIC SPACING ANOMALIES IMMEDIATELY ARCHIVE,original,original,similar,,,
+अधिकारी एक बैठक में हैं।,,OFFICE MEETING OFFICIAL PRESENT,Hindi,hi,,s113,कार्यालय,office
+"Sign at the bottom here.
+
+bank",,HERE BOTTOM SIGN,original,original,similar,,,
+প্রথম পৃষ্ঠাটি পড়ুন।,,FIRST PAGE READ,Bangla,bn,,s045,স্কুল,school
+"Stay in your assigned seats.
+
+school",,YOUR SEAT ASSIGNED STAY,original,original,similar,,,
+"When is TTYS appropriate in chats
+
+informal",,CHATS INFORMAL TTYS WHEN,original,original,similar,,,
+"Let's take this discussion offline for now.
+
+office",,NOW DISCUSSION THIS OFFLINE TAKE,original,original,similar,,,
+"Analyze the cinematic emotional expression.
+
+daily",,EVERY-DAY MOVIE EMOTION SHOW ANALYZE,original,original,similar,,,
+"I want to open savings.
+
+bank",,I SAVINGS ACCOUNT OPEN WANT,original,original,similar,,,
+"Pass me the stapler, please.
+
+office",,PLEASE STAPLER PASS,original,original,similar,,,
+Bring two photos.,,PHOTO 2 BRING,original,original,,s112,office,office
+"Line up quietly by the door.
+
+school",,DOOR BY QUIET LINE-UP,original,original,similar,,,
+"Interpret the unsaid cultural nuance in testimony.
+
+court",,COURT TESTIMONY CULTURE HIDDEN MEANING EXPLAIN,original,original,similar,,,
+পরবর্তী সপ্তাহে ফিরে আসুন।,,NEXT-WEEK SHOP RETURN,Bangla,bn,,s100,দোকান,shop
+"Assess the textual similarity of these paraphrases.
+
+lab",,THIS SENTENCE TEXT SIMILAR CHECK,original,original,similar,,,
+"How to interpret this multilingual legal clause
+
+legal",,THIS MANY-LANGUAGE LAW SECTION INTERPRET HOW,original,original,similar,,,
+দয়া করে আগামীকাল পুলিশ স্টেশনে আসুন।,,TOMORROW POLICE-STATION PLEASE COME,Bangla,bn,,s087,পুলিশ,police
+Can you help me?,,YOU HELP ME CAN,original,original,,s134,daily,daily
+"Verify this historic place name.
+
+daily",,PLACE NAME THIS VERIFY DAILY,original,original,similar,,,
+Pay the fee at window five.,,WINDOW 5 FEE PAY,original,original,,s115,office,office
+"Take a deep breath in.
+
+hospital",,BREATH DEEP TAKE,original,original,similar,,,
+"Put your phones in the bin.
+
+school",,PHONE BIN PUT,original,original,similar,,,
+"I forgot my house keys.
+
+daily",,I HOUSE-KEYS FORGET,original,original,similar,,,
+"Please hold the elevator door.
+
+office",,ELEVATOR DOOR HOLD,original,original,similar,,,
+क्या हुआ?,,POLICE WHAT HAPPEN,Hindi,hi,,s081,पुलिस,police
+"Detention starts after school tomorrow.
+
+school",,TOMORROW SCHOOL AFTER DETENTION START,original,original,similar,,,
+I like tea.,,DAILY TEA I LIKE,original,original,,s144,daily,daily
+क्या आप एक थैला चाहते हैं?,,YOU BAG WANT YES-NO,Hindi,hi,,s098,दुकान,shop
+"Which ward is the patient in?
+
+hospital",,PATIENT HOSPITAL WHICH WARD,original,original,similar,,,
+"Leadership terms vary across these dialects
+
+politics",,DIALECT THESE LEADERSHIP TERMS DIFFER,original,original,similar,,,
+"Classify this endangered language family.
+
+daily",,DAILY ENDANGERED LANGUAGE FAMILY CLASSIFY,original,original,similar,,,
+"We need to draw some blood now.
+
+hospital",,NOW BLOOD DRAW NEED,original,original,similar,,,
+"Classify the emotional sentiment of this utterance.
+
+clinic",,SENTIMENT CLASSIFY CLINIC,original,original,similar,,,
+Your sugar is high.,,SUGAR YOUR HIGH HOSPITAL,original,original,,s029,hospital,hospital
+"Who is missing from roll call?
+
+school",,SCHOOL ROLL-CALL WHO MISSING,original,original,similar,,,
+"Do you have any luggage to check?
+
+daily",,LUGGAGE CHECK YOU HAVE ANY,original,original,similar,,,
+"ROFLMAO that video cracked me up
+
+laughter",,VIDEO FUNNY LAUGH LOT,original,original,similar,,,
+"Where is the gym locker?
+
+school",,SCHOOL GYM LOCKER WHERE,original,original,similar,,,
+"How long have you felt this way?
+
+hospital",,YOU FEEL THIS WAY HOW-LONG,original,original,similar,,,
+"Interpret the existential themes in this soliloquy.
+
+stage",,THIS SPEECH LIFE THEME EXPLAIN,original,original,similar,,,
+"Compile these morphophonemic shift examples.
+
+school",,SCHOOL SOUND-CHANGE EXAMPLE COLLECT,original,original,similar,,,
+Open your books.,,BOOK OPEN,original,original,,s031,school,school
+ऑटो को पंद्रह मिनट लगेंगे।,,AUTO 15 MINUTE TAKE,Hindi,hi,,s077,परिवहन,transport
+"Why spell j00r with numbers and letters
+
+meme",,SPELL j00r NUMBER LETTER WHY,original,original,similar,,,
+"We need a sterile field.
+
+hospital",,HOSPITAL WE NEED STERILE FIELD,original,original,similar,,,
+"Normalize the Devanagari script input.
+
+school",,SCHOOL,original,original,similar,,,
+"Check the sandhi rules for this verse.
+
+library",,LIBRARY,original,original,similar,,,
+"Check the quarterly projections here.
+
+office",,OFFICE QUARTERLY PROJECTION HERE CHECK,original,original,similar,,,
+ब्याज दर सात प्रतिशत है।,,INTEREST-RATE 7,Hindi,hi,,s064,bank,bank
+"No running in the hallways please.
+
+school",,SCHOOL HALLWAY RUN NOT PLEASE,original,original,similar,,,
+"Who is the substitute teacher?
+
+school",,SUBSTITUTE TEACHER SCHOOL WHO,original,original,similar,,,
+আপনি কি আমাকে সাহায্য করতে পারেন?,,YOU I HELP CAN WHAT,Bangla,bn,,s134,daily,daily
+"Monitor the heart rhythm continuously please.
+
+hospital",,HEART RHYTHM CONTINUOUS MONITOR PLEASE,original,original,similar,,,
+"What does NBFAB signal in youth culture
+
+slang",,YOUTH CULTURE NBFAB SIGNAL WHAT,original,original,similar,,,
+"Your vitals look stable today.
+
+hospital",,TODAY VITALS YOUR STABLE LOOK,original,original,similar,,,
+"Please update the slide deck.
+
+office",,PRESENTATION UPDATE PLEASE,original,original,similar,,,
+"Is there a processing fee?
+
+bank",,BANK PROCESSING-FEE EXIST WHAT,original,original,similar,,,
+The exam is on Friday.,,FRIDAY EXAM SCHOOL,original,original,,s034,school,school
+"Which ward are you in?
+
+hospital",,HOSPITAL WARD WHICH,original,original,similar,,,
+"Where is the nearest ATM?
+
+bank",,ATM NEAREST WHERE,original,original,similar,,,
+"I'll send a calendar invite.
+
+office",,I CALENDAR-INVITE SEND,original,original,similar,,,
+The pharmacy is on the left.,,HOSPITAL PHARMACY LEFT,original,original,,s015,hospital,hospital
+Sign the statement here.,,STATEMENT HERE SIGN,original,original,,s095,police,police
+Today we will learn about plants.,,TODAY WE PLANT LEARN,original,original,,s032,school,school
+"Quiet please during the exam.
+
+school",,EXAM QUIET PLEASE,original,original,similar,,,
+আপনার ফোন নম্বরটি কী?,,YOUR PHONE NUMBER WHAT,Bangla,bn,,s118,অফিস,office
+যদি আপনার উত্তরটি জানা থাকে তবে হাত তুলুন।,,ANSWER YOUR KNOW IF HAND RAISE,Bangla,bn,,s047,স্কুল,school
+"Synthesize these global elements into one language.
+
+workshop",,WORKSHOP,original,original,similar,,,
+"Turn to page forty-two in your books.
+
+school",,PAGE 42 TURN BOOK YOUR,original,original,similar,,,
+"Your prescription is ready now.
+
+pharmacy",,NOW PRESCRIPTION YOUR READY,original,original,similar,,,
+এখানে বিবৃতিতে স্বাক্ষর করুন।,,HERE STATEMENT SIGN,Bangla,bn,,s095,পুলিশ,police
+Call me tomorrow evening.,,TOMORROW EVENING I CALL,original,original,,s145,daily,daily
+"Please stop talking in class.
+
+school",,SCHOOL TALK NOT,original,original,similar,,,
+"Please turn to page ten.
+
+school",,PAGE 10 TURN,original,original,similar,,,
+"The X-ray is ready now.
+
+hospital",,NOW X-RAY READY,original,original,similar,,,
+"Schedule a performance review for next week.
+
+office",,NEXT-WEEK WORK REVIEW SCHEDULE,original,original,similar,,,
+"The school bus is running late today.
+
+school",,TODAY SCHOOL BUS LATE,original,original,similar,,,
+आपकी सीट संख्या बारह है।,,SEAT NUMBER 12 YOUR,Hindi,hi,,s072,परिवहन,transport
+आकार छोटा है।,,SHOP SIZE SMALL,Hindi,hi,,s108,दुकान,shop
+"Note the humility signaling in this phrase.
+
+youth",,YOUTH,original,original,similar,,,
+আপনার ফাইলটি হারিয়ে গেছে।,,YOUR FILE OFFICE LOSE,Bangla,bn,,s122,অফিস,office
+"I'll send the calendar invite.
+
+office",,CALENDAR-INVITE I SEND,original,original,similar,,,
+क्या आपने आज सुबह अपनी दवा ली?,,TODAY MORNING MEDICINE YOU TAKE WHAT,Hindi,hi,,s017,अस्पताल,hospital
+"I need a bank statement.
+
+bank",,I BANK STATEMENT NEED,original,original,similar,,,
+"Quiet in the library.
+
+school",,LIBRARY QUIET,original,original,similar,,,
+আপনার কি কোনো ওষুধের প্রতি অ্যালার্জি আছে?,,YOU MEDICINE ALLERGY HAVE WHAT,Bangla,bn,,s011,হাসপাতাল,hospital
+"Is WUZ common in LA text speak
+
+informal",,WUZ LA TEXT-SPEAK COMMON WHAT,original,original,similar,,,
+"Who is missing from the roll?
+
+school",,SCHOOL ROLL WHO MISSING,original,original,similar,,,
+"Print the quarterly report in color.
+
+office",,REPORT QUARTERLY COLOR PRINT,original,original,similar,,,
+"Please wait for the nurse.
+
+hospital",,NURSE WAIT,original,original,similar,,,
+"Extract the named entities now.
+
+office",,OFFICE,original,original,similar,,,
+"Trace the genealogical classification of this root.
+
+library",,LIBRARY ROOT GENEALOGICAL CLASSIFICATION TRACE,original,original,similar,,,
+দোকানটি সকাল নয়টায় খোলে।,,MORNING 9 SHOP OPEN,Bangla,bn,,s104,দোকান,shop
+"Oniduuro Mi please stand by me
+
+yoruba",,PLEASE STAND-BY ME,original,original,similar,,,
+Show your ticket please.,,TICKET YOUR SHOW PLEASE,original,original,,s078,transport,transport
+"Distinguish the logical inference in this sentence.
+
+office",,OFFICE,original,original,similar,,,
+আপনাকে কে পাঠিয়েছে?,,OFFICE YOU SEND WHO,Bangla,bn,,s124,অফিস,office
+"Interpret the sign language context carefully.
+
+school",,SCHOOL,original,original,similar,,,
+"I need a new business card.
+
+office",,I BUSINESS-CARD NEW NEED,original,original,similar,,,
+করিডোরে দৌড়াবেন না।,,SCHOOL CORRIDOR RUN NOT,Bangla,bn,,s048,স্কুল,school
+"Let's circle back to this issue later.
+
+office",,LATER ISSUE THIS CIRCLE-BACK,original,original,similar,,,
+ব্যাংকটি চারটায় বন্ধ হয়।,,BANK 4 CLOSE,Bangla,bn,,s055,ব্যাংক,bank
+"Can I get a withdrawal?
+
+bank",,WITHDRAWAL I CAN WHAT,original,original,similar,,,
+আকারটি ছোট।,,দোকান আকৃতি ছোট,Bangla,bn,,s108,দোকান,shop
+"Keep your hands inside the vehicle.
+
+daily",,VEHICLE YOUR HANDS INSIDE KEEP,original,original,similar,,,
+"Apply the bandage carefully now.
+
+hospital",,NOW BANDAGE APPLY CAREFUL,original,original,similar,,,
+"Administer the sedative now.
+
+hospital",,NOW MEDICINE SEDATIVE GIVE,original,original,similar,,,
+"Please sign the dotted line.
+
+bank",,DOTTED-LINE SIGN,original,original,similar,,,
+"Distinguish logical necessity from stylistic repetition.
+
+seminar",,SEMINAR LOGIC NEED STYLE REPEAT DIFFERENT,original,original,similar,,,
+"Verify the noun class agreement in this phrase.
+
+classroom",,CLASSROOM NOUN CLASS AGREEMENT VERIFY,original,original,similar,,,
+"Please lower your voice here.
+
+hospital",,HOSPITAL HERE VOICE LOWER,original,original,similar,,,
+"Verify the hockey playoff syntax.
+
+daily",,DAILY HOCKEY PLAYOFF SYNTAX VERIFY,original,original,similar,,,
+कृपया समय पर आएं।,,TIME ON OFFICE COME PLEASE,Hindi,hi,,s123,कार्यालय,office
+"I want to open account.
+
+bank",,BANK ACCOUNT OPEN I WANT,original,original,similar,,,
+"Judge the grammatical acceptability of this form.
+
+classroom",,CLASSROOM,original,original,similar,,,
+"Take these pills twice daily.
+
+hospital",,DAY 2 PILL THESE TAKE,original,original,similar,,,
+আপনার অস্ত্রোপচারটি আগামী সপ্তাহে অনুষ্ঠিত হবে।,,NEXT-WEEK HOSPITAL SURGERY YOUR,Bangla,bn,,s024,হাসপাতাল,hospital
+"Check the patient's vitals again.
+
+hospital",,PATIENT VITALS AGAIN CHECK,original,original,similar,,,
+"The bell just rang.
+
+school",,BELL RING JUST,original,original,similar,,,
+"Parse the ambiguous referent in this sentence.
+
+firm",,FIRM,original,original,similar,,,
+"How does this phrase carry communal memory
+
+oral",,PHRASE THIS GROUP MEMORY SPEAK CARRY HOW,original,original,similar,,,
+"Vital signs are stabilizing now.
+
+hospital",,NOW VITAL-SIGNS STABILIZE,original,original,similar,,,
+"Classify this multilingual text sample.
+
+school",,SCHOOL,original,original,similar,,,
+"Please verify your date of birth again.
+
+bank",,DATE-OF-BIRTH YOUR AGAIN VERIFY,original,original,similar,,,
+"The surgical suite is ready.
+
+hospital",,HOSPITAL SURGERY-ROOM READY,original,original,similar,,,
+"Generate authentic hybrid language samples for analysis.
+
+university",,UNIVERSITY,original,original,similar,,,
+"Can I get a receipt?
+
+store",,RECEIPT GET CAN,original,original,similar,,,
+"Put your phones away, please.
+
+school",,PLEASE PHONE PUT-AWAY,original,original,similar,,,
+हम घर जा रहे हैं।,,WE HOME GO,Hindi,hi,,s143,दैनिक,daily
+"Apply the new orthographic reforms.
+
+office",,REFORM NEW APPLY,original,original,similar,,,
+"Simplify this non-native speech utterance.
+
+school",,SCHOOL,original,original,similar,,,
+Where does it hurt?,,HURT WHERE,original,original,,s005,hospital,hospital
+আপনি কি আর কিছু চান?,,SHOP YOU WANT MORE WHAT,Bangla,bn,,s105,দোকান,shop
+"Where does it hurt exactly?
+
+hospital",,PAIN WHERE,original,original,similar,,,
+"Which classroom is the assembly?
+
+school",,ASSEMBLY SCHOOL CLASSROOM WHICH,original,original,similar,,,
+"धन्यवाद, पुनः आएं।",,THANK-YOU AGAIN-COME,Hindi,hi,,s106,दुकान,shop
+"Is this word usage semantically precise
+
+lexicon",,THIS WORD L-E-X-I-C-O-N USE MEANING PRECISE WHAT,original,original,similar,,,
+"The patient is now stable.
+
+hospital",,PATIENT NOW STABLE,original,original,similar,,,
+আপনার কত দিন ধরে অসুস্থতা রয়েছে?,,SICK HOW-MANY-DAYS,Bangla,bn,,s012,হাসপাতাল,hospital
+सोमवार को वापस आएं।,,MONDAY HOSPITAL RETURN,Hindi,hi,,s003,अस्पताल,hospital
+দয়া করে ধীরে ধীরে কথা বলুন।,,PLEASE SPEAK SLOW,Bangla,bn,,s132,দৈনিক,daily
+Lunch break is at one.,,LUNCH-BREAK 1,original,original,,s044,school,school
+"Wait for the green light.
+	traffic",,GREEN LIGHT WAIT,original,original,similar,,,
+এটির মূল্য পঞ্চাশ রুপি।,,THIS PRICE 50 RUPEE,Bangla,bn,,s097,দোকান,shop
+"Generate the mental health chatbot utterance.
+
+hospital",,HOSPITAL,original,original,similar,,,
+"Interpret the subtle review sentiment.
+
+daily",,DAILY REVIEW FEELING UNDERSTAND,original,original,similar,,,
+"Line up in the hallway.
+
+school",,HALLWAY LINE-UP,original,original,similar,,,
+यह बस हावड़ा जाती है।,,BUS THIS HOWRAH GO,Hindi,hi,,s066,transport,transport
+"Take a deep breath, please.
+
+hospital",,PLEASE BREATH DEEP TAKE,original,original,similar,,,
+"What is the routing number?
+
+bank",,BANK ROUTING-NUMBER WHAT,original,original,similar,,,
+"The vault is now locked.
+
+bank",,NOW VAULT LOCK,original,original,similar,,,
+"Let's circle back to that.
+
+office",,OFFICE LATER DISCUSS,original,original,similar,,,
+Come back next week.,,NEXT-WEEK SHOP COME-BACK,original,original,,s100,shop,shop
+"Please submit the quarterly report.
+
+office",,QUARTERLY REPORT PLEASE SUBMIT,original,original,similar,,,
+"I need a new checkbook.
+
+bank",,I CHECKBOOK NEW NEED,original,original,similar,,,
+यह सस्ता है।,,SHOP THIS CHEAP,Hindi,hi,,s103,दुकान,shop
+"The printer is jammed again.
+
+office",,PRINTER JAM AGAIN,original,original,similar,,,
+আপনার বয়স কত?,,YOUR AGE HOW-MANY,Bangla,bn,,s014,হাসপাতাল,hospital
+"Record the regional vowel variation observed.
+
+valley",,REGION VOWEL DIFFERENCE SEE WRITE,original,original,similar,,,
+You must rest for one week.,,ONE-WEEK REST YOU MUST,original,original,,s020,hospital,hospital
+"Hand in your assignments now.
+
+school",,NOW ASSIGNMENT YOUR HAND-IN,original,original,similar,,,
+"Recess starts in five minutes.
+
+school",,FIVE MINUTES RECESS START,original,original,similar,,,
+"I will send the memo this afternoon.
+
+office",,AFTERNOON MEMO I SEND,original,original,similar,,,
+এখানে আপনার অভিযোগটি লিখুন।,,HERE COMPLAINT YOUR WRITE,Bangla,bn,,s084,পুলিশ,police
+"Verify the canonical truth in this proverb.
+
+church",,CHURCH PROVERB TRUTH VERIFY HOW,original,original,similar,,,
+"The vault is now open.
+
+bank",,NOW VAULT OPEN,original,original,similar,,,
+एटीएम बाहर है।,,ATM OUTSIDE,Hindi,hi,,s061,bank,bank
+क्या आपको बुखार है?,,YOU FEVER HAVE HOSPITAL WHERE,Hindi,hi,,s004,अस्पताल,hospital
+"Wait for the nurse here.
+
+hospital",,HERE NURSE WAIT,original,original,similar,,,
+धीरे-धीरे सांस लें।,,SAANS SLOW-SLOW TAKE,Hindi,hi,,s027,अस्पताल,hospital
+"Document the loanword integration in this dialect.
+
+community",,DIALECT OTHER-LANGUAGE WORD BORROW MIX RECORD,original,original,similar,,,
+"Stay still for the scan.
+
+hospital",,SCAN FOR STILL STAY,original,original,similar,,,
+"Produce the dialectally authentic film line.
+
+daily",,EVERY-DAY,original,original,similar,,,
+দয়া করে এখানে স্বাক্ষর করুন।,,PLEASE HERE SIGN,Bangla,bn,,s052,ব্যাংক,bank
+"I need a notarized signature.
+
+bank",,I SIGNATURE NOTARIZED NEED,original,original,similar,,,
+"Time for your injection.
+
+hospital",,INJECTION YOUR TIME,original,original,similar,,,
+आप कितना पैसा निकालना चाहते हैं?,,YOU MONEY HOW-MUCH WITHDRAW WANT,Hindi,hi,,s053,bank,bank
+"Verify the contemporary lexical standard usage.
+
+office",,OFFICE,original,original,similar,,,
+"What context gave rise to FBM
+
+brooklyn",,FBM BROOKLYN CONTEXT WHAT,original,original,similar,,,
+"Translate this tense to French.
+
+school",,SCHOOL,original,original,similar,,,
+आपके साथ कौन आया?,,HOSPITAL YOUR WITH WHO COME,Hindi,hi,,s026,अस्पताल,hospital
+"Segment this unstructured text string.
+
+office",,OFFICE,original,original,similar,,,
+कृपया यहाँ हस्ताक्षर करें।,,PLEASE HERE SIGN,Hindi,hi,,s052,bank,bank
+"Book a conference room for noon.
+
+office",,NOON CONFERENCE-ROOM BOOK,original,original,similar,,,
+"Contrast the tonal systems of both languages.
+
+institute",,2 LANGUAGE TONE SYSTEM CONTRAST,original,original,similar,,,
+"Balance grammatical possibility with instructional convention.
+
+classroom",,CLASS-ROOM,original,original,similar,,,
+"Please stop talking during the test.
+
+school",,TEST DURING TALK STOP,original,original,similar,,,
+"Can I see your ID?
+
+airport",,YOUR ID SHOW CAN,original,original,similar,,,
+यह कहाँ हुआ?,,POLICE WHERE,Hindi,hi,,s082,पुलिस,police
+"That was clearly sarcastic not sincere
+
+irony",,THAT CLEAR SARCASTIC SINCERE NOT,original,original,similar,,,
+বাসটি চারটায় ছেড়ে যাবে।,,4 BUS GO,Bangla,bn,,s049,বিদ্যালয়,school
+আপনি কোথায় যেতে চান?,,YOU TRANSPORT WHERE GO WANT,Bangla,bn,,s068,পরিবহন,transport
+"Check the romanized vernacular spelling
+
+studio",,S-T-U-D-I-O,original,original,similar,,,
+"Quiet in the library, please.
+
+school",,LIBRARY QUIET PLEASE,original,original,similar,,,
+"Who uses this slang in Atlanta
+
+urban",,ATLANTA SLANG THIS WHO USE,original,original,similar,,,
+"Administer the medication now.
+
+hospital",,NOW MEDICINE GIVE,original,original,similar,,,
+क्या आप मेरी सहायता कर सकते हैं?,,YOU HELP ME CAN WHAT,Hindi,hi,,s134,दैनिक,daily
+"Check the syllabus for dates.
+
+school",,SYLLABUS DATE CHECK,original,original,similar,,,
+আপনার কি মাথা ঘুরছে?,,YOU HEAD-SPIN QUESTION HOSPITAL,Bangla,bn,,s028,হাসপাতাল,hospital
+"Notice the register change in that headline
+
+media",,MEDIA HEADLINE THAT REGISTER CHANGE NOTICE,original,original,similar,,,
+"Turn to page forty-two.
+
+school",,PAGE 42 TURN,original,original,similar,,,
+Do you want anything else?,,YOU WANT ANYTHING ELSE WHAT,original,original,,s105,shop,shop
+कृपया बैठ जाएं।,,PLEASE SIT,Hindi,hi,,s035,school,school
+"How to translate this diplomatic nuance
+
+formal",,THIS DIPLOMATIC MEANING FORMAL TRANSLATE HOW,original,original,similar,,,
+"Your table is ready now.
+
+restaurant",,NOW TABLE YOUR READY,original,original,similar,,,
+"Does this pronoun imply gendered agency
+
+literature",,BOOK PRONOUN THIS GENDER ACTION SHOW WHAT,original,original,similar,,,
+"Identify the source language of this text.
+
+hub",,ENGLISH,original,original,similar,,,
+"The trash needs taking out.
+
+daily",,DAILY TRASH TAKE-OUT NEED,original,original,similar,,,
+"Document this verb paradigm variation.
+
+school",,SCHOOL VERB-PARADIGM-VARIATION DOCUMENT,original,original,similar,,,
+"Check the account history.
+
+bank",,ACCOUNT HISTORY CHECK,original,original,similar,,,
+I do not understand.,,DAILY I UNDERSTAND NOT,original,original,,s130,daily,daily
+"Which dialect uses this suffix?
+
+office",,SUFFIX THIS WHICH DIALECT USE,original,original,similar,,,
+Do not be afraid.,,I AFRAID NOT,original,original,,s088,police,police
+Change trains at Sealdah.,,SEALDAH TRAIN CHANGE,original,original,,s074,transport,transport
+"Where is the emergency exit?
+
+hospital",,HOSPITAL EMERGENCY-EXIT WHERE,original,original,similar,,,
+"Simulate the frustrated customer voice.
+
+daily",,EVERY-DAY FRUSTRATED CUSTOMER VOICE SIMULATE,original,original,similar,,,
+सीलदाह पर ट्रेन बदलें।,,SEELDAH TRAIN CHANGE,Hindi,hi,,s074,परिवहन,transport
+"Quiet in the hallways, please.
+
+school",,SCHOOL HALLWAY QUIET PLEASE,original,original,similar,,,
+"Identify the source language algorithmically.
+
+computational",,COMPUTATIONAL,original,original,similar,,,
+"Check the IV drip rate carefully.
+
+hospital",,IV DRIP RATE CAREFUL CHECK,original,original,similar,,,
+"The board meeting is adjourned.
+
+office",,OFFICE BOARD-MEETING ADJOURN,original,original,similar,,,
+Do you have a fever?,,YOU FEVER HAVE,original,original,,s004,hospital,hospital
+क्या आपने उसका चेहरा देखा?,,YOU FACE HIS SEE WHAT,Hindi,hi,,s093,पुलिस,police
+Write your name on the paper.,,PAPER YOUR NAME WRITE,original,original,,s037,school,school
+"Evaluate meaning preservation in these numerical statements.
+
+lab",,THIS NUMBER SENTENCE MEANING SAME CHECK,original,original,similar,,,
+"Do you have a prescription?
+
+pharmacy",,YOU PRESCRIPTION HAVE,original,original,similar,,,
+"Resolve the pronoun antecedent ambiguity.
+
+linguistics",,PRONOUN BEFORE-WORD CONFUSE FIX,original,original,similar,,,
+আমাকে আগামীকাল সন্ধ্যায় ফোন করুন।,,TOMORROW EVENING I PHONE YOU,Bangla,bn,,s145,দৈনিক,daily
+"Clarify the exclusionary logic in this phrase.
+
+chamber",,PHRASE THIS LOGIC EXCLUDE REASON EXPLAIN,original,original,similar,,,
+"Who is missing from class?
+
+school",,SCHOOL CLASS MISSING WHO,original,original,similar,,,
+कृपया अपनी टोकन संख्या की प्रतीक्षा करें।,,PLEASE TOKEN NUMBER YOUR WAIT,Hindi,hi,,s057,bank,bank
+Please come on time.,,TIME ON COME PLEASE,original,original,,s123,office,office
+"The patient is unstable now.
+
+hospital",,NOW PATIENT UNSTABLE,original,original,similar,,,
+"Resolve this ambiguous pronoun reference.
+
+daily",,DAILY,original,original,similar,,,
+"The conference call starts soon.
+
+office",,SOON CONFERENCE-CALL START,original,original,similar,,,
+"Create rigorous pedagogical materials for advanced students.
+
+classroom",,STUDENT ADVANCED MATERIAL TEACH HARD MAKE,original,original,similar,,,
+"Withdraw five hundred dollars please.
+
+bank",,PLEASE 500 WITHDRAW,original,original,similar,,,
+Write your complaint here.,,POLICE HERE YOUR COMPLAINT WRITE,original,original,,s084,police,police
+আমি চা পছন্দ করি।,,I TEA LIKE DAILY,Bangla,bn,,s144,দৈনিক,daily
+"Generate examples of false cognates between languages.
+
+classroom",,FALSE-COGNATE LANGUAGE EXAMPLE GENERATE CLASSROOM,original,original,similar,,,
+"Watch out for the wet floor.
+
+daily",,WET FLOOR WATCH-OUT,original,original,similar,,,
+আগামীকাল সকালে ফিরে আসুন।,,TOMORROW MORNING BANK RETURN,Bangla,bn,,s065,ব্যাংক,bank
+"Classify these religious sociolinguistic terms.
+
+daily",,DAILY RELIGION SOCIETY LANGUAGE WORD SORT,original,original,similar,,,
+আপনি কি এই লোকটিকে চেনেন?,,POLICE THIS PERSON KNOW YOU,Bangla,bn,,s085,পুলিশ,police
+"The faucet is leaking again.
+
+daily",,AGAIN FAUCET LEAK,original,original,similar,,,
+"Submit the quarterly report.
+
+office",,QUARTERLY REPORT SUBMIT,original,original,similar,,,
+কেউ কি আহত হয়েছে?,,POLICE ANYONE INJURE WHAT,Bangla,bn,,s091,পুলিশ,police
+"Turn left at the next intersection.
+
+daily",,NEXT-INTERSECTION LEFT TURN,original,original,similar,,,
+"I want a savings account.
+
+bank",,BANK SAVINGS-ACCOUNT I WANT,original,original,similar,,,
+ফার্মেসিটি বাম দিকে অবস্থিত।,,PHARMACY LEFT-SIDE,Bangla,bn,,s015,হাসপাতাল,hospital
+"Does the incision look infected?
+
+hospital",,CUT LOOK INFECTION,original,original,similar,,,
+"Who left the projector on?
+
+school",,PROJECTOR SCHOOL WHO,original,original,similar,,,
+फार्मेसी बाईं ओर है।,,PHARMACY LEFT,Hindi,hi,,s015,अस्पताल,hospital
+"Let's schedule a brief call.
+
+office",,OFFICE SHORT CALL SCHEDULE,original,original,similar,,,
+"We must document this oral history
+
+preservation",,ORAL-HISTORY THIS DOCUMENT-PRESERVE MUST,original,original,similar,,,
+"Your balance is currently insufficient.
+
+bank",,BALANCE YOUR INSUFFICIENT,original,original,similar,,,
+আপনি কি আজ সকালে আপনার ওষুধ খেয়েছেন?,,TODAY MORNING MEDICINE YOU TAKE Q,Bangla,bn,,s017,হাসপাতাল,hospital
+"Please submit your time cards.
+
+office",,TIME-CARD YOUR SUBMIT,original,original,similar,,,
+"Can I speak with a teller?
+
+bank",,BANK TELLER I SPEAK CAN,original,original,similar,,,
+এটি কোথায় ঘটেছিল?,,POLICE WHERE,Bangla,bn,,s082,পুলিশ,police
+Your passbook is updated.,,PASSBOOK YOUR UPDATE,original,original,,s062,bank,bank
+"Apply the gauze to it.
+
+hospital",,GAUZE IT APPLY,original,original,similar,,,
+"ধন্যবাদ, আবার আসবেন।",,THANK-YOU AGAIN COME,Bangla,bn,,s106,দোকান,shop
+"Please step on the scale.
+
+hospital",,SCALE STEP,original,original,similar,,,
+"Your insurance is not active.
+
+hospital",,INSURANCE YOUR ACTIVE NOT,original,original,similar,,,
+"Please enter your personal identification number now.
+
+bank",,NOW PIN YOUR ENTER,original,original,similar,,,
+"Hold the elevator door for a moment.
+
+daily",,ELEVATOR DOOR MOMENT HOLD,original,original,similar,,,
+"Please verify the subject-verb agreement.
+
+office",,SUBJECT-VERB AGREEMENT VERIFY,original,original,similar,,,
+What is your age?,,YOUR AGE WHAT,original,original,,s014,hospital,hospital
+"Administer two milliliters of solution.
+
+hospital",,SOLUTION 2 MILLILITER ADMINISTER,original,original,similar,,,
+"TTUL let us continue this later
+
+farewell",,LATER CONTINUE WE TTUL,original,original,similar,,,
+"Differentiate these homograph word forms.
+
+daily",,HOMOGRAPH WORD-FORM DIFFERENT DAILY,original,original,similar,,,
+"Please stop talking and listen.
+
+school",,TALK STOP LISTEN,original,original,similar,,,
+क्या आप इस व्यक्ति को जानते हैं?,,POLICE PERSON THIS KNOW YOU,Hindi,hi,,s085,पुलिस,police
+"The currency exchange rate has changed today.
+
+bank",,TODAY CURRENCY-EXCHANGE-RATE CHANGE,original,original,similar,,,
+"Call the attending physician.
+
+hospital",,HOSPITAL DOCTOR CALL,original,original,similar,,,
+Come back tomorrow morning.,,TOMORROW MORNING BANK COME-BACK,original,original,,s065,bank,bank
+"Analyze the adverbial function of this expletive.
+
+office",,THIS EXPLETIVE ADVERBIAL FUNCTION ANALYZE,original,original,similar,,,
+"What social function does WAM serve
+
+casual",,WAM SOCIAL FUNCTION WHAT,original,original,similar,,,
+"Explain the cognitive basis for this word.
+
+office",,OFFICE WORD THINK REASON EXPLAIN,original,original,similar,,,
+अपनी शिकायत यहाँ लिखें।,,SHIKAYAT HERE WRITE,Hindi,hi,,s084,पुलिस,police
+"Please hold your breath now.
+
+hospital",,NOW BREATH HOLD,original,original,similar,,,
+"Admit the patient to room three-zero-four.
+
+hospital",,PATIENT ROOM 3-0-4 ADMIT,original,original,similar,,,
+"Annotate the code-switching sentiment shift
+
+market",,MARKET CODE-SWITCHING FEELING-CHANGE MARK,original,original,similar,,,
+"Reset your PIN using the keypad.
+
+bank",,KEYPAD USE PIN RESET,original,original,similar,,,
+"Where is the sterile gauze?
+
+hospital",,HOSPITAL GAUZE STERILE WHERE,original,original,similar,,,
+"Is the MRI machine free?
+
+hospital",,HOSPITAL MRI-MACHINE FREE,original,original,similar,,,
+"Your overdraft fee was waived.
+
+bank",,BANK OVERDRAFT-FEE YOUR WAIVE,original,original,similar,,,
+"Hand in your papers now.
+
+school",,NOW PAPER YOUR HAND-IN,original,original,similar,,,
+"IGP honestly that joke was terrible
+
+euphemism",,I-G-P HONEST JOKE THAT BAD,original,original,similar,,,
+Your card will come by post.,,POST CARD YOUR COME,original,original,,s058,bank,bank
+"The chemistry lab is closed.
+
+school",,SCHOOL CHEMISTRY-LAB CLOSED,original,original,similar,,,
+"Order a large pepperoni pizza now.
+
+daily",,NOW PIZZA PEPPERONI LARGE ORDER,original,original,similar,,,
+"Does CMIIW invite correction or debate
+
+forum",,FORUM CMIIW CORRECTION DEBATE INVITE,original,original,similar,,,
+"Raise your hand if you know.
+
+school",,KNOW HAND-RAISE,original,original,similar,,,
+"Tag the Italian hashtag pragmatics.
+
+daily",,EVERY-DAY ITALIAN HASHTAG P-R-A-G-M-A-T-I-C-S TAG,original,original,similar,,,
+"Does this acronym vary by region
+
+online",,THIS ACRONYM REGION BY VARY YES-NO,original,original,similar,,,
+"Where is the loan officer?
+
+bank",,LOAN-OFFICER WHERE,original,original,similar,,,
+"Validate grammar-compliant Portuguese captions under strict constraints.
+
+studio",,P-O-R-T-U-G-U-E-S-E LANGUAGE CAPTION GRAMMAR RULES STRICT CHECK STUDIO,original,original,similar,,,
+"Stat labs are pending now.
+
+hospital",,NOW HOSPITAL STAT-LAB PENDING,original,original,similar,,,
+আমাকে আপনার পুরনো প্রেসক্রিপশনটি দেখান।,,HOSPITAL YOUR OLD PRESCRIPTION ME SHOW,Bangla,bn,,s019,হাসপাতাল,hospital
+"How to express confusion politely online
+
+digital",,ONLINE CONFUSE POLITE SHOW HOW,original,original,similar,,,
+Your change is ten rupees.,,CHANGE 10 YOUR,original,original,,s110,shop,shop
+"Identify the culinary location entity
+
+kitchen",,KITCHEN,original,original,similar,,,
+"GTFO this is not a joke
+
+rejection",,JOKE NOT THIS GTFO,original,original,similar,,,
+"Silence in the library, please.
+
+school",,LIBRARY SILENCE PLEASE,original,original,similar,,,
+"Is this slang specific to Gen Z
+
+generation",,GEN-Z SLANG THIS SPECIFIC YES,original,original,similar,,,
+Come back on Monday.,,MONDAY HOSPITAL COME-BACK,original,original,,s003,hospital,hospital
+আপনি কি একটি ব্যাগ চান?,,BAG YOU WANT SHOP,Bangla,bn,,s098,দোকান,shop
+धूम्रपान छोड़ दें।,,SMOKE QUIT,Hindi,hi,,s030,अस्पताल,hospital
+"Check the case government here.
+
+school",,SCHOOL,original,original,similar,,,
+"Please update your contact information in the system.
+
+office",,SYSTEM CONTACT INFORMATION YOUR UPDATE,original,original,similar,,,
+"Where is the gym?
+
+school",,GYM WHERE,original,original,similar,,,
+"Conjugate this Kikongo verb now.
+
+school",,SCHOOL,original,original,similar,,,
+কর্মকর্তা একটি সভায় আছেন।,,OFFICE MEETING OFFICER PRESENT,Bangla,bn,,s113,অফিস,office
+"Please insert your card into the slot.
+
+bank",,CARD SLOT INSERT,original,original,similar,,,
+Your operation is next week.,,NEXT-WEEK OPERATION YOUR HOSPITAL,original,original,,s024,hospital,hospital
+"Correct the textual misrepresentation in this Amharic discourse.
+
+bureau",,CORRECT TEXT AMHARIC DISCOURSE BUREAU,original,original,similar,,,
+डॉक्टर अब आपसे मिलेंगे।,,NOW DOCTOR YOU MEET,Hindi,hi,,s006,अस्पताल,hospital
+দয়া করে এখানে বসে অপেক্ষা করুন।,,PLEASE HERE SIT WAIT,Bangla,bn,,s007,হাসপাতাল,hospital
+"Raise your hand if you have a question.
+
+school",,QUESTION HAVE IF HAND RAISE,original,original,similar,,,
+"Synthesize this colloquial South Asian dataset.
+
+office",,OFFICE,original,original,similar,,,
+"I need a new badge.
+
+office",,OFFICE BADGE NEW I NEED,original,original,similar,,,
+"Please use the side entrance.
+
+school",,SCHOOL ENTRANCE SIDE USE,original,original,similar,,,
+"Derive the verbal reciprocal form.
+
+morphology",,VERB RECIPROCAL FORM DERIVE,original,original,similar,,,
+"Is the vault open yet?
+
+bank",,VAULT OPEN YET NOT,original,original,similar,,,
+"Is the doctor on call?
+
+hospital",,DOCTOR HOSPITAL CALL QUESTION,original,original,similar,,,
+"Validate formal Amharic usage in this digital context.
+
+agency",,AGENCY DIGITAL CONTEXT A-M-H-A-R-I-C FORMAL USE CHECK,original,original,similar,,,
+"Report the syntactic constraints for automated monitoring.
+
+center",,AUTOMATIC MONITORING SYNTAX CONSTRAINTS REPORT,original,original,similar,,,
+काउंटर पर भुगतान करें।,,SHOP COUNTER PAY,Hindi,hi,,s101,दुकान,shop
+"Translate this morphosyntactic structure into French.
+
+hall",,hall,original,original,similar,,,
+পরীক্ষাটি শুক্রবারে অনুষ্ঠিত হবে।,,FRIDAY EXAM SCHOOL,Bangla,bn,,s034,বিদ্যালয়,school
+"Where is the stapler located?
+
+office",,OFFICE STAPLER WHERE,original,original,similar,,,
+"Where is the nearest teller?
+
+bank",,BANK TELLER NEAREST WHERE,original,original,similar,,,
+डॉक्टर आज यहाँ नहीं हैं।,,TODAY DOCTOR HERE NOT,Hindi,hi,,s023,hospital,hospital
+"Where is the principal's office?
+
+school",,SCHOOL PRINCIPAL OFFICE WHERE,original,original,similar,,,
+आपने अपना फ़ोन कब खोया?,,PHONE YOUR LOSE WHEN POLICE,Hindi,hi,,s083,पुलिस,police
+"Review the Atlantic branch classification details.
+
+office",,ATLANTIC BRANCH CLASSIFICATION DETAILS REVIEW,original,original,similar,,,
+আজ বৃষ্টি হচ্ছে।,,TODAY RAIN,Bangla,bn,,s136,দৈনিক,daily
+"Please hold the line.
+
+bank",,LINE HOLD,original,original,similar,,,
+"The conference call starts now.
+
+office",,NOW CONFERENCE-CALL START,original,original,similar,,,
+কী হয়েছে?,,WHAT HAPPEN POLICE,Bangla,bn,,s081,পুলিশ,police
+"What is the loan term?
+
+bank",,LOAN TERM WHAT,original,original,similar,,,
+"Parse the French weather entities.
+
+daily",,DAILY WEATHER PARSE,original,original,similar,,,
+"Standardize the numeral system for this dataset.
+
+office",,OFFICE,original,original,similar,,,
+"Parse the existential construction in this clause.
+
+classroom",,CLASSROOM,original,original,similar,,,
+"Can you mute your mic?
+
+office",,OFFICE MIC MUTE CAN YOU,original,original,similar,,,
+"Output byte-identical Sanskrit parser data.
+
+school",,SCHOOL,original,original,similar,,,
+এই ওষুধটি দিনে দুবার খাবার পরে সেবন করুন।,,FOOD AFTER MEDICINE THIS DAY TWO-TIME TAKE,Bangla,bn,,s002,হাসপাতাল,hospital
+अगले स्टॉप पर उतर जाएं।,,NEXT-STOP BUS GET-OFF,Hindi,hi,,s070,परिवहन,transport
+"Which dialect preserves this ancient root
+
+fieldwork",,FIELDWORK WHICH,original,original,similar,,,
+আমি কলকাতায় থাকি।,,I KOLKATA LIVE,Bangla,bn,,s128,দৈনিক,daily
+পাঁচ নম্বর কাউন্টারে ফি পরিশোধ করুন।,,OFFICE COUNTER 5 FEE PAY,Bangla,bn,,s115,অফিস,office
+"Does this require a co-pay?
+
+hospital",,HOSPITAL CO-PAY REQUIRE WHAT,original,original,similar,,,
+कृपया धीरे बोलें।,,PLEASE SPEAK SLOW,Hindi,hi,,s132,daily,daily
+"My debit card is blocked.
+
+bank",,DEBIT-CARD MY BLOCK,original,original,similar,,,
+"Please keep the noise down.
+
+office",,OFFICE NOISE DOWN KEEP,original,original,similar,,,
+"Analyze this Gen-Z slang pattern.
+
+daily",,THIS G-E-N-Z SLANG PATTERN STUDY,original,original,similar,,,
+"Ensure syntactic precision in transcription.
+
+office",,OFFICE,original,original,similar,,,
+Wash your hands before eating.,,EAT BEFORE HAND WASH,original,original,,s025,hospital,hospital
+আপনি কোন রঙটি চান?,,"আপনি কোন রঙটি চান? → YOU COLOR WHICH WANT
+দোকান → SHOP",Bangla,bn,,s102,দোকান,shop
+"Identify locations and plants in this historical text.
+
+museum",,MUSEUM LOCATION PLANT IDENTIFY,original,original,similar,,,
+"Correct the media-induced mondegreen in this lyric.
+
+studio",,MEDIA MONDEGREEN LYRIC CORRECT STUDIO,original,original,similar,,,
+"Please sign the non-disclosure agreement.
+
+office",,AGREEMENT NON-DISCLOSE SIGN,original,original,similar,,,
+"Determine the gender neutrality of this name.
+
+clinic",,NAME CLINIC GENDER-NEUTRAL CHECK,original,original,similar,,,
+আমি বুঝতে পারছি না।,,I UNDERSTAND NOT EVERYDAY,Bangla,bn,,s130,প্রতিদিন,daily
+"Your loan application is under review.
+
+bank",,LOAN APPLICATION YOUR REVIEW UNDER,original,original,similar,,,
+मुझे चाय पसंद है।,,I TEA LIKE,Hindi,hi,,s144,दैनिक,daily
+"Tokenize the English phonotactic constraint.
+
+school",,SCHOOL,original,original,similar,,,
+यहाँ विवरण पर हस्ताक्षर करें।,,HERE DETAIL SIGN,Hindi,hi,,s095,पुलिस,police
+আপনার সাথে কে এসেছিল?,,HOSPITAL YOUR WITH WHO COME,Bangla,bn,,s026,হাসপাতাল,hospital
+I am hungry.,,I HUNGRY,original,original,,s126,daily,daily
+"Draft the memo regarding the new policy.
+
+office",,NEW POLICY ABOUT MEMO WRITE,original,original,similar,,,
+"Render this greeting with proper cultural honorifics.
+
+ceremony",,CEREMONY GREETING RESPECT GIVE,original,original,similar,,,
+টয়লেট কোথায়?,,WASHROOM WHERE,Bangla,bn,,s129,দৈনিক,daily
+"Is this seat taken?
+
+public",,SEAT THIS TAKEN,original,original,similar,,,
+আপনার বাকি টাকা দশ রুপি।,,BAKI MONEY 10 RUPEE,Bangla,bn,,s110,দোকান,shop
+क्या आपको चक्कर आ रहे हैं?,,YOU DIZZINESS FEEL,Hindi,hi,,s028,अस्पताल,hospital
+"Update the slide deck now.
+
+office",,NOW SLIDE-DECK UPDATE,original,original,similar,,,
+"What does WUF signal in chat
+
+digital",,WUF SIGNAL CHAT WHAT,original,original,similar,,,
+"Analyze the poetic sound pattern.
+
+daily",,SOUND PATTERN POETIC ANALYZE DAILY,original,original,similar,,,
+Your appointment is tomorrow at 10 in the morning.,,TOMORROW MORNING 10 HOSPITAL APPOINTMENT YOUR,original,original,,s001,hospital,hospital
+ডান দিক থেকে দ্বিতীয় মোড়টি নিন।,,ডান দ্বিতীয় মোড় নিন।,Bangla,bn,,s080,পরিবহন,transport
+"Invent a neologism with symbolic semiotics.
+
+studio",,STUDIO NEW-WORD SYMBOL MEANING CREATE,original,original,similar,,,
+পুলিশ আপনাকে সাহায্য করবে।,,POLICE YOU HELP,Bangla,bn,,s092,পুলিশ,police
+"I am out of the office.
+
+office",,I OFFICE OUT,original,original,similar,,,
+"Determine the aspectual meaning clearly.
+
+slavic",,MEANING CLEAR FIND,original,original,similar,,,
+"Is the surgeon available now?
+
+hospital",,NOW SURGEON AVAILABLE QUESTION,original,original,similar,,,
+Which colour do you want?,,COLOUR WHICH YOU WANT,original,original,,s102,shop,shop
+"Define the WYSIWYG semantic context.
+
+office",,WYSIWYG SEMANTIC CONTEXT OFFICE WHAT,original,original,similar,,,
+চিকিৎসক এখন আপনার দেখা নেবেন।,,এখন ডাক্তার আপনার দেখা করবে।,Bangla,bn,,s006,হাসপাতাল,hospital
+शौचालय कहाँ है?,,WASHROOM WHERE DAILY,Hindi,hi,,s129,दैनिक,daily
+The office is closed on Saturday.,,SATURDAY OFFICE CLOSE NOT,original,original,,s121,office,office
+Bring your water bottle every day.,,EVERY-DAY WATER-BOTTLE YOUR BRING,original,original,,s040,school,school
+"I need to change my PIN.
+
+bank",,BANK PIN CHANGE I NEED,original,original,similar,,,
+"Which ward is he in?
+
+hospital",,HOSPITAL WARD WHICH,original,original,similar,,,
+"GA go ahead and start speaking
+
+professional",,YOU GO-AHEAD SPEAK PROFESSIONAL,original,original,similar,,,
+"Put your phones away please.
+
+school",,PLEASE PHONE PUT-AWAY,original,original,similar,,,
+कृपया बाहर प्रतीक्षा करें।,,PLEASE OUTSIDE WAIT,Hindi,hi,,s117,office,office
+The police will help you.,,POLICE HELP YOU,original,original,,s092,police,police
+Breathe slowly.,,BREATHE SLOW,original,original,,s027,hospital,hospital
+Deposit the cash at counter two.,,COUNTER 2 CASH DEPOSIT,original,original,,s063,bank,bank
+"Classify grievances using anglicized loanword integration.
+
+center",,COMPLAINT ENGLISH WORD MIX SORT,original,original,similar,,,
+आपको एक सप्ताह तक आराम करना होगा।,,ONE-WEEK REST YOU MUST,Hindi,hi,,s020,अस्पताल,hospital
+"JK obviously do not take it seriously
+
+mitigation",,JK OBVIOUSLY SERIOUS NOT TAKE,original,original,similar,,,
+The size is small.,,SHOP SIZE SMALL,original,original,,s108,shop,shop
+Drink a lot of water.,,WATER LOT DRINK,original,original,,s010,hospital,hospital
+"No talking during the exam.
+
+school",,EXAM DURING TALK NOT,original,original,similar,,,
+Do you understand?,,YOU UNDERSTAND SCHOOL WHAT,original,original,,s036,school,school
+"Cc me on that email.
+
+office",,OFFICE EMAIL THAT CC ME,original,original,similar,,,
+How many days have you been sick?,,SICK DAYS HOW-MANY,original,original,,s012,hospital,hospital
+Do not run in the corridor.,,CORRIDOR SCHOOL RUN NOT,original,original,,s048,school,school
+"The MRI is scheduled for ten.
+
+hospital",,10 MRI SCHEDULE,original,original,similar,,,
+Did you see his face?,,HIS FACE YOU SEE WHAT,original,original,,s093,police,police
+"Your blood pressure is high.
+
+hospital",,BLOOD-PRESSURE YOUR HIGH,original,original,similar,,,
+प्लेटफॉर्म तीन पर प्रतीक्षा करें।,,PLATFORM THREE WAIT,Hindi,hi,,s075,परिवहन,transport
+"Categorize this query as informational or advisory.
+
+office",,OFFICE QUERY INFORMATION OR ADVICE CATEGORIZE,original,original,similar,,,
+"The patient is in recovery.
+
+hospital",,HOSPITAL PATIENT RECOVERY,original,original,similar,,,
+"Correct the telegraphic syntax error
+
+forum",,FORUM CORRECT,original,original,similar,,,
+"Replace the dynamic placeholder text
+
+studio",,STUDIO,original,original,similar,,,
+আমার নাম রumpa।,,I NAME R-U-M-P-A,Bangla,bn,,s127,দৈনিক,daily
+"Syllabify this complex American English word.
+
+clinic",,I CANNOT SYLLABIFY WORDS,original,original,similar,,,
+आपका शुगर लेवल अधिक है।,,SUGAR LEVEL YOUR HIGH HOSPITAL,Hindi,hi,,s029,अस्पताल,hospital
+"Conduct a doctoral-level diachronic language analysis.
+
+library",,LIBRARY LANGUAGE HISTORY STUDY DO,original,original,similar,,,
+"MMK I guess if you say
+
+texting",,YOU TEXT,original,original,similar,,,
+আপনার কি জ্বর আছে?,,JEVER YOU HAVE HOSPITAL WHERE,Bangla,bn,,s004,হাসপাতাল,hospital
+"I am out of office today.
+
+office",,TODAY I OFFICE OUT,original,original,similar,,,
+"Is this a required reading?
+
+school",,READING THIS REQUIRED YES-NO,original,original,similar,,,
+"Note the vocalic length in this vowel.
+
+classroom",,VOWEL LENGTH NOTE,original,original,similar,,,
+Was anyone hurt?,,ANYONE HURT WHAT,original,original,,s091,police,police
+"That marker feels too abrupt socially
+
+conversation",,SOCIAL CONVERSATION THAT SIGN SUDDEN FEEL,original,original,similar,,,
+"Identify the alliteration pattern here.
+
+daily",,ALLITERATION PATTERN IDENTIFY,original,original,similar,,,
+"Let's brainstorm some new ideas.
+
+office",,OFFICE NEW IDEA BRAINSTORM,original,original,similar,,,
+स्कल कल बंद है।,,TOMORROW SCHOOL CLOSE,Hindi,hi,,s038,स्कूल,school
+"Please open your textbooks here.
+
+school",,TEXTBOOK OPEN HERE,original,original,similar,,,
+"The library closes at five pm today.
+
+school",,TODAY 5 PM LIBRARY CLOSE,original,original,similar,,,
+"Categorize the poetic technique used in this line.
+
+library",,POETIC TECHNIQUE THIS LINE CATEGORIZE WHAT,original,original,similar,,,
+"Wait in the triage area.
+
+hospital",,TRIAGE AREA WAIT,original,original,similar,,,
+Do you want a bag?,,BAG YOU WANT,original,original,,s098,shop,shop
+"Let's circle back on Monday.
+
+office",,MONDAY CIRCLE-BACK,original,original,similar,,,
+Sit down please.,,PLEASE SIT DOWN,original,original,,s035,school,school
+Please write it down.,,WRITE DOWN,original,original,,s131,daily,daily
+"Link this phrase to ethnic identity markers.
+
+museum",,MUSEUM ETHNIC IDENTITY MARKER LINK,original,original,similar,,,
+इस दवा को दिन में दो बार भोजन के बाद लें।,,DIN 2 TIME FOOD AFTER MEDICINE THIS TAKE,Hindi,hi,,s002,अस्पताल,hospital
+দুটি ছবি আনুন।,,OFFICE PICTURE 2 BRING,Bangla,bn,,s112,অফিস,office
+"The bell is about to ring.
+
+school",,BELL RING SOON,original,original,similar,,,
+"We need a blood sample.
+
+hospital",,HOSPITAL BLOOD SAMPLE NEED,original,original,similar,,,
+ট্রেনটি এক ঘণ্টা দেরি করেছে।,,TRAIN ONE-HOUR LATE,Bangla,bn,,s067,পরিবহন,transport
+"I want to report a fraud.
+
+bank",,FRAUD I REPORT WANT,original,original,similar,,,
+कृपया यहाँ बैठकर प्रतीक्षा करें।,,HERE SIT WAIT PLEASE,Hindi,hi,,s007,अस्पताल,hospital
+"Decode the informal sentiment of this tweet.
+
+cafe",,SENTIMENT WHAT,original,original,similar,,,
+"Extract the named entities from this text.
+
+museum",,MUSEUM,original,original,similar,,,
+What happened?,,WHAT HAPPEN POLICE,original,original,,s081,police,police
+ধূমপান বন্ধ করুন।,,SMOKE STOP,Bangla,bn,,s030,হাসপাতাল,hospital
+"That track goes absolutely CRA CRA
+
+slang",,TRACK THAT CRA CRA,original,original,similar,,,
+"SIMYC sorry I missed your call
+
+etiquette",,S-I-M-Y-C SORRY YOUR CALL I MISS,original,original,similar,,,
+"Read the first three pages.
+
+school",,PAGE 1 2 3 READ,original,original,similar,,,
+"Design the language detection protocol now.
+
+hub",,NOW LANGUAGE FIND PROTOCOL DESIGN,original,original,similar,,,
+"Did you finish the report?
+
+office",,REPORT YOU FINISH YES-NO,original,original,similar,,,
+"Transcribe the diverse accent sample.
+
+hospital",,HOSPITAL,original,original,similar,,,
+"Document the street dialect evolution in this sentence.
+
+urban",,STREET LANGUAGE CHANGE SENTENCE THIS WRITE,original,original,similar,,,
+"Did you catch that hesitation marker
+
+office",,YOU HESITATION-MARKER CATCH DID,original,original,similar,,,
+"Which account are you withdrawing?
+
+bank",,BANK ACCOUNT WHICH,original,original,similar,,,
+आपकी माँ ने स्कूल को फोन किया।,,MOTHER YOUR SCHOOL PHONE,Hindi,hi,,s039,स्कूल,school
+Your pension starts next month.,,NEXT-MONTH PENSION YOUR START,original,original,,s125,office,office
+"Turn to page forty two.
+
+school",,PAGE 42 TURN,original,original,similar,,,
+The last bus is at ten at night.,,NIGHT 10 BUS LAST,original,original,,s073,transport,transport
+"Validate the character-level constraints in this string.
+
+server",,STRING THIS CHARACTER RULES CHECK,original,original,similar,,,
+"Is this a joint account?
+
+bank",,BANK ACCOUNT JOINT THIS WHAT,original,original,similar,,,
+Your application is accepted.,,YOUR APPLICATION ACCEPT,original,original,,s116,office,office
+"The payroll is being processed.
+
+office",,PAYROLL PROCESS,original,original,similar,,,
+"Did you just yeet that bottle
+
+meme",,YOU BOTTLE THROW JUST DID,original,original,similar,,,
+"Validate the Scrabble lexical edge case.
+
+daily",,DAILY SCRABBLE LEXICAL EDGE-CASE VALIDATE,original,original,similar,,,
+"j00 need to loot that chest
+
+gaming",,CHEST THAT LOOT NEED YOU,original,original,similar,,,
+"What is the current interest?
+
+bank",,BANK INTEREST CURRENT WHAT,original,original,similar,,,
+"Reconstruct the proto-language sound change pattern.
+
+classroom",,FIRST-LANGUAGE SOUND-CHANGE PATTERN RECONSTRUCT,original,original,similar,,,
+मैं कोलकाता में रहता हूँ।,,KOLKATA I LIVE,Hindi,hi,,s128,daily,daily
+"Please keep the aisle clear always.
+
+daily",,ALWAYS AISLE CLEAR KEEP,original,original,similar,,,
+আপনার রক্ত পরীক্ষার রিপোর্ট প্রস্তুত।,,HOSPITAL YOUR BLOOD TEST REPORT READY,Bangla,bn,,s008,হাসপাতাল,hospital
+"I want to open an account.
+
+bank",,BANK ACCOUNT OPEN I WANT,original,original,similar,,,
+"Decode the slang used in that statement.
+
+street",,STREET SLANG WHAT,original,original,similar,,,
+बच्चा स्वस्थ है।,,CHILD HEALTHY,Hindi,hi,,s018,अस्पताल,hospital
+"क्षमा करें, मैं देर से आया हूँ।",,I LATE COME SORRY,Hindi,hi,,s139,dainik,daily
+"Sit in your assigned seats.
+
+school",,SIT YOUR SEAT ASSIGNED,original,original,similar,,,
+Do you know this man?,,MAN POLICE THIS YOU KNOW,original,original,,s085,police,police
+अपना हाथ उठाएं यदि आपको उत्तर पता है।,,ANSWER KNOW IF HAND RAISE,Hindi,hi,,s047,स्कूल,school
+"Design a secure code for closed societies.
+
+bunker",,CLOSED-SOCIETY B-U-N-K-E-R SAFE CODE MAKE,original,original,similar,,,
+"Decode the existential motif in this line.
+
+theater",,LINE THIS LIFE MEANING EXPLAIN,original,original,similar,,,
+"The meeting has been moved to three.
+
+office",,MEETING THREE MOVE,original,original,similar,,,
+"Please wait in the lobby.
+
+clinic",,LOBBY WAIT,original,original,similar,,,
+"Confirm the paraphrastic equivalence in this manual.
+
+office",,OFFICE MANUAL PARAPHRASE-EQUIVALENT CONFIRM,original,original,similar,,,
+"Please follow the dress code.
+
+school",,SCHOOL DRESS-CODE FOLLOW,original,original,similar,,,
+"Craft this intense negative Bengali review.
+
+daily",,DAILY BENGALI REVIEW VERY BAD WRITE,original,original,similar,,,
+"Can I withdraw some cash?
+
+bank",,CASH WITHDRAW CAN,original,original,similar,,,
+This bus goes to Howrah.,,BUS HOWRAH GO,original,original,,s066,transport,transport
+मुझे कल शाम को कॉल करें।,,TOMORROW EVENING CALL ME,Hindi,hi,,s145,दैनिक,daily
+मेट्रो स्टेशन पास में है।,,METRO STATION NEAR,Hindi,hi,,s071,परिवहन,transport
+"Let's touch base on Monday.
+
+office",,MONDAY OFFICE MEET,original,original,similar,,,
+School is closed tomorrow.,,TOMORROW SCHOOL CLOSED,original,original,,s038,school,school
+"Formulate a neutral inquiry question.
+
+office",,OFFICE WHERE,original,original,similar,,,
+আগামীকাল স্কুল বন্ধ থাকবে।,,TOMORROW SCHOOL CLOSE,Bangla,bn,,s038,স্কুল,school
+"Do you have an account?
+
+bank",,BANK ACCOUNT YOU HAVE,original,original,similar,,,
+"Apply nasal assimilation rules here.
+
+school",,SCHOOL,original,original,similar,,,
+आपका पेंशन अगले महीने से शुरू होगा।,,NEXT-MONTH PENSION YOUR START,Hindi,hi,,s125,कार्यालय,office
+"Verify the Devanagari unicode sequence
+
+archive",,DEVANAGARI UNICODE SEQUENCE CHECK ARCHIVE,original,original,similar,,,
+"Turn in your permission slips.
+
+school",,SCHOOL PERMISSION-SLIP YOUR GIVE,original,original,similar,,,
+"I need to report a fraud.
+
+bank",,FRAUD REPORT I NEED,original,original,similar,,,
+"Schedule a meeting for Tuesday.
+
+office",,TUESDAY MEETING SCHEDULE,original,original,similar,,,
+"Let's touch base tomorrow morning.
+
+office",,TOMORROW MORNING OFFICE MEET,original,original,similar,,,
+"Does this orthographic symmetry hold true?
+
+lab",,ORTHGRAPHIC SYMMETRY THIS TRUE HOLD DOES,original,original,similar,,,
+"Who leads the morning stand-up meeting?
+
+office",,MORNING STAND-UP MEETING WHO LEAD,original,original,similar,,,
+"Is this the waiting area?
+
+hospital",,WAITING-AREA THIS WHAT,original,original,similar,,,
+Read the first page.,,SCHOOL PAGE 1 READ,original,original,,s045,school,school
+"OMG I cannot believe he said that
+
+shock",,I SHOCK HE SAY THAT BELIEVE NOT,original,original,similar,,,
+"Where is the triage area?
+
+hospital",,HOSPITAL TRIAGE-AREA WHERE,original,original,similar,,,
+"Students struggle with the language barrier
+
+education",,EDUCATION STUDENT LANGUAGE-BARRIER STRUGGLE,original,original,similar,,,
+"What tone shift does DILLIGAS convey
+
+slang",,DILLIGAS TONE SHIFT WHAT,original,original,similar,,,
+"The quarterly report is due.
+
+office",,QUARTERLY REPORT DUE,original,original,similar,,,
+Cash or card?,,CASH OR CARD SHOP,original,original,,s107,shop,shop
+आपका खाता अब खुल गया है।,,BANK ACCOUNT YOUR NOW OPEN,Hindi,hi,,s051,bank,bank
+क्या किसी को चोट लगी?,,ANYONE INJURED POLICE,Hindi,hi,,s091,पुलिस,police
+"The interest rate has changed.
+
+bank",,BANK INTEREST-RATE CHANGE,original,original,similar,,,
+কাগজে আপনার নাম লিখুন।,,PAPER YOUR NAME WRITE,Bangla,bn,,s037,স্কুল,school
+Stop smoking.,,SMOKE STOP,original,original,,s030,hospital,hospital
+"Simulate unpunctuated user voices expressing customer frustration.
+
+callcenter",,CALL-CENTER CUSTOMER VOICE FRUSTRATION ACT,original,original,similar,,,
+क्या दर्द रात में अधिक होता है?,,RAAT PAIN MORE HOSPITAL WHERE,Hindi,hi,,s021,अस्पताल,hospital
+"Verify the Ge'ez script orthography standards.
+
+archive",,G-E-E-Z SCRIPT WRITING STANDARD CHECK,original,original,similar,,,
+"Recite the pledge of allegiance now.
+
+school",,NOW PLEDGE-OF-ALLEGIANCE RECITE,original,original,similar,,,
+"Document the nasal assimilation in this derivation.
+
+lab",,DERIVATION THIS NASAL-ASSIMILATION DOCUMENT,original,original,similar,,,
+"The MRI is finally ready.
+
+hospital",,MRI READY,original,original,similar,,,
+मुझे पानी चाहिए।,,I WATER NEED,Hindi,hi,,s141,दैनिक,daily
+"Detect the AI-generated text stylometry.
+
+office",,OFFICE,original,original,similar,,,
+दाईं ओर दूसरा मोड़ लें।,,RIGHT SECOND TURN TAKE,Hindi,hi,,s080,परिवहन,transport
+कल सुबह वापस आएं।,,TOMORROW MORNING BANK RETURN,Hindi,hi,,s065,बैंक,bank
+"Vitals are looking stable.
+
+hospital",,HOSPITAL VITALS STABLE,original,original,similar,,,
+"Your request was approved today.
+
+office",,TODAY REQUEST YOUR APPROVE,original,original,similar,,,
+"The conference call is starting.
+
+office",,CONFERENCE-CALL START,original,original,similar,,,
+"I need to report fraud.
+
+bank",,FRAUD I REPORT NEED,original,original,similar,,,
+"The ATM is temporarily out of service.
+
+bank",,ATM SERVICE TEMPORARY NOT,original,original,similar,,,
+"CC me on that email.
+
+office",,EMAIL CC ME,original,original,similar,,,
+"Can you clarify that ambiguous phrase
+
+daily",,AMBIGUOUS PHRASE DAILY CLARIFY YOU CAN,original,original,similar,,,
+লাইব্রেরি সকাল নয়টায় খোলে।,,MORNING 9 LIBRARY OPEN SCHOOL,Bangla,bn,,s041,স্কুল,school
+"We need to reschedule our weekly meeting.
+
+office",,WEEKLY MEETING WE CHANGE NEED,original,original,similar,,,
+"Please follow the nurse to room three.
+
+hospital",,NURSE FOLLOW ROOM 3,original,original,similar,,,
+दोपहर का भोजन एक बजे है।,,1 AFTERNOON LUNCH SCHOOL,Hindi,hi,,s044,स्कूल,school
+"Encode the Sanskrit verse strictly.
+
+school",,SCHOOL,original,original,similar,,,
+Who came with you?,,YOU WITH WHO CAME,original,original,,s026,hospital,hospital
+"Prepare the patient for surgery.
+
+hospital",,PATIENT SURGERY PREPARE,original,original,similar,,,
+"Please sign here, sir.
+
+bank",,SIR HERE SIGN PLEASE,original,original,similar,,,
+"RMMM this meme is too funny
+
+reaction",,MEME THIS FUNNY TOO,original,original,similar,,,
+खिड़की नंबर पांच पर शुल्क का भुगतान करें।,,OFFICE WINDOW 5 FEE PAY,Hindi,hi,,s115,कार्यालय,office
+"The library closes at eight tonight.
+
+school",,TONIGHT 8 LIBRARY CLOSE,original,original,similar,,,
+"No talking during the test.
+
+school",,TEST DURING TALK NOT,original,original,similar,,,
+"What does 2NTE mean in this context
+
+texting",,2NTE MEAN WHAT,original,original,similar,,,
+"Which teller is available now?
+
+bank",,NOW TELLER WHICH AVAILABLE,original,original,similar,,,
+"Simulate the UTF-8 corruption pattern.
+
+office",,OFFICE,original,original,similar,,,
+"Thank you, come again.",,THANK-YOU AGAIN COME,original,original,,s106,shop,shop
+"The bell rings in five.
+
+school",,FIVE SCHOOL BELL RING,original,original,similar,,,
+"Your balance is insufficient for this transaction.
+
+bank",,TRANSACTION THIS BALANCE YOUR INSUFFICIENT,original,original,similar,,,
+"Define the phonological rule symbol S precisely.
+
+classroom",,CLASSROOM PHONOLOGICAL RULE SYMBOL S DEFINE WHAT,original,original,similar,,,
+Please come to the police station tomorrow.,,TOMORROW POLICE-STATION COME PLEASE,original,original,,s087,police,police
+"Generate noisy Bengali sentiment data.
+
+daily",,EVERY-DAY B-E-N-G-A-L-I FEELING DATA NOISE MAKE,original,original,similar,,,
+"Why did b shift to p?
+
+school",,B P CHANGE WHY,original,original,similar,,,
+"Form the reversive voice formation.
+
+dialect",,DIALECT REVERSE VOICE FORMATION MAKE,original,original,similar,,,
+"Schedule a follow-up call.
+
+office",,CALL FOLLOW-UP SCHEDULE,original,original,similar,,,
+"Transcribe this archaic folk syntax.
+
+daily",,EVERY-DAY,original,original,similar,,,
+"सुप्रभात, बच्चों।",,MORNING CHILD SCHOOL,Hindi,hi,,s043,स्कूल,school
+"Is the conference room free?
+
+office",,CONFERENCE-ROOM FREE YES-NO,original,original,similar,,,
+"Greenberg's classification requires critical reevaluation.
+
+seminar",,G-R-E-E-N-B-E-R-G CLASSIFICATION IMPORTANT CHECK-AGAIN NEED,original,original,similar,,,
+We are going home.,,DAILY WE HOME GO,original,original,,s143,daily,daily
+"The interest rate has increased slightly.
+
+bank",,INTEREST-RATE INCREASE SLIGHT,original,original,similar,,,
+প্রচুর পানি পান করুন।,,WATER MUCH DRINK,Bangla,bn,,s010,হাসপাতাল,hospital
+"Send the meeting invite today.
+
+office",,TODAY MEETING INVITE SEND,original,original,similar,,,
+"শুভ সকাল, বাচ্চারা।",,MORNING GOOD CHILD SCHOOL,Bangla,bn,,s043,স্কুল,school
+"Construct the rare word sequence.
+
+school",,SCHOOL,original,original,similar,,,
+Did you take your medicine this morning?,,THIS MORNING MEDICINE YOU TAKE,original,original,,s017,hospital,hospital
+"Separate entailment from pragmatic inference.
+
+school",,ENTAILMENT PRAGMATIC-INFERENCE SEPARATE,original,original,similar,,,
+How much is this?,,THIS PRICE HOW-MUCH,original,original,,s096,shop,shop
+সুদের হার সাত শতাংশ।,,BANK INTEREST-RATE 7,Bangla,bn,,s064,ব্যাংক,bank
+"The patient is crashing.
+
+hospital",,PATIENT CRASH,original,original,similar,,,
+"The quarterly projections are ready.
+
+office",,QUARTERLY PROJECTION READY,original,original,similar,,,
+"Open a new savings account.
+
+bank",,BANK NEW SAVINGS ACCOUNT OPEN,original,original,similar,,,
+"Please hold your breath.
+
+hospital",,BREATH HOLD,original,original,similar,,,
+সোমবারে ফিরে আসুন।,,MONDAY HOSPITAL RETURN,Bangla,bn,,s003,হাসপাতাল,hospital
+"Document the prosodic structure of this meme.
+
+archive",,MEME THIS PROSODIC-STRUCTURE WRITE,original,original,similar,,,
+Get off at the next stop.,,STOP NEXT GET-OFF,original,original,,s070,transport,transport
+"Fill out this deposit slip.
+
+bank",,DEPOSIT-SLIP THIS FILL,original,original,similar,,,
+I want water.,,WATER I WANT,original,original,,s141,daily,daily
+"Normalize the phonological reduction patterns.
+
+lab",,SOUND REDUCE PATTERN NORMAL MAKE,original,original,similar,,,
+"Is there a monthly fee?
+
+bank",,MONTHLY FEE EXIST,original,original,similar,,,
+"Do you have the minutes?
+
+office",,MINUTES YOU HAVE,original,original,similar,,,
+কোথায় ব্যথা হচ্ছে?,,HOSPITAL PAIN WHERE,Bangla,bn,,s005,হাসপাতাল,hospital
+बहुत बहुत धन्यवाद।,,THANK-YOU VERY-MUCH,Hindi,hi,,s138,दैनिक,daily
+"Does IMOH signal humility or uncertainty
+
+online",,IMOH HUMILITY OR UNCERTAINTY SHOW WHAT,original,original,similar,,,
+এখন কয়টা বাজে?,,TIME NOW WHAT,Bangla,bn,,s140,daily,daily
+"Deconstruct this politically charged narrative.
+
+office",,OFFICE,original,original,similar,,,
+मेरी माँ बीमार हैं।,,MOTHER MY SICK,Hindi,hi,,s135,दैनिक,daily
+"Prepare the operating theater.
+
+hospital",,OPERATION-ROOM PREPARE,original,original,similar,,,
+Do not share your PIN with anyone.,,YOUR PIN ANYONE SHARE NOT,original,original,,s060,bank,bank
+আপনার মা স্কুলে ফোন করেছিলেন।,,SCHOOL YOUR MOTHER PHONE,Bangla,bn,,s039,বিদ্যালয়,school
+"The lab results are back.
+
+hospital",,HOSPITAL LAB-RESULTS BACK,original,original,similar,,,
+"Please sign here for authorization.
+
+bank",,HERE SIGN AUTHORIZATION,original,original,similar,,,
+"Is the conference room booked?
+
+office",,CONFERENCE-ROOM BOOK NOT,original,original,similar,,,
+क्या समय हुआ है?,,TIME WHAT,Hindi,hi,,s140,दैनिक,daily
+"Update the client database entry.
+
+office",,OFFICE CLIENT DATABASE ENTRY UPDATE,original,original,similar,,,
+"Interpret the beeping signal as a pragmatic marker.
+
+street",,STREET,original,original,similar,,,
+"Pencils down, please.
+
+school",,PLEASE PENCIL DOWN,original,original,similar,,,
+"Verify the logical entailment of this statement.
+
+server",,SERVER VERIFY LOGICAL-ENTAILMENT STATEMENT THIS,original,original,similar,,,
+Do not eat anything before the test.,,TEST BEFORE EAT NOT,original,original,,s009,hospital,hospital
+"Resolve the ambiguous pronoun reference immediately.
+
+library",,LIBRARY AMBIGUOUS PRONOUN REFERENCE RESOLVE IMMEDIATELY,original,original,similar,,,
+আপনাকে এক সপ্তাহ বিশ্রাম নিতে হবে।,,ONE-WEEK REST YOU TAKE MUST,Bangla,bn,,s020,হাসপাতাল,hospital
+আপনার অ্যাপয়েন্টমেন্টটি আগামীকাল সকাল ১০টায়।,,TOMORROW MORNING 10 HOSPITAL APPOINTMENT YOUR,Bangla,bn,,s001,হাসপাতাল,hospital
+"I need a new password.
+
+office",,I PASSWORD NEW NEED,original,original,similar,,,
+"How did Cockney slang evolve historically
+
+dialect",,COCKNEY SLANG HISTORY HOW,original,original,similar,,,
+"Resolve the lexical ambiguity in this homonym.
+
+classroom",,CLASSROOM,original,original,similar,,,
+"The projector bulb needs to be replaced.
+
+office",,PROJECTOR BULB REPLACE NEED,original,original,similar,,,
+"Do not run in the hallway please.
+
+school",,SCHOOL HALLWAY RUN NOT PLEASE,original,original,similar,,,
+"Deposit this check please.
+
+bank",,CHECK THIS DEPOSIT PLEASE,original,original,similar,,,
+"Whose turn is it to present?
+
+office",,PRESENT TURN WHOSE,original,original,similar,,,
+"Ensure the dialogue sounds phonologically natural.
+
+studio",,STUDIO,original,original,similar,,,
+"Tickets are sold out for today.
+
+daily",,TODAY TICKET SELL-OUT,original,original,similar,,,
+"How does misclassification affect migration narratives
+
+academic",,MIGRATION STORY CLASSIFY WRONG IMPACT HOW,original,original,similar,,,
+"Tag this SMS orthography variant
+
+home",,HOME TAG,original,original,similar,,,
+"Check the heart rate monitor.
+
+hospital",,HEART-RATE-MONITOR CHECK,original,original,similar,,,
+"Analyze the numeral reduplication pattern closely.
+
+field",,NUMBER REPEAT PATTERN CLOSELY ANALYZE,original,original,similar,,,
+"Verify community consent for this data entry.
+
+archive",,THIS DATA WRITE COMMUNITY AGREE CHECK,original,original,similar,,,
+"Where is the nearest exit?
+
+airport",,NEAREST EXIT WHERE,original,original,similar,,,
+"Does this require a copay?
+
+hospital",,HOSPITAL COPAY REQUIRE WHAT,original,original,similar,,,
+"Transcribe the declaration verbatim accurately.
+
+history",,HISTORY,original,original,similar,,,
+आपकी रक्त जांच रिपोर्ट तैयार है।,,HOSPITAL YOUR BLOOD-TEST REPORT READY,Hindi,hi,,s008,अस्पताल,hospital
+"Clarify the legal disclaimer implied by this.
+
+forum",,THIS LAW DISCLAIMER EXPLAIN,original,original,similar,,,
+"The nurse will be with you.
+
+hospital",,NURSE YOU WITH,original,original,similar,,,
+"Create constraint-compliant text for sentiment model training.
+
+office",,OFFICE,original,original,similar,,,
+এটির দাম কত?,,PRICE THIS HOW-MUCH,Bangla,bn,,s096,দোকান,shop
+"Optimize the regional keywords for search.
+
+agency",,REGION KEY-WORD SEARCH IMPROVE,original,original,similar,,,
+"Can I see your identification?
+
+bank",,IDENTIFICATION YOUR SEE I CAN,original,original,similar,,,
+"The exam will cover chapters one through five.
+
+school",,CHAPTER 1-5 EXAM COVER,original,original,similar,,,
+"I need an appointment today.
+
+clinic",,TODAY CLINIC APPOINTMENT I NEED,original,original,similar,,,
+Where is the toilet?,,WASHROOM WHERE,original,original,,s129,daily,daily
+आपको यहाँ किसने भेजा?,,OFFICE YOU HERE SEND WHO,Hindi,hi,,s124,कार्यालय,office
+"Ensure system compatibility for this Sanskrit output.
+
+lab",,SANSKRIT OUTPUT THIS SYSTEM COMPATIBLE ENSURE,original,original,similar,,,
+आप किस कक्षा में हैं?,,SCHOOL CLASS YOU WHICH,Hindi,hi,,s050,स्कूल,school
+আপনার কার্ডটি ডাকযোগে পাঠানো হবে।,,YOUR CARD POST SEND,Bangla,bn,,s058,ব্যাংক,bank
+"Forward that email to me.
+
+office",,EMAIL THAT ME FORWARD,original,original,similar,,,
+"Contextualize the colonial impact on this term.
+
+museum",,MUSEUM COLONIAL IMPACT EXPLAIN,original,original,similar,,,
+"Apply the lexical normalization rules strictly.
+
+server",,SERVER,original,original,similar,,,
+"Who left the lights on?
+
+daily",,LIGHTS WHO LEFT-ON,original,original,similar,,,
+"Construct the phonological rule set.
+
+conlang",,C-O-N-L-A-N-G SOUND RULE GROUP MAKE,original,original,similar,,,
+"What historical era shaped this naming pattern
+
+history",,HISTORY TIME NAME PATTERN THIS MAKE WHAT,original,original,similar,,,
+"The bell rings in five minutes.
+
+school",,FIVE MINUTES LATER BELL RING,original,original,similar,,,
+"Let's move this to Slack.
+
+office",,OFFICE SLACK MOVE THIS,original,original,similar,,,
+"Clarify the prepositional phrase meaning here.
+
+office",,OFFICE MEANING WHAT,original,original,similar,,,
+"Please verify your identity here.
+
+bank",,HERE IDENTITY YOUR VERIFY,original,original,similar,,,
+This costs fifty rupees.,,COST 50,original,original,,s097,shop,shop
+क्या यह सीट खाली है?,,SEAT THIS EMPTY WHAT,Hindi,hi,,s076,परिवहन,transport
+"The quarterly report is due Monday.
+
+office",,MONDAY REPORT QUARTERLY DUE,original,original,similar,,,
+"Who is absent today?
+
+school",,TODAY SCHOOL ABSENT WHO,original,original,similar,,,
+"Check the patient's chart.
+
+hospital",,PATIENT CHART CHECK,original,original,similar,,,
+मैं बहरा हूँ।,,I DEAF,Hindi,hi,,s133,दैनिक,daily
+"What is the current interest rate?
+
+bank",,CURRENT INTEREST-RATE WHAT,original,original,similar,,,
+"Check the vitals again.
+
+hospital",,VITALS AGAIN CHECK,original,original,similar,,,
+खाने से पहले अपने हाथ धो लें।,,FOOD BEFORE HAND WASH,Hindi,hi,,s025,अस्पताल,hospital
+কাউকে আপনার PIN শেয়ার করবেন না।,,BANK PIN ANYONE SHARE NOT,Bangla,bn,,s060,ব্যাংক,bank
+"Map this noun class to French.
+
+school",,FRENCH NOUN-CLASS SCHOOL MAP,original,original,similar,,,
+ডাক্তার আজ এখানে নেই।,,TODAY DOCTOR HERE NOT,Bangla,bn,,s023,হাসপাতাল,hospital
+कृपया अपना नाम बताएं।,,PLEASE NAME YOUR TELL,Hindi,hi,,s013,अस्पताल,hospital
+"Format the Lorca poem translation.
+
+school",,SCHOOL,original,original,similar,,,
+"The deadline has been extended.
+
+office",,DEADLINE EXTEND,original,original,similar,,,
+"Is there a fee for this?
+
+bank",,FEE THIS EXIST QUESTION,original,original,similar,,,
+"Please respect our cultural naming traditions
+
+identity",,OUR CULTURE NAME TRADITION PLEASE RESPECT,original,original,similar,,,
+"Please sign the loan agreement.
+
+bank",,LOAN AGREEMENT SIGN,original,original,similar,,,
+"Transform the placeholder-driven text for multilingual adaptation.
+
+hub",,MULTILINGUAL ADAPTATION TEXT PLACEHOLDER TRANSFORM,original,original,similar,,,
+"Withdrawal limit exceeded.
+
+bank",,WITHDRAWAL LIMIT EXCEED NOT,original,original,similar,,,
+"The interest rate has dropped.
+
+bank",,BANK INTEREST-RATE DROP,original,original,similar,,,
+"The nurse will be here.
+
+hospital",,HOSPITAL NURSE HERE,original,original,similar,,,
+"How did IGN evolve in chat logs
+
+digital",,PAST I-G-N DIGITAL CHAT CHANGE HOW,original,original,similar,,,
+"Can you wake me up?
+
+daily",,YOU WAKE-ME-UP CAN,original,original,similar,,,
+"We are experiencing high call volumes currently.
+
+office",,NOW CALL VOLUME HIGH,original,original,similar,,,
+"Please sign the consent form.
+
+hospital",,CONSENT-FORM SIGN PLEASE,original,original,similar,,,
+"Translate this prayer into Swahili please
+
+faith",,"I cannot translate this into Swahili or any other spoken language. My function is to translate sentences into Indian Sign Language (ISL) gloss only.
+
+If you would like the concept of ""faith"" expressed in ISL gloss, I can provide that:
+
+FAITH",original,original,similar,,,
+"Did you see that new meme
+
+digital",,YOU NEW MEME DIGITAL SEE,original,original,similar,,,
+"Sign here and there, please.
+
+bank",,PLEASE SIGN HERE THERE,original,original,similar,,,
+The auto will take fifteen minutes.,,AUTO 15 MINUTE TAKE,original,original,,s077,transport,transport
+"Call the attending physician now.
+
+hospital",,NOW ATTENDING-PHYSICIAN CALL,original,original,similar,,,

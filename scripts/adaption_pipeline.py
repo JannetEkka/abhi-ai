@@ -44,14 +44,18 @@ def upload(client: Adaption, path: str) -> None:
     print(json.dumps(result, indent=2, default=str))
 
 
-def adapt(client: Adaption, dataset_id: str, similar: int, go: bool) -> None:
-    """Write gloss with the Blueprint, add similar rows, translate to Bengali and Hindi."""
+def adapt(client: Adaption, dataset_id: str, similar: int, translate: bool, completion: str, go: bool) -> None:
+    """Write gloss with the Blueprint; optionally add similar rows and translate to bn and hi."""
+    mapping: dict[str, Any] = {"prompt": "sentence"}
+    if completion:
+        mapping["completion"] = completion
     kwargs: dict[str, Any] = {
-        "column_mapping": {"prompt": "sentence", "context": ["setting"]},
+        "column_mapping": mapping,
         "brand_controls": {"length": "minimal", "blueprint": BLUEPRINT},
         "recipe_specification": {"recipes": {"reasoning_traces": False, "deduplication": True}},
-        "translate": {"languages": ["bn", "hi"], "sample_rate": 1.0},
     }
+    if translate:
+        kwargs["translate"] = {"languages": ["bn", "hi"], "sample_rate": 1.0}
     if similar:
         kwargs["expand"] = {"similar_rows": similar}
     estimate = dump(client.datasets.adapt(dataset_id, estimate=True, **kwargs))
@@ -88,6 +92,8 @@ def main() -> None:
     p_adapt = sub.add_parser("adapt")
     p_adapt.add_argument("dataset_id")
     p_adapt.add_argument("--similar", type=int, default=0)
+    p_adapt.add_argument("--translate", action="store_true")
+    p_adapt.add_argument("--completion", default="")
     p_adapt.add_argument("--go", action="store_true")
     sub.add_parser("status").add_argument("dataset_id")
     p_dl = sub.add_parser("download")
@@ -98,7 +104,7 @@ def main() -> None:
     if args.cmd == "upload":
         upload(client, args.path)
     elif args.cmd == "adapt":
-        adapt(client, args.dataset_id, args.similar, args.go)
+        adapt(client, args.dataset_id, args.similar, args.translate, args.completion, args.go)
     elif args.cmd == "status":
         status(client, args.dataset_id)
     else:
