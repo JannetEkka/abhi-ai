@@ -80,7 +80,8 @@ def main() -> None:
         if token in seen:
             continue
         seen.add(token)
-        reply = json.loads(get(BROWSE_URL.format(key=key.group(1)), {"context": context, "continuation": token}))
+        body = {"context": context, "continuation": token}
+        reply = json.loads(get(BROWSE_URL.format(key=key.group(1)), body))
         tokens.extend(videos_in(reply, found))
         print(f"{len(found)} videos", file=sys.stderr)
     out = Path(sys.argv[1])

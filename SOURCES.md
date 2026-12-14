@@ -12,3 +12,8 @@
 ## Reviewed synonym list
 
 `data/aliases.csv` maps everyday words to dictionary videos whose file name lists synonyms (for example `I_Me.mp4`, `No_Not.mp4`, `House_Home.mp4`). Each row was checked by hand. Automatic splitting of file names was tried and rejected because it gave wrong signs ("not" matched "Average Not Worthy of Praise").
+
+## ISLRTC YouTube channel
+
+- **Where:** ISLRTC's official channel, linked from its home page as "Dictionary on Youtube". `scripts/fetch_islrtc_youtube.py` reads the title and video ID of every video (12,776 on 2026-12-14) into `data/islrtc_youtube_videos.csv`. No video is downloaded.
+- **Why it's used first:** its titles list synonyms with commas ("near, nearby, close by"), it has everyday signs the Drive folder lacks ("money"), and YouTube's embedded player can slow a sign down. The demo plays each sign in YouTube's own player, so every view counts on ISLRTC's channel.

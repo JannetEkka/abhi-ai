@@ -44,7 +44,9 @@ def upload(client: Adaption, path: str) -> None:
     print(json.dumps(result, indent=2, default=str))
 
 
-def adapt(client: Adaption, dataset_id: str, similar: int, translate: bool, completion: str, go: bool) -> None:
+def adapt(
+    client: Adaption, dataset_id: str, similar: int, translate: bool, completion: str, go: bool
+) -> None:
     """Write gloss with the Blueprint; optionally add similar rows and translate to bn and hi."""
     mapping: dict[str, Any] = {"prompt": "sentence"}
     if completion:
