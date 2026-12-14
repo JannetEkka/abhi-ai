@@ -25,7 +25,8 @@ TEST_DIR = ROOT / "data" / "test"
 META_RE = re.compile(
     r"\b(dataset|datasets|utterance|annotat\w*|semantic\w*|generate|craft|infer|label\w*|"
     r"translate|gloss|prompt|corpus|token\w*|paraphras\w*|interpret\w*|acronym|sentiment|intent\w*|"
-    r"classif\w*|extract\w*|summar\w*|analy[sz]\w*|evaluat\w*|assess\w*|tone)\b",
+    r"classif\w*|extract\w*|summar\w*|analy[sz]\w*|evaluat\w*|assess\w*|tone|verbs?|nouns?|adjectives?|"
+    r"adverbs?|pronouns?|sentences?|synonyms?|antonyms?|grammar|speech|bilingual\w*|cognitive)\b",
     re.I,
 )
 

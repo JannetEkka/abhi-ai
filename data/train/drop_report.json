@@ -1,20 +1,20 @@
 {
-  "kept": 542,
-  "dropped": 805,
+  "kept": 3779,
+  "dropped": 4867,
   "dropped_by_reason": {
-    "word-without-sign": 618,
-    "not-a-sentence": 96,
-    "time-first": 39,
-    "question-last": 32,
-    "format": 10,
-    "negation-after-verb": 5,
-    "fingerspelled-a-sign": 3,
-    "no-copula-or-article": 1,
-    "duplicate": 1
+    "word-without-sign": 2024,
+    "duplicate": 1969,
+    "not-a-sentence": 376,
+    "question-last": 206,
+    "time-first": 127,
+    "format": 106,
+    "negation-after-verb": 26,
+    "no-copula-or-article": 24,
+    "fingerspelled-a-sign": 9
   },
   "kept_by_language": {
-    "original": 375,
-    "hi": 84,
-    "bn": 83
+    "bn": 1137,
+    "original": 1541,
+    "hi": 1101
   }
 }
