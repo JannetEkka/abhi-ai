@@ -29,6 +29,7 @@ textarea:focus-visible,button:focus-visible{outline:3px solid var(--lit);outline
 .go{min-height:52px;padding:0 22px;border-radius:12px;border:0;background:var(--lit);color:var(--litInk);font-weight:700;font-size:19px;cursor:pointer}
 .go[disabled]{opacity:.6}
 .examples{display:flex;gap:6px;overflow-x:auto;padding-bottom:2px}
+.pick{min-height:44px;width:100%;background:#000;color:var(--ink);border:2px solid var(--line);border-radius:10px;padding:6px 8px;font:inherit;font-size:16px}
 .examples button{flex:0 0 auto;min-height:40px;border-radius:10px;border:1px solid var(--line);background:#000;padding:4px 10px;font-size:15px;cursor:pointer;color:var(--muted)}
 .stage{position:relative;background:#111;border-radius:18px;overflow:hidden;display:grid;grid-template-rows:1fr auto;min-height:38vh}
 .screen{position:relative;display:grid;place-items:center;min-height:240px}
@@ -68,7 +69,8 @@ textarea:focus-visible,button:focus-visible{outline:3px solid var(--lit);outline
   h1{font-size:20px}.chip{min-height:40px;padding:6px 12px;font-size:15px}
   .input{padding:8px}.input label{display:none}
   textarea{min-height:44px;font-size:19px;padding:6px 10px}
-  .go{min-height:46px}.examples button{min-height:36px}
+  .go{min-height:46px}.pick{min-height:44px;width:100%;background:#000;color:var(--ink);border:2px solid var(--line);border-radius:10px;padding:6px 8px;font:inherit;font-size:16px}
+.examples button{min-height:36px}
   .now{font-size:40px}.word{min-height:50px;font-size:18px}.ctrl button{min-height:48px}
 }
 @media (prefers-reduced-motion:reduce){.input{transition:none}}
@@ -89,6 +91,8 @@ textarea:focus-visible,button:focus-visible{outline:3px solid var(--lit);outline
     <textarea id="text" lang="bn" placeholder="আপনার চেক-আপ বৃহস্পতিবার বিকেল ৪টায়।"></textarea>
     <div class="row"><button class="go" id="go">Show signs</button><span class="status" id="status" role="status"></span></div>
     <div class="examples" id="examples" aria-label="Example sentences"></div>
+    <label class="note" for="all">Or pick any of the test sentences:</label>
+    <select id="all" class="pick" aria-label="All test sentences"><option value="">All test sentences…</option></select>
   </section>
 
   <section class="stage" aria-label="Sign player">
@@ -120,7 +124,7 @@ textarea:focus-visible,button:focus-visible{outline:3px solid var(--lit);outline
 <script>
 {
 const $ = id => document.getElementById(id);
-const state = { tokens: [], i: -1, rate: 1, playing: false, timer: 0, player: null, ready: false };
+const state = { tokens: [], i: -1, rate: 1, playing: false, timer: 0, player: null, ready: false, cache: {} };
 const STATUS_LABEL = { sign: "sign", number: "number", fingerspell: "spell", unsignable: "no sign" };
 
 function esc(s){ return String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c])); }
@@ -194,11 +198,19 @@ async function translate(){
   if (!text) { $("text").focus(); return; }
   $("go").disabled = true; $("status").textContent = "Writing the signs… (about 10 seconds)";
   pause();
+  const compare = $("cmp").getAttribute("aria-pressed") === "true";
   try {
-    const res = await fetch("/api/translate", { method: "POST", headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ text, compare: $("cmp").getAttribute("aria-pressed") === "true" }) });
-    if (!res.ok) throw new Error(res.status === 422 ? "Please type a shorter sentence." : "The server is busy. Try again.");
-    const data = await res.json();
+    let data = state.cache[text] ? Object.assign({}, state.cache[text]) : null;
+    if (!data) {
+      let res;
+      try {
+        res = await fetch("api/translate", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ text, compare }) });
+      } catch { res = null; }
+      if (!res || [404, 405, 501].includes(res.status)) throw new Error("This online demo has the test sentences ready: pick one above. To type your own, run Abhi AI on a laptop (see the README).");
+      if (!res.ok) throw new Error(res.status === 422 ? "Please type a shorter sentence." : "The server is busy. Try again.");
+      data = await res.json();
+    }
+    if (!compare) data.base = null;
     state.tokens = data.tokens; state.i = -1; renderWords(); renderBase(data.base);
     const missing = data.tokens.filter(t => t.status === "unsignable").length;
     $("status").textContent = data.tokens.length ? `${data.tokens.length} signs${missing ? `, ${missing} without a sign` : ""}` : "No signs came back. Try a simpler sentence.";
@@ -222,10 +234,15 @@ for (const id of ["face", "cmp"]) $(id).addEventListener("click", e => {
   if (id === "face") $("app").classList.toggle("facing", on);
 });
 
-fetch("/api/examples").then(r => r.json()).then(list => {
-  $("examples").innerHTML = list.map(s => `<button>${esc(s)}</button>`).join("");
-  $("examples").addEventListener("click", e => { const b = e.target.closest("button"); if (b) { $("text").value = b.textContent; setLang(b.textContent); translate(); } });
-}).catch(() => {});
+function choose(text){ $("text").value = text; setLang(text); translate(); }
+$("examples").addEventListener("click", e => { const b = e.target.closest("button"); if (b) choose(b.textContent); });
+$("all").addEventListener("change", e => { if (e.target.value) choose(e.target.value); });
+fetch("static/cache.json").then(r => r.ok ? r.json() : {}).catch(() => ({})).then(cache => {
+  state.cache = cache;
+  const list = Object.keys(cache);
+  $("examples").innerHTML = list.slice(0, 10).map(s => `<button>${esc(s)}</button>`).join("");
+  $("all").insertAdjacentHTML("beforeend", list.map(s => `<option>${esc(s)}</option>`).join(""));
+});
 
 window.onYouTubeIframeAPIReady = () => {
   state.player = new YT.Player("yt", { playerVars: { controls: 0, rel: 0, modestbranding: 1, playsinline: 1, mute: 1 },
