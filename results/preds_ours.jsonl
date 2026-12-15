@@ -1,1 +1,9 @@
 {"id": "islvt001", "set": "islvt", "sentence": "hello how are you", "system": "ours", "raw": " YOU HOW ", "gloss": "YOU HOW", "seconds": 1.73}
+{"id": "islvt002", "set": "islvt", "sentence": "welcome home", "system": "ours", "raw": " HOME YOU COME ", "gloss": "HOME YOU COME", "seconds": 2.14}
+{"id": "islvt003", "set": "islvt", "sentence": "familly is big", "system": "ours", "raw": " FAMILY BIG ", "gloss": "FAMILY BIG", "seconds": 1.19}
+{"id": "islvt004", "set": "islvt", "sentence": "mother cooks food", "system": "ours", "raw": " FOOD MOTHER COOK ", "gloss": "FOOD MOTHER COOK", "seconds": 1.57}
+{"id": "islvt005", "set": "islvt", "sentence": "Boy is short", "system": "ours", "raw": " BOY SHORT ", "gloss": "BOY SHORT", "seconds": 1.11}
+{"id": "islvt006", "set": "islvt", "sentence": "girl is hungry", "system": "ours", "raw": " GIRL HUNGRY ", "gloss": "GIRL HUNGRY", "seconds": 1.63}
+{"id": "islvt007", "set": "islvt", "sentence": "Marriage is today", "system": "ours", "raw": " TODAY MARRIAGE ", "gloss": "TODAY MARRIAGE", "seconds": 1.42}
+{"id": "islvt008", "set": "islvt", "sentence": "aunty is watring plants", "system": "ours", "raw": " PLANT WATER ", "gloss": "PLANT WATER", "seconds": 1.25}
+{"id": "islvt009", "set": "islvt", "sentence": "uncle gets fruits", "system": "ours", "raw": " UNCLE FRUIT GET ", "gloss": "UNCLE FRUIT GET", "seconds": 1.99}

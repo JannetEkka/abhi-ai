@@ -60,7 +60,7 @@ def summarise(records: list[dict[str, Any]], refs: dict[str, str]) -> dict[str, 
     }
     paired = [(r["gloss"], refs[r["id"]]) for r in records if r["id"] in refs]
     if paired:
-        hyps, gold = zip(*((h.upper(), g.upper()) for h, g in paired))
+        hyps, gold = zip(*((h.upper(), g.upper()) for h, g in paired), strict=True)
         summary["chrF_vs_human"] = round(CHRF().corpus_score(list(hyps), [list(gold)]).score, 1)
     return summary
 
