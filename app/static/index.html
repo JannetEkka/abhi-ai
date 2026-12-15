@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Abhi AI: text to Indian Sign Language</title>
+<meta name="description" content="Type a sentence in Bengali, Hindi or English. Abhi AI writes it in Indian Sign Language order and plays the official ISLRTC sign for each word.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Hind+Siliguri:wght@500;700&family=Noto+Sans+Devanagari:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#000;--panel:#141414;--ink:#fff;--muted:#c9c9c9;--lit:#ffd400;--litInk:#000;--bad:#ff8a8a;--badBg:#3a1010;--line:#3a3a3a;--btn:#262626}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.4 "Atkinson Hyperlegible","Hind Siliguri","Noto Sans Devanagari",system-ui,sans-serif;overflow-x:hidden}
+button,textarea{font:inherit;color:inherit}
+.app{min-height:100%;display:grid;grid-template-rows:auto auto 1fr auto auto;gap:10px;padding:max(10px,env(safe-area-inset-top)) max(12px,env(safe-area-inset-right)) max(12px,env(safe-area-inset-bottom)) max(12px,env(safe-area-inset-left));max-width:1400px;margin:0 auto}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+h1{font-size:24px;margin:0;letter-spacing:-.01em}
+h1 span{color:var(--lit)}
+.toggles{display:flex;gap:8px;flex-wrap:wrap}
+.chip{min-height:44px;padding:8px 14px;border-radius:999px;border:2px solid var(--line);background:var(--btn);cursor:pointer;font-size:16px}
+.chip[aria-pressed=true]{border-color:var(--lit);color:var(--lit)}
+.input{background:var(--panel);border:2px solid var(--line);border-radius:16px;padding:10px;display:grid;gap:8px;transition:transform .3s}
+.app.facing .input{transform:rotate(180deg)}
+.input label{font-size:15px;color:var(--muted)}
+textarea{width:100%;min-height:64px;max-height:30vh;resize:vertical;background:#000;border:2px solid var(--line);border-radius:12px;padding:10px 12px;font-size:22px;line-height:1.35}
+textarea:focus-visible,button:focus-visible{outline:3px solid var(--lit);outline-offset:2px}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.go{min-height:52px;padding:0 22px;border-radius:12px;border:0;background:var(--lit);color:var(--litInk);font-weight:700;font-size:19px;cursor:pointer}
+.go[disabled]{opacity:.6}
+.examples{display:flex;gap:6px;overflow-x:auto;padding-bottom:2px}
+.examples button{flex:0 0 auto;min-height:40px;border-radius:10px;border:1px solid var(--line);background:#000;padding:4px 10px;font-size:15px;cursor:pointer;color:var(--muted)}
+.stage{position:relative;background:#111;border-radius:18px;overflow:hidden;display:grid;grid-template-rows:1fr auto;min-height:44vh}
+.screen{position:relative;display:grid;place-items:center;min-height:240px}
+.screen iframe,#yt{position:absolute;inset:0;width:100%;height:100%;border:0}
+.card-msg{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:16px;font-size:clamp(28px,6vw,64px);font-weight:700}
+.card-msg.bad{background:var(--badBg);color:var(--bad)}
+.card-msg small{display:block;font-size:18px;font-weight:400;color:var(--muted);margin-top:8px}
+.now{font-size:clamp(34px,7vw,72px);font-weight:700;text-align:center;color:var(--lit);padding:6px 10px 4px;min-height:1.3em;letter-spacing:.01em}
+.credit{position:absolute;left:10px;top:8px;font-size:13px;color:var(--muted);z-index:2;background:#000a;padding:2px 8px;border-radius:6px}
+.words{display:flex;gap:8px;overflow-x:auto;padding:2px 2px 6px;scroll-snap-type:x proximity}
+.word{flex:0 0 auto;scroll-snap-align:start;min-height:56px;min-width:64px;padding:6px 12px;border-radius:12px;border:2px solid var(--line);background:var(--panel);font-size:20px;font-weight:700;cursor:pointer;text-align:center}
+.word small{display:block;font-size:12px;font-weight:400;color:var(--muted)}
+.word.on{background:var(--lit);color:var(--litInk);border-color:var(--lit)}.word.on small{color:#333}
+.word.unsignable{border-color:var(--bad);color:var(--bad);background:var(--badBg)}
+.word.unsignable.on{outline:3px solid var(--lit)}
+.ctrl{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.ctrl button{min-height:56px;border-radius:12px;border:0;background:var(--btn);font-size:19px;font-weight:700;cursor:pointer}
+.ctrl button.main{background:var(--lit);color:var(--litInk)}
+.ctrl button[aria-pressed=true]{outline:3px solid var(--lit)}
+.compare{background:var(--panel);border:2px solid var(--line);border-radius:14px;padding:10px 12px;font-size:17px}
+.compare h2{font-size:16px;margin:0 0 6px;color:var(--muted);font-weight:400}
+.gl{display:flex;flex-wrap:wrap;gap:6px}
+.gl span{padding:2px 8px;border-radius:8px;background:#000;border:1px solid var(--line)}
+.gl span.unsignable{color:var(--bad);border-color:var(--bad)}
+.note{font-size:14px;color:var(--muted)}
+.status{font-size:15px;color:var(--muted);min-height:1.2em}
+[hidden]{display:none!important}
+@media (orientation:landscape) and (min-width:760px){
+  .app{grid-template-columns:minmax(0,1.5fr) minmax(320px,1fr);grid-template-rows:auto 1fr auto auto;height:100%}
+  header{grid-column:1/-1}
+  .stage{grid-column:1;grid-row:2/5;min-height:0}
+  .input,.side{grid-column:2}
+  .input{grid-row:2;align-self:start}
+  .side{grid-row:3/5;display:grid;gap:10px;align-content:start}
+}
+@media (prefers-reduced-motion:reduce){.input{transition:none}}
+</style>
+</head>
+<body>
+<div class="app" id="app">
+  <header>
+    <h1>Abhi <span>AI</span></h1>
+    <div class="toggles">
+      <button class="chip" id="face" aria-pressed="false" title="Turn the typing box to face the person across the desk">Face to face</button>
+      <button class="chip" id="cmp" aria-pressed="false">Compare with plain model</button>
+    </div>
+  </header>
+
+  <section class="input" aria-label="Type a sentence">
+    <label for="text">Type in Bengali, Hindi or English</label>
+    <textarea id="text" lang="bn" placeholder="আপনার চেক-আপ বৃহস্পতিবার বিকেল ৪টায়।"></textarea>
+    <div class="row"><button class="go" id="go">Show signs</button><span class="status" id="status" role="status"></span></div>
+    <div class="examples" id="examples" aria-label="Example sentences"></div>
+  </section>
+
+  <main class="stage" aria-label="Sign player">
+    <div class="screen" id="screen">
+      <span class="credit">Signs: ISLRTC Indian Sign Language Dictionary, Govt. of India</span>
+      <div id="yt"></div>
+      <iframe id="drive" title="Sign video" hidden allow="autoplay"></iframe>
+      <div class="card-msg" id="msg">Type a sentence, then press Show signs</div>
+    </div>
+    <div class="now" id="now" aria-live="polite"></div>
+  </main>
+
+  <div class="side">
+    <div class="words" id="words" aria-label="Signs in order; tap one to see it again"></div>
+    <div class="ctrl">
+      <button id="replay">↺ Replay</button>
+      <button id="slow" aria-pressed="false">½ Slow</button>
+      <button id="play" class="main">▶ Play</button>
+    </div>
+    <section class="compare" id="compareBox" hidden>
+      <h2>Plain Gemma 3 4B with the same rules</h2>
+      <div class="gl" id="baseGloss"></div>
+      <p class="note" id="baseNote"></p>
+    </section>
+    <p class="note">Red words have no ISLRTC sign, so Abhi AI shows them in red instead of making one up. Names are spelled letter by letter.</p>
+  </div>
+</div>
+
+<script>
+{
+const $ = id => document.getElementById(id);
+const state = { tokens: [], i: -1, rate: 1, playing: false, timer: 0, player: null, ready: false };
+const STATUS_LABEL = { sign: "sign", number: "number", fingerspell: "spell", unsignable: "no sign" };
+
+function esc(s){ return String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c])); }
+
+function setLang(text){
+  const t = $("text");
+  t.lang = /[ঀ-৿]/.test(text) ? "bn" : /[ऀ-ॿ]/.test(text) ? "hi" : "en";
+}
+
+function renderWords(){
+  $("words").innerHTML = state.tokens.map((t, k) =>
+    `<button class="word ${t.status}${k === state.i ? " on" : ""}" data-k="${k}">${esc(t.text)}<small>${STATUS_LABEL[t.status]}</small></button>`).join("");
+  const on = $("words").querySelector(".on");
+  if (on) on.scrollIntoView({ block: "nearest", inline: "center", behavior: "smooth" });
+}
+
+function showMsg(html, bad){
+  const m = $("msg"); m.hidden = false; m.className = "card-msg" + (bad ? " bad" : ""); m.innerHTML = html;
+  $("drive").hidden = true; if (state.player && state.ready) state.player.stopVideo();
+}
+
+function next(){ clearTimeout(state.timer); if (state.playing) playAt(state.i + 1); }
+
+function playAt(k){
+  clearTimeout(state.timer);
+  if (k >= state.tokens.length){ state.playing = false; $("play").textContent = "▶ Play"; state.i = -1; renderWords(); $("now").textContent = ""; showMsg("Done. Tap a word to see it again."); return; }
+  state.i = k; renderWords();
+  const t = state.tokens[k];
+  $("now").textContent = t.text;
+  const slow = state.rate < 1 ? 2 : 1;
+  if (t.status === "unsignable"){
+    showMsg(`${esc(t.text)}<small>No ISLRTC sign for this word</small>`, true);
+    state.timer = setTimeout(next, 1800 * slow);
+  } else if (t.status === "fingerspell" || (t.status === "number" && !t.video_id)){
+    const letters = t.status === "fingerspell" ? t.text.split("-") : t.text.split("");
+    let j = 0;
+    const step = () => {
+      if (j >= letters.length){ state.timer = setTimeout(next, 300); return; }
+      showMsg(`${esc(letters[j])}<small>${t.status === "fingerspell" ? "Spell with fingers" : "Number"}: ${esc(letters.join(""))}</small>`);
+      j++; state.timer = setTimeout(step, 900 * slow);
+    };
+    step();
+  } else if (t.source === "youtube" && state.ready){
+    $("msg").hidden = true; $("drive").hidden = true;
+    state.player.loadVideoById({ videoId: t.video_id });
+    state.player.setPlaybackRate(state.rate);
+  } else if (t.video_id){
+    $("msg").hidden = true; $("drive").hidden = false;
+    $("drive").src = `https://drive.google.com/file/d/${encodeURIComponent(t.video_id)}/preview`;
+    state.timer = setTimeout(next, 6000 * slow);
+  } else {
+    showMsg(esc(t.text)); state.timer = setTimeout(next, 1500);
+  }
+}
+
+function play(from){ state.playing = true; $("play").textContent = "❚❚ Pause"; playAt(from); }
+function pause(){ state.playing = false; clearTimeout(state.timer); $("play").textContent = "▶ Play"; if (state.player && state.ready) state.player.pauseVideo(); }
+
+function renderBase(base){
+  $("compareBox").hidden = !base;
+  if (!base) return;
+  $("baseGloss").innerHTML = base.tokens.length
+    ? base.tokens.map(t => `<span class="${t.status}">${esc(t.text)}</span>`).join("")
+    : `<span class="unsignable">${esc(base.gloss || "(no answer)")}</span>`;
+  const bad = base.tokens.filter(t => t.status === "unsignable").length;
+  $("baseNote").textContent = `${bad} of ${base.tokens.length} words have no sign · ${base.breaks.length} ISL rule${base.breaks.length === 1 ? "" : "s"} broken`;
+}
+
+async function translate(){
+  const text = $("text").value.trim();
+  if (!text) { $("text").focus(); return; }
+  $("go").disabled = true; $("status").textContent = "Writing the signs… (about 10 seconds)";
+  pause();
+  try {
+    const res = await fetch("/api/translate", { method: "POST", headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ text, compare: $("cmp").getAttribute("aria-pressed") === "true" }) });
+    if (!res.ok) throw new Error(res.status === 422 ? "Please type a shorter sentence." : "The server is busy. Try again.");
+    const data = await res.json();
+    state.tokens = data.tokens; state.i = -1; renderWords(); renderBase(data.base);
+    const missing = data.tokens.filter(t => t.status === "unsignable").length;
+    $("status").textContent = data.tokens.length ? `${data.tokens.length} signs${missing ? `, ${missing} without a sign` : ""}` : "No signs came back. Try a simpler sentence.";
+    if (data.tokens.length) play(0);
+  } catch (e) { $("status").textContent = e.message; }
+  finally { $("go").disabled = false; }
+}
+
+$("go").addEventListener("click", translate);
+$("text").addEventListener("input", e => setLang(e.target.value));
+$("text").addEventListener("keydown", e => { if (e.key === "Enter" && !e.shiftKey){ e.preventDefault(); translate(); } });
+$("play").addEventListener("click", () => { if (!state.tokens.length) return; state.playing ? pause() : play(state.i >= 0 ? state.i : 0); });
+$("replay").addEventListener("click", () => { if (state.tokens.length) play(0); });
+$("slow").addEventListener("click", e => {
+  state.rate = state.rate < 1 ? 1 : 0.5; e.currentTarget.setAttribute("aria-pressed", String(state.rate < 1));
+  if (state.player && state.ready) state.player.setPlaybackRate(state.rate);
+});
+$("words").addEventListener("click", e => { const b = e.target.closest(".word"); if (b) { state.playing = false; $("play").textContent = "▶ Play"; playAt(Number(b.dataset.k)); } });
+for (const id of ["face", "cmp"]) $(id).addEventListener("click", e => {
+  const on = e.currentTarget.getAttribute("aria-pressed") !== "true"; e.currentTarget.setAttribute("aria-pressed", String(on));
+  if (id === "face") $("app").classList.toggle("facing", on);
+});
+
+fetch("/api/examples").then(r => r.json()).then(list => {
+  $("examples").innerHTML = list.map(s => `<button>${esc(s)}</button>`).join("");
+  $("examples").addEventListener("click", e => { const b = e.target.closest("button"); if (b) { $("text").value = b.textContent; setLang(b.textContent); translate(); } });
+}).catch(() => {});
+
+window.onYouTubeIframeAPIReady = () => {
+  state.player = new YT.Player("yt", { playerVars: { controls: 0, rel: 0, modestbranding: 1, playsinline: 1, mute: 1 },
+    events: { onReady: () => { state.ready = true; },
+              onStateChange: ev => { if (ev.data === YT.PlayerState.ENDED) next(); } } });
+};
+const s = document.createElement("script"); s.src = "https://www.youtube.com/iframe_api"; document.head.appendChild(s);
+}
+</script>
+</body>
+</html>
