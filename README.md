@@ -120,11 +120,22 @@ Some common English words have **no** ISLRTC sign: NEED, TELL, BRING, SUBMIT, FI
   from peft import PeftModel
   from transformers import AutoTokenizer
   from abhi.textmodel import load_text_model
+
   tok = AutoTokenizer.from_pretrained("PlaneJane1996/abhi-ai-isl-gloss-gemma3-4b")
-  model = PeftModel.from_pretrained(load_text_model("unsloth/gemma-3-4b-pt"), "PlaneJane1996/abhi-ai-isl-gloss-gemma3-4b")
-  enc = tok.apply_chat_template([{"role": "user", "content": "আপনার টাকা তিন দিনের মধ্যে আসবে।"}],
-                                add_generation_prompt=True, return_tensors="pt", return_dict=True)
-  print(tok.decode(model.generate(**enc, max_new_tokens=32)[0][enc["input_ids"].shape[1]:], skip_special_tokens=True))
+  model = PeftModel.from_pretrained(
+      load_text_model("unsloth/gemma-3-4b-pt"), "PlaneJane1996/abhi-ai-isl-gloss-gemma3-4b"
+  )
+  enc = tok.apply_chat_template(
+      [{"role": "user", "content": "আপনার টাকা তিন দিনের মধ্যে আসবে।"}],
+      add_generation_prompt=True,
+      return_tensors="pt",
+      return_dict=True,
+  )
+  print(
+      tok.decode(
+          model.generate(**enc, max_new_tokens=32)[0][enc["input_ids"].shape[1] :], skip_special_tokens=True
+      )
+  )
   # 3 DAY MONEY YOUR COME
   ```
   `load_text_model` builds the text-only Gemma 3 4B that the adapter was trained on from the public image+text checkpoint. `unsloth/gemma-3-4b-pt` is an ungated copy of Google's weights. Both are under the [Gemma terms](https://ai.google.dev/gemma/terms).

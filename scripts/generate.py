@@ -63,6 +63,8 @@ def main() -> None:
         from peft import PeftModel
 
         model = PeftModel.from_pretrained(model, args.adapter)
+    device = "cuda" if torch.cuda.is_available() else "cpu"
+    model = model.to(device)
     model.eval()
     rows = test_rows()[: args.limit or None]
     with open(args.out, "w", encoding="utf-8") as out:
@@ -73,6 +75,7 @@ def main() -> None:
             enc = tokenizer.apply_chat_template(
                 messages, add_generation_prompt=True, return_tensors="pt", return_dict=True
             )
+            enc = {key: value.to(device) for key, value in enc.items()}
             start = time.time()
             with torch.no_grad():
                 generated = model.generate(**enc, max_new_tokens=32, do_sample=False)

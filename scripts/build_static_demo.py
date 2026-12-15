@@ -1,6 +1,7 @@
-"""Build app/static/cache.json: every test sentence with Abhi AI's and the base model's
-answers, checked by the same code the live server uses. The static demo reads it,
-so it works on free static hosting with no model server.
+"""Build app/static/cache.json with every test sentence's answers, for the static demo.
+
+Each entry holds Abhi AI's and the base model's answers, checked by the same code the
+live server uses, so the demo works on free static hosting with no model server.
 
 Usage: python scripts/build_static_demo.py
 """
