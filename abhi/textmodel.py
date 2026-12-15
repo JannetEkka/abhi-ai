@@ -60,4 +60,6 @@ def load_text_model(repo_or_dir: str) -> Any:
     if missing or unexpected:
         raise RuntimeError(f"weights did not match: missing={missing[:5]} unexpected={unexpected[:5]}")
     model.tie_weights()
-    return model.to(torch.bfloat16).eval()
+    model.to(dtype=torch.bfloat16)  # type: ignore[arg-type]
+    model.eval()
+    return model
