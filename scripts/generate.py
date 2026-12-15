@@ -25,6 +25,7 @@ import torch
 from transformers import AutoModelForCausalLM, AutoTokenizer
 
 from abhi.extract import extract_gloss
+from abhi.textmodel import load_text_model
 
 ROOT = Path(__file__).resolve().parent.parent
 TEST_FILES = [ROOT / "data" / "test" / "islvt.csv", ROOT / "data" / "test" / "abhi_heldout.csv"]
@@ -54,7 +55,10 @@ def main() -> None:
     parser.add_argument("--limit", type=int, default=0)
     args = parser.parse_args()
     tokenizer = AutoTokenizer.from_pretrained(args.tokenizer or args.adapter or args.base)
-    model: Any = AutoModelForCausalLM.from_pretrained(args.base, dtype=torch.bfloat16)
+    if args.system == "instruct":
+        model: Any = AutoModelForCausalLM.from_pretrained(args.base, dtype=torch.bfloat16)
+    else:
+        model = load_text_model(args.base)
     if args.system == "ours":
         from peft import PeftModel
 

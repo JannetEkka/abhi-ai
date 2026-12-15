@@ -28,7 +28,7 @@ ROOT = Path(__file__).resolve().parent
 EXAMPLES = ROOT / "examples.json"
 BLUEPRINT = (ROOT.parent / "data" / "blueprint.md").read_text(encoding="utf-8")
 BASE_MODEL = os.environ.get("ABHI_BASE_MODEL", "unsloth/gemma-3-4b-pt")
-ADAPTER = os.environ.get("ABHI_ADAPTER", "")
+ADAPTER = os.environ.get("ABHI_ADAPTER", "PlaneJane1996/abhi-ai-isl-gloss-gemma3-4b")
 
 app = FastAPI(title="Abhi AI")
 app.add_middleware(GZipMiddleware, minimum_size=500)
@@ -74,13 +74,13 @@ def examples() -> dict[str, dict[str, str]]:
 @lru_cache(maxsize=1)
 def model_and_tokenizer() -> tuple[Any, Any]:
     """Load Gemma 3 4B with the Abhi AI adapter once, on first use."""
-    import torch
     from peft import PeftModel
-    from transformers import AutoModelForCausalLM, AutoTokenizer
+    from transformers import AutoTokenizer
+
+    from abhi.textmodel import load_text_model
 
     tokenizer = AutoTokenizer.from_pretrained(ADAPTER)
-    model = AutoModelForCausalLM.from_pretrained(BASE_MODEL, dtype=torch.bfloat16)
-    model = PeftModel.from_pretrained(model, ADAPTER)
+    model = PeftModel.from_pretrained(load_text_model(BASE_MODEL), ADAPTER)
     model.eval()
     return model, tokenizer
 

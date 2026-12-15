@@ -1,4 +1,8 @@
 {
+ "আপনার টাকা তিন দিনের মধ্যে আসবে।": {
+  "ours": "3 DAY MONEY YOUR COME",
+  "base": "Your money will come in three days."
+ },
  "আপনার চেক-আপ বৃহস্পতিবার বিকেল ৪টায়।": {
   "ours": "THURSDAY AFTERNOON 4 CHECK-UP YOUR",
   "base": "THURSDAY AFTERNOON 4 CHECK-UP YOUR"
@@ -18,10 +22,6 @@
  "तुम कल क्यों नहीं आए?": {
   "ours": "TOMORROW YOU COME NOT WHY",
   "base": "TOMORROW MORNING 10 APPOINTMENT YOUR"
- },
- "আপনার টাকা তিন দিনের মধ্যে আসবে।": {
-  "ours": "3 DAY MONEY YOUR COME",
-  "base": "Your money will come in three days."
  },
  "We will call you tomorrow evening.": {
   "ours": "TOMORROW EVENING YOU CALL",
