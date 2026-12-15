@@ -1,0 +1,158 @@
+{
+  "base": {
+    "abhi_heldout:bn": {
+      "sentences": 30,
+      "signable_rate": 0.057,
+      "fully_signable": 0.033,
+      "breaks_per_sentence": 4.367,
+      "valid_gloss": 0.1,
+      "all_rules_and_signs_ok": 0.033
+    },
+    "abhi_heldout:cheat": {
+      "sentences": 4,
+      "signable_rate": 0.0,
+      "fully_signable": 0.0,
+      "breaks_per_sentence": 6.5,
+      "valid_gloss": 0.0,
+      "all_rules_and_signs_ok": 0.0
+    },
+    "abhi_heldout:en": {
+      "sentences": 30,
+      "signable_rate": 0.165,
+      "fully_signable": 0.133,
+      "breaks_per_sentence": 4.433,
+      "valid_gloss": 0.233,
+      "all_rules_and_signs_ok": 0.133
+    },
+    "abhi_heldout:hi": {
+      "sentences": 30,
+      "signable_rate": 0.095,
+      "fully_signable": 0.133,
+      "breaks_per_sentence": 4.767,
+      "valid_gloss": 0.133,
+      "all_rules_and_signs_ok": 0.133
+    },
+    "all": {
+      "sentences": 168,
+      "signable_rate": 0.07,
+      "fully_signable": 0.06,
+      "breaks_per_sentence": 4.321,
+      "valid_gloss": 0.089,
+      "all_rules_and_signs_ok": 0.06,
+      "chrF_vs_human": 50.1
+    },
+    "islvt:en": {
+      "sentences": 78,
+      "signable_rate": 0.015,
+      "fully_signable": 0.013,
+      "breaks_per_sentence": 4.09,
+      "valid_gloss": 0.013,
+      "all_rules_and_signs_ok": 0.013,
+      "chrF_vs_human": 50.1
+    }
+  },
+  "instruct": {
+    "abhi_heldout:bn": {
+      "sentences": 30,
+      "signable_rate": 0.712,
+      "fully_signable": 0.2,
+      "breaks_per_sentence": 0.167,
+      "valid_gloss": 1.0,
+      "all_rules_and_signs_ok": 0.1
+    },
+    "abhi_heldout:cheat": {
+      "sentences": 4,
+      "signable_rate": 0.818,
+      "fully_signable": 0.75,
+      "breaks_per_sentence": 0.25,
+      "valid_gloss": 1.0,
+      "all_rules_and_signs_ok": 0.5
+    },
+    "abhi_heldout:en": {
+      "sentences": 30,
+      "signable_rate": 0.809,
+      "fully_signable": 0.4,
+      "breaks_per_sentence": 0.333,
+      "valid_gloss": 0.967,
+      "all_rules_and_signs_ok": 0.267
+    },
+    "abhi_heldout:hi": {
+      "sentences": 30,
+      "signable_rate": 0.682,
+      "fully_signable": 0.233,
+      "breaks_per_sentence": 0.333,
+      "valid_gloss": 0.967,
+      "all_rules_and_signs_ok": 0.167
+    },
+    "all": {
+      "sentences": 168,
+      "signable_rate": 0.725,
+      "fully_signable": 0.327,
+      "breaks_per_sentence": 0.179,
+      "valid_gloss": 0.988,
+      "all_rules_and_signs_ok": 0.268,
+      "chrF_vs_human": 57.7
+    },
+    "islvt:en": {
+      "sentences": 78,
+      "signable_rate": 0.708,
+      "fully_signable": 0.385,
+      "breaks_per_sentence": 0.064,
+      "valid_gloss": 1.0,
+      "all_rules_and_signs_ok": 0.372,
+      "chrF_vs_human": 57.7
+    }
+  },
+  "ours": {
+    "abhi_heldout:bn": {
+      "sentences": 30,
+      "signable_rate": 0.927,
+      "fully_signable": 0.733,
+      "breaks_per_sentence": 0.1,
+      "valid_gloss": 0.967,
+      "all_rules_and_signs_ok": 0.7
+    },
+    "abhi_heldout:cheat": {
+      "sentences": 4,
+      "signable_rate": 0.917,
+      "fully_signable": 0.75,
+      "breaks_per_sentence": 0.25,
+      "valid_gloss": 1.0,
+      "all_rules_and_signs_ok": 0.5
+    },
+    "abhi_heldout:en": {
+      "sentences": 30,
+      "signable_rate": 0.949,
+      "fully_signable": 0.8,
+      "breaks_per_sentence": 0.067,
+      "valid_gloss": 1.0,
+      "all_rules_and_signs_ok": 0.733
+    },
+    "abhi_heldout:hi": {
+      "sentences": 30,
+      "signable_rate": 0.95,
+      "fully_signable": 0.8,
+      "breaks_per_sentence": 0.1,
+      "valid_gloss": 1.0,
+      "all_rules_and_signs_ok": 0.733
+    },
+    "all": {
+      "sentences": 168,
+      "signable_rate": 0.907,
+      "fully_signable": 0.72,
+      "breaks_per_sentence": 0.065,
+      "valid_gloss": 0.994,
+      "all_rules_and_signs_ok": 0.679,
+      "chrF_vs_human": 53.9
+    },
+    "islvt:en": {
+      "sentences": 78,
+      "signable_rate": 0.849,
+      "fully_signable": 0.654,
+      "breaks_per_sentence": 0.038,
+      "valid_gloss": 1.0,
+      "all_rules_and_signs_ok": 0.628,
+      "chrF_vs_human": 53.9
+    }
+  }
+}
