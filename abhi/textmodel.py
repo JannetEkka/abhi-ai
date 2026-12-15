@@ -53,13 +53,13 @@ def load_text_model(repo_or_dir: str) -> Any:
     config_data = json.loads((folder / "config.json").read_text(encoding="utf-8"))
     text_config = Gemma3TextConfig(**config_data.get("text_config", config_data))
     with torch.device("meta"):
-        model = Gemma3ForCausalLM(text_config)
+        model: Any = Gemma3ForCausalLM(text_config)
     state = text_state_dict(folder)
     missing, unexpected = model.load_state_dict(state, strict=False, assign=True)
     missing = [key for key in missing if key != "lm_head.weight"]
     if missing or unexpected:
         raise RuntimeError(f"weights did not match: missing={missing[:5]} unexpected={unexpected[:5]}")
     model.tie_weights()
-    model.to(dtype=torch.bfloat16)  # type: ignore[arg-type]
+    model = model.to(dtype=torch.bfloat16)
     model.eval()
     return model
