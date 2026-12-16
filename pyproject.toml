@@ -11,6 +11,7 @@ data = ["adaption"]
 
 [tool.ruff]
 line-length = 110
+extend-exclude = ["notebooks"]
 target-version = "py310"
 
 [tool.ruff.lint]

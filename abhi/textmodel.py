@@ -44,22 +44,32 @@ def text_state_dict(folder: Path) -> dict[str, Any]:
     return tensors
 
 
-def load_text_model(repo_or_dir: str) -> Any:
-    """Build Gemma3ForCausalLM in bfloat16 from a text-only or image+text checkpoint."""
-    import torch
-    from transformers import Gemma3ForCausalLM, Gemma3TextConfig
+def text_checkpoint(repo_or_dir: str, cache: Path | None = None) -> Path:
+    """Write a text-only copy of the checkpoint once (renamed weights + text config) and return it."""
+    from safetensors.torch import save_file
 
     folder = local_checkpoint(repo_or_dir)
     config_data = json.loads((folder / "config.json").read_text(encoding="utf-8"))
-    text_config = Gemma3TextConfig(**config_data.get("text_config", config_data))
-    with torch.device("meta"):
-        model: Any = Gemma3ForCausalLM(text_config)
-    state = text_state_dict(folder)
-    missing, unexpected = model.load_state_dict(state, strict=False, assign=True)
-    missing = [key for key in missing if key != "lm_head.weight"]
-    if missing or unexpected:
-        raise RuntimeError(f"weights did not match: missing={missing[:5]} unexpected={unexpected[:5]}")
-    model.tie_weights()
-    model = model.to(dtype=torch.bfloat16)
+    if "text_config" not in config_data:
+        return folder
+    name = repo_or_dir.strip("/").replace("/", "--")
+    out = (cache or Path.home() / ".cache" / "abhi-ai") / f"{name}-text"
+    if (out / "model.safetensors").exists():
+        return out
+    out.mkdir(parents=True, exist_ok=True)
+    text = dict(config_data["text_config"], architectures=["Gemma3ForCausalLM"], model_type="gemma3_text")
+    text.setdefault("torch_dtype", "bfloat16")
+    (out / "config.json").write_text(json.dumps(text, indent=1), encoding="utf-8")
+    save_file(text_state_dict(folder), str(out / "model.safetensors.partial"), metadata={"format": "pt"})
+    (out / "model.safetensors.partial").rename(out / "model.safetensors")
+    return out
+
+
+def load_text_model(repo_or_dir: str) -> Any:
+    """Load Gemma3ForCausalLM in bfloat16 from a text-only or image+text checkpoint."""
+    import torch
+    from transformers import Gemma3ForCausalLM
+
+    model: Any = Gemma3ForCausalLM.from_pretrained(str(text_checkpoint(repo_or_dir)), dtype=torch.bfloat16)
     model.eval()
     return model
