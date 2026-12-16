@@ -149,7 +149,7 @@ python scripts/generate.py --base unsloth/gemma-3-4b-it --system instruct --toke
 python scripts/score.py results/preds_base.jsonl results/preds_instruct.jsonl results/preds_ours.jsonl > results/scores.json
 ```
 
-Decoding is greedy, so the results repeat exactly. Our predictions are in `results/`. The checker has 35 tests: `pytest`.
+Decoding is greedy. The [Kaggle notebook](https://www.kaggle.com/code/jannetakankshaekka/abhi-ai-rerun-the-scores) reruns it on a GPU: 166 of Abhi AI's 172 answers come out identical to ours (the other 6 differ through GPU arithmetic), and every score is within 1.2 points (fully signable 73.2% against 72.0%, chrF 53.7 against 53.9). Our predictions are in `results/`. The checker has 35 tests: `pytest`.
 
 ## Files
 
