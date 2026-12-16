@@ -54,12 +54,15 @@ def text_checkpoint(repo_or_dir: str, cache: Path | None = None) -> Path:
         return folder
     name = repo_or_dir.strip("/").replace("/", "--")
     out = (cache or Path.home() / ".cache" / "abhi-ai") / f"{name}-text"
-    if (out / "model.safetensors").exists():
+    if (out / "model.safetensors").exists() and (out / "generation_config.json").exists():
         return out
     out.mkdir(parents=True, exist_ok=True)
     text = dict(config_data["text_config"], architectures=["Gemma3ForCausalLM"], model_type="gemma3_text")
     text.setdefault("torch_dtype", "bfloat16")
     (out / "config.json").write_text(json.dumps(text, indent=1), encoding="utf-8")
+    generation = folder / "generation_config.json"  # holds the stop tokens; without it generation never ends
+    if generation.exists():
+        (out / "generation_config.json").write_text(generation.read_text(encoding="utf-8"), encoding="utf-8")
     save_file(text_state_dict(folder), str(out / "model.safetensors.partial"), metadata={"format": "pt"})
     (out / "model.safetensors.partial").rename(out / "model.safetensors")
     return out
