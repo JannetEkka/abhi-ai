@@ -190,7 +190,10 @@ function renderBase(base){
     ? base.tokens.map(t => `<span class="${t.status}">${esc(t.text)}</span>`).join("")
     : `<span class="unsignable">${esc(base.gloss || "(no answer)")}</span>`;
   const bad = base.tokens.filter(t => t.status === "unsignable").length;
-  $("baseNote").textContent = `${bad} of ${base.tokens.length} words have no sign · ${base.breaks.length} ISL rule${base.breaks.length === 1 ? "" : "s"} broken`;
+  const notGloss = base.breaks.some(x => x.startsWith("format"));
+  $("baseNote").textContent = notGloss
+    ? "Not ISL gloss: an ordinary sentence, so it can't be signed as written"
+    : `${bad} of ${base.tokens.length} words have no sign · ${base.breaks.length} ISL rule${base.breaks.length === 1 ? "" : "s"} broken`;
 }
 
 async function translate(){
