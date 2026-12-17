@@ -22,5 +22,10 @@ ignore = ["D203", "D213"]
 strict = true
 packages = ["abhi"]
 
+[[tool.mypy.overrides]]
+module = ["huggingface_hub", "safetensors", "safetensors.*", "torch", "transformers"]
+ignore_missing_imports = true
+
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+pythonpath = ["."]
