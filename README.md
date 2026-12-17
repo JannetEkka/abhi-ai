@@ -82,8 +82,13 @@ The model only writes gloss. **Code decides which video plays, whether a word ca
 | 5 | **Translate** (Expand to languages) | Translated the kept English sentences into Bengali and Hindi; the gloss stays the same | +3,082 |
 | 6 | Our checker again | Same filter on every translated row | **3,779 final** |
 | 7 | **AutoScientist** | SFT, LoRA r=16 on Gemma 3 4B. Run 1 used the default settings (learning rate 1e-5, 21 steps) and learned nothing: final loss 3.7, weights barely moved. Run 2 used learning rate 2e-4 for 3 epochs: train loss 0.15, eval loss 0.48. | |
+| 8 | **Visualize** | Asked it for rows per language. It counted English 1,542, Bengali 1,137, Hindi 1,100 (it sorts mixed-script rows by script, so one row moves). Same 3,779 rows. | |
 
-Final training set: **1,541 English, 1,137 Bengali, 1,101 Hindi**. Every one of the 4,867 dropped rows is counted with its reason in [`data/train/drop_report.json`](data/train/drop_report.json):
+![Adaption Visualize: rows per language in abhi_train_v1](docs/adaption_visualize.png)
+
+![AutoScientist run 2: loss, learning rate and gradient norm](docs/adaption_training_curves.png)
+
+Final training set: **1,541 English, 1,137 Bengali, 1,101 Hindi**. One junk row got past the filter ("Mimic authentic mobile user queries with code-switching." → `SHOP`), which Visualize's preview showed us. Every one of the 4,867 dropped rows is counted with its reason in [`data/train/drop_report.json`](data/train/drop_report.json):
 
 | Why dropped | Rows |
 |---|---|
