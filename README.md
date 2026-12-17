@@ -45,6 +45,7 @@ By input language (share of sentences where every word can be signed):
 
 **Known errors:**
 - Hindi "कल" means both yesterday and tomorrow, and the model read "तुम कल क्यों नहीं आए?" (why didn't you come yesterday?) as TOMORROW.
+- It can leave a word out: "hello how are you" came out as `YOU HOW` (the human gloss is `HELLO YOU HOW`).
 - Names are sometimes written as a word (`MITHALI`) instead of being spelled letter by letter (`M-I-T-A-L-I`). The checker shows those in red.
 - Regional signs vary. ISLRTC's dictionary is the national reference, but a signer in Kolkata may use a different sign.
 
